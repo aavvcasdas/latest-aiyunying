@@ -39,6 +39,7 @@ def main() -> int:
     ap.add_argument('--grain', type=int, default=0, help='补胶片颗粒（alls 强度，0=不加）；给摘掉 CSS grain 的片子用')
     ap.add_argument('--multiply', type=float, default=1.0, help='整体压暗系数（1=不压）。摘掉 multiply 混合的颗粒层后用它把亮度还原回去')
     ap.add_argument('--afade-out', default='', help='音轨淡出（秒，格式「起点:时长」）。页面里靠 audio.volume 做的淡出，导出静帧再编码时不会生效，用这里补')
+    ap.add_argument('--a-gain', type=float, default=1.0, help='音轨前级增益（dB，负数=留余量）。源峰值已经贴 0 dBFS 时，AAC 编码会产生个别过冲样本，-1 左右即可消掉')
     a = ap.parse_args()
 
     frame_dir = Path(a.frames)
@@ -75,9 +76,14 @@ def main() -> int:
             '-maxrate', a.maxrate, '-bufsize', '2M',
             '-movflags', '+faststart']
     if a.audio:
+        af = []
+        if a.a_gain and a.a_gain != 0:
+            af.append(f'volume={a.a_gain}dB')
         if a.afade_out:
             st, du = a.afade_out.split(':')
-            cmd += ['-af', f'afade=t=out:st={st}:d={du}']
+            af.append(f'afade=t=out:st={st}:d={du}')
+        if af:
+            cmd += ['-af', ','.join(af)]
         cmd += ['-c:a', 'aac', '-b:a', '192k', '-shortest']
     cmd += [a.out]
     subprocess.run(cmd, check=True)

@@ -28,6 +28,7 @@ if (!opt('--dist') || !opt('--out')) {
 }
 const outFile = path.resolve(opt('--out', ''));
 const withSfx = !argv.includes('--no-sfx');
+const clipNo = Number(opt('--clip', 0)); // 多片段工程（《逃离童话镇 fable5.2》）：1 / 2
 
 const libRoot = await inflate(path.join(process.cwd(), 'node_modules/@sparticuz/chromium/bin/al2023.tar.br'));
 process.env.LD_LIBRARY_PATH = `${libRoot}/lib:${process.env.LD_LIBRARY_PATH || ''}`;
@@ -52,20 +53,25 @@ const page = await browser.newPage();
 page.on('pageerror', (e) => console.log('[page error]', String(e).slice(0, 300)));
 
 // ?capture 只渲染一帧就停，不会起播放循环，正好用来拿钩子
-await page.goto(`http://127.0.0.1:${server.address().port}/?capture`, { waitUntil: 'load', timeout: 180000 });
+const q = ['capture', clipNo ? `clip=${clipNo}` : ''].filter(Boolean).join('&');
+await page.goto(`http://127.0.0.1:${server.address().port}/?${q}`, { waitUntil: 'load', timeout: 180000 });
 await page.waitForFunction(() => !!(window.__mv && (typeof window.__mv.mixdown === 'function')), { timeout: 300000, polling: 250 });
 
 console.log(`[mixdown] 开始${withSfx ? '（歌 + 音效）' : '（只要歌）'}…`);
-const b64 = await page.evaluate(async (sfx) => {
+const b64 = await page.evaluate(async (sfx, no) => {
   const fn = window.__mv.mixdown;
-  // 钩子返回的可能是 Blob，也可能是 URL.createObjectURL 出来的字符串，两种都接
-  let blob = fn.length >= 2 ? await fn(window.__mv.duration, undefined, sfx) : await fn(sfx);
+  // 钩子返回的可能是 Blob，也可能是 URL.createObjectURL 出来的字符串，两种都接。
+  // 签名有三种：mixdown(withSfx) / mixdown(end, fadeA, withSfx) / mixdown(withSfx, clipNo)
+  let blob;
+  if (no) blob = await fn(sfx, no);
+  else if (fn.length >= 3) blob = await fn(window.__mv.duration, undefined, sfx);
+  else blob = await fn(sfx);
   if (typeof blob === 'string') blob = await (await fetch(blob)).blob();
   const buf = new Uint8Array(await blob.arrayBuffer());
   let s = '';
   for (let i = 0; i < buf.length; i++) s += String.fromCharCode(buf[i]);
   return btoa(s);
-}, withSfx);
+}, withSfx, clipNo);
 if (!b64) throw new Error('mixdown 返回空');
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, Buffer.from(b64, 'base64'));
