@@ -30,7 +30,10 @@ import {
 const argv = process.argv.slice(2);
 const opt = (n, d) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : d; };
 const dist = path.resolve(opt('--dist', ''));
-if (!opt('--dist')) { console.error('用法：node tools/shoot_vite_mv.mjs --dist <构建目录> --out <帧目录> [--dur 秒] [--fps 30] [--from] [--to] [--still]'); process.exit(2); }
+const extUrl = opt('--url', '');
+// 两种来源：静态目录（--dist，脚本自己起 http 服务）或已经在跑的站点（--url，例如 Next.js 的 next start）
+if (!opt('--dist') && !extUrl) { console.error('用法：node tools/shoot_vite_mv.mjs --dist <构建目录> --out <帧目录> … 或 --url http://127.0.0.1:3000 --out …'); process.exit(2); }
+if (!extUrl && !fs.existsSync(dist)) { console.error(`找不到构建目录：${dist}`); process.exit(2); }
 const outDir = path.resolve(opt('--out', '/tmp/frames'));
 const FPS = Number(opt('--fps', 30));
 const DUR = Number(opt('--dur', 60));
@@ -52,15 +55,16 @@ process.env.LD_LIBRARY_PATH = `${libRoot}/lib:${process.env.LD_LIBRARY_PATH || '
 await clearFrames(outDir);
 
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.json': 'application/json', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4', '.wav': 'audio/wav', '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.otf': 'font/otf' };
-const server = http.createServer((req, res) => {
+// --url 模式：不起本地静态服务（Next.js 这类 SSR 站有自己的路由和 _next 资源）
+const server = extUrl ? null : http.createServer((req, res) => {
   const rel = decodeURIComponent(req.url.split('?')[0]).replace(/^\/+/, '');
   const file = path.join(dist, rel === '' ? 'index.html' : rel);
   if (!file.startsWith(dist) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { 'content-type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
 });
-await new Promise((r) => server.listen(0, '127.0.0.1', r));
-const port = server.address().port;
+if (server) await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const base = extUrl || `http://127.0.0.1:${server.address().port}`;
 
 const browser = await puppeteer.launch({
   executablePath: await chromium.executablePath(),
@@ -73,7 +77,7 @@ const page = await browser.newPage();
 page.on('pageerror', (e) => console.log('[page error]', String(e).slice(0, 300)));
 page.on('console', (m) => { if (m.type() === 'error') console.log('[console]', m.text().slice(0, 300)); });
 
-await page.goto(`http://127.0.0.1:${port}/${query ? `?${query}` : ''}`, { waitUntil: 'load', timeout: 180000 });
+await page.goto(`${base}/${query ? `?${query}` : ''}`, { waitUntil: 'load', timeout: 180000 });
 
 await page.waitForFunction(() => {
   const hook = window.__mv || null;
@@ -130,7 +134,7 @@ if (still !== null) {
   const file = path.join(outDir, `still_${t.toFixed(2)}.${ext}`);
   await captureFrame(page, { file, format, quality: Q });
   console.log(`STILL ${file}`);
-  await browser.close(); server.close();
+  await browser.close(); server?.close();
   process.exit(0);
 }
 
@@ -153,4 +157,4 @@ for (let i = 0; i < total; i++) {
 }
 console.log(`SHOT_OK ${total} 帧 → ${outDir}`);
 await browser.close();
-server.close();
+server?.close();
