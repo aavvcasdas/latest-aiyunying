@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "output": "逃离童话镇_neno_opus5.5max_无黑边字幕版.mp4",
+  "sha256": "e5eaa01aeae5e2ee656ae65235a45a2ed00077e68aac238bb202509421aa7479",
+  "bytes": 69812665,
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "frames": 3345,
+  "duration": 111.5,
+  "audio": {
+    "codec": "aac",
+    "sampleRate": "44100",
+    "channels": 2,
+    "mix": "source song 0–111.5s + upstream cue-driven synthesized SFX; upstream mixdown fade"
+  },
+  "sourceAudioDuration": 212.2713,
+  "deterministicSeek31s": true,
+  "fullFrameViewport": true,
+  "captionBackground": "none",
+  "glyphCount": 276,
+  "browserErrors": [],
+  "human_sign_off": false,
+  "full_listening_review": false,
+  "shots": [
+    [
+      "P1a",
+      0,
+      3.3
+    ],
+    [
+      "P1b",
+      3.3,
+      8.15
+    ],
+    [
+      "P2",
+      8.15,
+      12.05
+    ],
+    [
+      "P3a",
+      12.05,
+      13.8
+    ],
+    [
+      "P3b",
+      13.8,
+      17.25
+    ],
+    [
+      "P3c",
+      17.25,
+      20.35
+    ],
+    [
+      "S0",
+      20.35,
+      21.5
+    ],
+    [
+      "S1",
+      21.5,
+      23.25
+    ],
+    [
+      "S2",
+      23.25,
+      24.49508
+    ],
+    [
+      "IN",
+      24.49508,
+      28.5802
+    ],
+    [
+      "V1a",
+      28.58,
+      32.5
+    ],
+    [
+      "V1b",
+      32.5,
+      36.45
+    ],
+    [
+      "V1c",
+      36.45,
+      38.35
+    ],
+    [
+      "V1c2",
+      38.35,
+      40.05
+    ],
+    [
+      "V1x",
+      40.05,
+      40.95
+    ],
+    [
+      "V1d",
+      40.95,
+      44.75
+    ],
+    [
+      "V2a",
+      44.75,
+      45.88
+    ],
+    [
+      "V2a2",
+      45.88,
+      48.85
+    ],
+    [
+      "V2b",
+      48.85,
+      52.9
+    ],
+    [
+      "V2c",
+      52.9,
+      54.84
+    ],
+    [
+      "V2c2",
+      54.84,
+      56.35
+    ],
+    [
+      "V2x",
+      56.35,
+      57.38
+    ],
+    [
+      "V2d",
+      57.38,
+      60.92
+    ],
+    [
+      "PC1a",
+      60.92,
+      62.2
+    ],
+    [
+      "PC1a2",
+      62.2,
+      63.02
+    ],
+    [
+      "PC1b",
+      63.02,
+      64.88
+    ],
+    [
+      "PC2a",
+      64.88,
+      67.02
+    ],
+    [
+      "PC2b",
+      67.02,
+      69.15
+    ],
+    [
+      "PC3",
+      69.15,
+      72.6
+    ],
+    [
+      "PC4",
+      72.6,
+      76.7
+    ],
+    [
+      "C1a",
+      76.7,
+      77.5
+    ],
+    [
+      "C1b",
+      77.5,
+      79.48
+    ],
+    [
+      "C1c",
+      79.48,
+      80.8
+    ],
+    [
+      "C2a",
+      80.8,
+      81.6
+    ],
+    [
+      "C2b",
+      81.6,
+      83.46
+    ],
+    [
+      "C2c",
+      83.46,
+      84.92
+    ],
+    [
+      "C3",
+      84.92,
+      89.1
+    ],
+    [
+      "C4",
+      89.1,
+      91.06
+    ],
+    [
+      "C4b",
+      91.06,
+      93.08
+    ],
+    [
+      "C5",
+      93.08,
+      96.98
+    ],
+    [
+      "C6a",
+      96.98,
+      98.42
+    ],
+    [
+      "C6b",
+      98.42,
+      100.9
+    ],
+    [
+      "OUT",
+      100.9,
+      130
+    ]
+  ],
+  "fullDecodePassed": true,
+  "sampledFrames": 258,
+  "sixFrameSheets": 43,
+  "subtitles": 30,
+  "sourceFingerprint": "源码指纹.json",
+  "timingProvenance": "Imported original-song timestamps from the requested ZIP, rendered against its matching repository song. No new forced alignment or human listening approval claimed."
+}

@@ -1,0 +1,91 @@
+{
+  "zip": "neno+opus5.5max逃离.zip",
+  "sourceBranch": "arena/e3350838-latest-aiyunying",
+  "zipBlob": "f1af5cf04f7ef7f3e4ef383d21d2e290e430b6ce",
+  "assets": [
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/cast_atlas.png",
+      "blob": "dbc4e02bbc4a4509a07b9a42430efb13a24e1b71",
+      "target": "public/mv/cast_atlas.png",
+      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/brush0.woff2",
+      "blob": "6e89f684fcfed1784f012a59e37f2e0f604a24c7",
+      "target": "public/mv/fonts/brush0.woff2",
+      "sha256": "9633166b4cafc3deb3edfac4672cee6bdf0cdfbcb5e30f5188e10dd60aee9a41"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/brush1.woff2",
+      "blob": "fa7aab35d832acf30c6d1711b2cd313bf661de3c",
+      "target": "public/mv/fonts/brush1.woff2",
+      "sha256": "ec986f1e8ce47e9531b894f47ae5e5ff5c909ad1e79909942aa5edd6b2b29f79"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/cute0.woff2",
+      "blob": "0cad994f90275107fb64f48caccc8e17aa9a0972",
+      "target": "public/mv/fonts/cute0.woff2",
+      "sha256": "0f636e2ad4acd2a0a602fad6e51d0b855b4e97370201f0c05e2790934acb1969"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/cute1.woff2",
+      "blob": "3b0225599f755ae048942fe41d91325bfb8f746c",
+      "target": "public/mv/fonts/cute1.woff2",
+      "sha256": "349398213a09c64e8f20637189680a097ab7d6ef2bb24dd81bf3c93e33c00ee4"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/hei0.woff2",
+      "blob": "1f9c78445063dceff7eb04aa4496753abc0e52f0",
+      "target": "public/mv/fonts/hei0.woff2",
+      "sha256": "f5bf39850b5b52173accb7a45a56f75521e4e7ea8dbcc3b82b1dbeced91f8d66"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/hei1.woff2",
+      "blob": "74d540d40a1902e78581037e78ac71a4a93b13f1",
+      "target": "public/mv/fonts/hei1.woff2",
+      "sha256": "dc6a99f40985b537ca2c90381f1b5e454306e2285ac147b036d1b9e170355566"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/serif0.woff2",
+      "blob": "b5dc2583515a6374272d785e3535a895db86aa11",
+      "target": "public/mv/fonts/serif0.woff2",
+      "sha256": "ff3f647419072bed510eed8ac8136667cc32df153b7fadec52c3c6492caf53e4"
+    },
+    {
+      "upstream": "番外MV/逃离童话镇opus5.5max/src/assets/fonts/serif1.woff2",
+      "blob": "f45bcee7fd810f2691d7f9ba380247d3193cf907",
+      "target": "public/mv/fonts/serif1.woff2",
+      "sha256": "df66ba604e2dbdd65c98a3462188a7db7786614a75ab42dfa386daba35e6561b"
+    },
+    {
+      "upstream": "逃离童话镇.mp3",
+      "blob": "6ab1ef310b8f931e1078eb89788c4f44710aec80",
+      "target": "public/audio/song.mp3",
+      "sha256": "28d5a373f23d7d575e184b749901c035c8b8a8dbc9cd520581a1c06ce8e3b201"
+    },
+    {
+      "upstream": "小红帽迷失.WAV",
+      "blob": "b738e5a2d2b3111d9dbc7688b110b5cda5cb41c2",
+      "target": "public/audio/seg1.wav",
+      "sha256": "028feb3d01023bfb0471c985c74469e51159f33b7d3dd126a2b544b149b0c37d"
+    },
+    {
+      "upstream": "去他的，乖巧只会饲养恶狼.wav",
+      "blob": "4aa50dbe3a31d9ce38da1b85ccf2198b19c9d72a",
+      "target": "public/audio/seg2.wav",
+      "sha256": "508f067ff91aeb55566b9b6ac7aea05ef17e6d3184c2ed9bda648a2a7dedc058"
+    },
+    {
+      "upstream": "通用模板/engine/assets/fonts/ZCOOLKuaiLe-Regular.ttf",
+      "sourceCommit": "c5a6f8dd8d5e803ac078e983613f0192251500e7",
+      "target": "public/mv/fonts/ZCOOLKuaiLe-Regular.ttf",
+      "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d"
+    },
+    {
+      "upstream": "通用模板/engine/assets/fonts/OFL-ZCOOLKuaiLe.txt",
+      "sourceCommit": "c5a6f8dd8d5e803ac078e983613f0192251500e7",
+      "target": "public/mv/fonts/OFL-ZCOOLKuaiLe.txt",
+      "sha256": "91ef06981e715027e93a66e95fe827db07c4c959dbca164489509febc0dfe400"
+    }
+  ]
+}
