@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+html, body, #root { height: 100%; margin: 0; background: #050203; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; font-family: "MV Serif", "Noto Serif SC", "Songti SC", serif; color: #fff; }
+
+.mv-root { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #050203; }
+.mv-stage { --u: 6px; position: relative; aspect-ratio: 16 / 9; width: min(100vw, 100vh * 16 / 9); max-height: 100vh; overflow: hidden; background: #000; user-select: none; }
+.mv-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.mv-vignette { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at center, rgba(0,0,0,0) 54%, rgba(0,0,0,.48) 100%); }
+.mv-grain { position: absolute; inset: -20%; pointer-events: none; opacity: .08; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grain .7s steps(5) infinite; }
+@keyframes grain { 0% { transform: translate(0,0) } 20% { transform: translate(-4%,3%) } 40% { transform: translate(3%,-5%) } 60% { transform: translate(-6%,-2%) } 80% { transform: translate(5%,4%) } 100% { transform: translate(0,0) } }
+.mv-flash, .mv-fade { position: absolute; inset: 0; pointer-events: none; opacity: 0; }
+.mv-fade { background: #000; }
+.mv-bar { position: absolute; left: 0; right: 0; background: linear-gradient(180deg, rgba(0,0,0,.96), rgba(0,0,0,.92)); pointer-events: none; transition: height .2s ease-out; }
+.mv-bar-t { top: 0; } .mv-bar-b { bottom: 0; }
+
+/* 字幕：双语高可读描边排版 */
+.mv-subwrap {
+  position: absolute; left: 4%; right: 4%; bottom: calc(var(--u) * 3.4);
+  text-align: center; pointer-events: none; z-index: 3;
+  text-shadow: 0 2px 8px rgba(0,0,0,.95), 0 0 3px rgba(0,0,0,.95);
+}
+/* 字幕后面只加一层很淡的径向暗角（不做整条黑带），保证压在画面上还看得清 */
+.mv-subwrap::before {
+  content: ''; position: absolute; left: -20%; right: -20%; top: -220%; bottom: -150%; z-index: -1;
+  background: radial-gradient(closest-side ellipse at 50% 52%, rgba(0,0,0,.46) 0%, rgba(0,0,0,.2) 58%, rgba(0,0,0,0) 94%);
+  pointer-events: none;
+}
+.mv-sub { font-size: calc(var(--u) * 5.0); line-height: 1.18; color: rgba(255,255,255,.62); white-space: nowrap; }
+.mv-sub-zh { font-family: "MV Hei", "PingFang SC", "Microsoft YaHei", sans-serif; letter-spacing: .36em; padding-left: .36em; }
+.mv-sub-zh span { display: inline-block; transition: color .08s, transform .12s; }
+.mv-sub-en { font-family: "MV Serif", Georgia, serif; font-size: calc(var(--u) * 3.5); letter-spacing: .06em; font-style: italic; }
+.mv-sub-en span { display: inline-block; transition: color .08s, transform .12s; margin: 0 .12em; }
+.mv-sub span.on { color: #fff; }
+/* 压在画面上要够硬：未唱词也带一点白，当前词粉色加发光 */
+.mv-sub span { text-shadow: 0 0 2px #000, 0 2px 10px rgba(0,0,0,.98), 0 0 18px rgba(0,0,0,.85); }
+.mv-sub-zh span.now { color: #ff5cb5; transform: translateY(-7%) scale(1.1); text-shadow: 0 0 12px rgba(240,18,138,.65), 0 2px 6px rgba(0,0,0,.95); }
+.mv-sub-en span.now { color: #ffd166; transform: translateY(-5%) scale(1.05); text-shadow: 0 0 10px rgba(255,209,102,.55), 0 2px 6px rgba(0,0,0,.95); }
+.mv-sub2 {
+  margin-top: calc(var(--u) * .38);
+  font-family: "MV Hei", "PingFang SC", sans-serif;
+  font-size: calc(var(--u) * 2.5);
+  letter-spacing: .16em; padding-left: .16em;
+  color: rgba(255,244,232,.9);
+  min-height: 1.1em;
+  white-space: nowrap;
+}
+
+/* 控制条与章节快捷导航 */
+.mv-ctrl {
+  position: absolute; left: 2.6%; right: 2.6%; top: calc(var(--u) * 1.35);
+  display: flex; flex-direction: column; gap: 7px;
+  opacity: 0; transition: opacity .25s; z-index: 5;
+}
+.mv-ctrl.show { opacity: 1; }
+.mv-ctrl-row { display: flex; align-items: center; gap: 11px; }
+.mv-btn {
+  width: 30px; height: 30px; display: grid; place-items: center;
+  color: #fff; background: rgba(20,10,18,.68); border: 1px solid rgba(255,255,255,.2);
+  border-radius: 999px; cursor: pointer; flex: none; backdrop-filter: blur(4px);
+  transition: background .15s, border-color .15s, transform .12s;
+}
+.mv-btn:hover { background: #f0128a; border-color: #ff9ad4; transform: scale(1.05); }
+.mv-seek { flex: 1; height: 14px; position: relative; cursor: pointer; }
+.mv-seek::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 3px; border-radius: 2px; background: rgba(255,255,255,.26); }
+.mv-seek-fill { position: absolute; left: 0; top: 6px; height: 3px; width: 0; border-radius: 2px; background: linear-gradient(90deg, #ff7cc4, #f0128a); }
+.mv-seek-fill::after { content: ""; position: absolute; right: -5px; top: -3.5px; width: 10px; height: 10px; border-radius: 999px; background: #fff; box-shadow: 0 0 8px rgba(240,18,138,.8); }
+.mv-time { font: 12px/1 ui-monospace, Menlo, monospace; color: rgba(255,255,255,.88); flex: none; text-shadow: 0 1px 4px rgba(0,0,0,.8); }
+
+.mv-chapters { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding-left: 40px; }
+.mv-chap {
+  font: 11px/1.2 "MV Hei", sans-serif; letter-spacing: .1em;
+  padding: 4px 9px; border-radius: 999px;
+  color: rgba(255,255,255,.8); background: rgba(16,6,14,.62);
+  border: 1px solid rgba(255,255,255,.16); cursor: pointer; backdrop-filter: blur(4px);
+  transition: all .15s;
+}
+.mv-chap:hover { color: #fff; background: rgba(240,18,138,.65); border-color: rgba(255,255,255,.5); }
+.mv-chap.active { color: #fff; background: #d61e2a; border-color: #ffd166; }
+
+/* 封面 */
+.mv-cover {
+  position: absolute; inset: 0; display: grid; place-items: center; text-align: center; z-index: 6;
+  background: radial-gradient(ellipse at 50% 42%, rgba(179,10,20,.88) 0%, rgba(72,4,12,.92) 55%, rgba(12,1,4,.97) 100%);
+  backdrop-filter: blur(3px);
+}
+.mv-cover-end { background: rgba(8,1,3,.86); backdrop-filter: blur(4px); }
+.mv-cover-in { display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 2.1); }
+.mv-cover-kicker { font-family: "MV Hei", sans-serif; font-size: calc(var(--u) * 2.1); letter-spacing: .32em; color: rgba(255,232,208,.82); }
+.mv-cover-title { font-family: "MV Brush", "KaiTi", serif; font-size: calc(var(--u) * 16.5); line-height: 1; margin: 0; color: #fff; text-shadow: 0 6px calc(var(--u) * 3.2) rgba(0,0,0,.65); }
+.mv-cover-line { font-family: "MV Serif", serif; font-size: calc(var(--u) * 2.8); letter-spacing: .12em; color: #ffd6ea; }
+.mv-play {
+  margin-top: calc(var(--u) * 1.4); font-family: "MV Hei", sans-serif; font-size: calc(var(--u) * 3.1);
+  letter-spacing: .35em; padding: calc(var(--u) * 1.45) calc(var(--u) * 5) calc(var(--u) * 1.45) calc(var(--u) * 5.8);
+  color: #fff; background: #f0128a; border: 2px solid #fff; cursor: pointer;
+  box-shadow: 0 8px 28px rgba(240,18,138,.42);
+  transition: transform .15s, background .15s;
+}
+.mv-play:hover:not(:disabled) { transform: scale(1.05) rotate(-1.2deg); background: #0a0607; }
+.mv-play:disabled { opacity: .55; cursor: default; }
+.mv-cover-tip { font-family: "MV Hei", sans-serif; font-size: calc(var(--u) * 1.7); letter-spacing: .2em; color: rgba(255,255,255,.56); }
+
+/* 翻页转场：一页纸从右往左扫过（序章三个故事之间） */
+.mv-page {
+  position: absolute; top: -10%; bottom: -10%; left: -20%; width: 140%; display: none; pointer-events: none; z-index: 4;
+  background: linear-gradient(90deg, rgba(0,0,0,.35) 0%, #f3e3c3 6%, #fff6e0 40%, #f6e8c8 88%, rgba(120,80,40,.45) 100%);
+  box-shadow: -30px 0 60px rgba(0,0,0,.45), 30px 0 50px rgba(0,0,0,.25);
+}
+.mv-btn-wide { width: auto; padding: 0 12px 0 10px; gap: 6px; display: inline-flex; align-items: center; font: 12px/1 "MV Hei", sans-serif; letter-spacing: .1em; }
+.mv-btn-wide.on { background: rgba(240,18,138,.62); border-color: rgba(255,255,255,.45); }
+.mv-link { font-family: "MV Hei", sans-serif; font-size: calc(var(--u) * 1.8); letter-spacing: .12em; color: rgba(255,255,255,.82); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; background: none; }
+.mv-link:hover { color: #ff7cc4; }

@@ -53,6 +53,8 @@ const browser = await puppeteer.launch({
   env: { ...process.env },
   headless: true,
   args: [...chromium.args, '--no-sandbox', '--autoplay-policy=no-user-gesture-required'],
+  // 整片离线混音（100 秒级）+ base64 回传经常超过默认 180s 的协议超时
+  protocolTimeout: 900000,
 });
 const page = await browser.newPage();
 page.on('pageerror', (e) => console.log('[page error]', String(e).slice(0, 300)));
