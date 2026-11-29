@@ -1,0 +1,11 @@
+import puppeteer from 'puppeteer'; import http from 'http'; import fs from 'fs';
+const srv = http.createServer((q, r) => { r.setHeader('Content-Type', 'text/html'); r.end(fs.readFileSync('dist/index.html')); }).listen(8768);
+const b = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+const p = await b.newPage(); await p.goto('http://localhost:8768/', { waitUntil: 'load' });
+await p.waitForFunction(() => window.__mv && window.__mv.ready(), { timeout: 60000 });
+const cuts = await p.evaluate(() => window.__mv.cuts());
+const T0 = 0.495, BEAT = 0.51064;
+const raw = [0, 2.1, 8.15, 12.05, 20.35, 24.6, 28.5, 36.45, 40.95, 44.75, 48.85, 52.9, 57.38, 60.92, 64.88, 69.15, 72.6, 76.7, 79.48, 80.8, 84.92, 89.1, 93.08, 96.98, 100.9];
+console.log('镜头  切点(s)  距最近拍点(帧@30fps)');
+cuts.forEach(([a], i) => { const k = Math.round((a - T0) / BEAT); const bt = T0 + k * BEAT; console.log(String(i + 1).padStart(2), a.toFixed(3), ((bt - a) * 30).toFixed(1)); });
+await b.close(); srv.close();
