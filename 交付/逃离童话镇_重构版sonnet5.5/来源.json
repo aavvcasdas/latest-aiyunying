@@ -1,0 +1,85 @@
+{
+  "zip": "重构版sonnet5.5.zip",
+  "sourceBranch": "arena/e3350838-latest-aiyunying",
+  "zipBlob": "561d483c5fcd6331071381f249fc15a442b30ed3",
+  "zipSha256": "2cd32b8dfab65ab763bfd6bc686acbfab0ebc33169278525792428f5abba18e4",
+  "upstreamFiles": [
+    {
+      "path": "src/App.tsx",
+      "sha256": "1b6972822f52b962d27e3d0fb8e3b7c49fb02dfac41ab06833fc9d817e82f05f"
+    },
+    {
+      "path": "src/assets/cast_actions.json",
+      "sha256": "251bbaba0400247fe731f99c477c888aa11098ccb7eca4d862a1ecddf2db36d4"
+    },
+    {
+      "path": "src/assets/cast_atlas.json",
+      "sha256": "61b84ecd35261000d34987dbce52b49660376aec757f4fc271643fae25714236"
+    },
+    {
+      "path": "src/assets/cast_atlas.png",
+      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793"
+    },
+    {
+      "path": "src/index.css",
+      "sha256": "f8b1d3aff1835b0402bc866a4753151f675e90c04c468a1281c3282429154ef6"
+    },
+    {
+      "path": "src/main.tsx",
+      "sha256": "f268dc44f71240012de0cfb1569d8ac906265cccd45eb3a99059c1a663d2f830"
+    },
+    {
+      "path": "src/mv/Player.tsx",
+      "sha256": "d545e69e766d36b0e11919d4ba8ed2d58766bea84e752935e4f37412666a34f6"
+    },
+    {
+      "path": "src/mv/engine.ts",
+      "sha256": "8bdcf937eb251ecf594933df06fef0f38779e3673c79e51b8c50a0ece9a4ad92"
+    },
+    {
+      "path": "src/mv/lyrics.ts",
+      "sha256": "2015fe27695a8b98b2baae443267c935993614739872b16590268c0794b2a928"
+    },
+    {
+      "path": "src/mv/sets.ts",
+      "sha256": "09e60685460586ae199cfc71e5640c263208e2462c9ef948f4d32018f3dc82d1"
+    },
+    {
+      "path": "src/mv/shots1.ts",
+      "sha256": "79aaaa775999cf6b3e90ff7bdac0506bed9cee4c1e80f69e6698dc9850f4857b"
+    },
+    {
+      "path": "src/mv/shots2.ts",
+      "sha256": "3b056f27a8f394a1c8cb1a28197582580d5e76ab510d0fc273e7a73971647ad4"
+    },
+    {
+      "path": "src/mv/shots3.ts",
+      "sha256": "923fc94630846451e2257179b635e607c295c5a2b098f19ba8ba4dff1a7d9434"
+    },
+    {
+      "path": "src/utils/cn.ts",
+      "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+    },
+    {
+      "path": "src/vite-env.d.ts",
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    }
+  ],
+  "sharedDependencies": [
+    {
+      "path": "交付/逃离童话镇_neno_opus5.5max/源码/public/mv/fonts/ZCOOLKuaiLe-Regular.ttf",
+      "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+      "commit": "d8b40c0e8a65ed4bb82cb8652458ddd11289abe2"
+    },
+    {
+      "path": "交付/逃离童话镇_neno_opus5.5max/源码/public/mv/fonts/OFL-ZCOOLKuaiLe.txt",
+      "sha256": "91ef06981e715027e93a66e95fe827db07c4c959dbca164489509febc0dfe400",
+      "commit": "d8b40c0e8a65ed4bb82cb8652458ddd11289abe2"
+    },
+    {
+      "path": "交付/逃离童话镇_neno_opus5.5max/源码/public/audio/song.mp3",
+      "sha256": "28d5a373f23d7d575e184b749901c035c8b8a8dbc9cd520581a1c06ce8e3b201",
+      "commit": "d8b40c0e8a65ed4bb82cb8652458ddd11289abe2"
+    }
+  ]
+}

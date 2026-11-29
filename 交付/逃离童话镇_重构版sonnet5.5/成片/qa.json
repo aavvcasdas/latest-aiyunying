@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "output": "逃离童话镇_重构版sonnet5.5_无黑边字幕版.mp4",
+  "sha256": "27ed15b4ff253c9f077e880d8fb1b811ba340bd1a9fe81f71afd155e7531e7c2",
+  "bytes": 51785626,
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "frames": 3345,
+  "duration": 111.5,
+  "audio": {
+    "codec": "aac",
+    "sampleRate": "44100",
+    "channels": 2,
+    "mix": "matching original song 0–111.5s, linear fade 104.2–111.0s; no added SFX in this source"
+  },
+  "sourceAudioDuration": 212.2713,
+  "deterministicSeekAllShots": true,
+  "rasterTolerance": {
+    "meanAbsoluteChannelError": 0.001,
+    "maxChannelError": 16,
+    "checks": [
+      {
+        "id": "S24",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S23",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S22",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S21",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S20",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S19",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S18",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S17",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S16",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S15",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S14",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S13",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S12",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S11",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S10",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S09",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S08",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S07",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S06",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S05",
+        "exact": false,
+        "mean": 0.00013129340277777778,
+        "max": 2,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S04",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S03",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S02",
+        "exact": true,
+        "mean": 0,
+        "max": 0,
+        "channelsAbove16": 0
+      },
+      {
+        "id": "S01",
+        "exact": false,
+        "mean": 6.655092592592593e-05,
+        "max": 15,
+        "channelsAbove16": 0
+      }
+    ]
+  },
+  "fullFrameViewport": true,
+  "letterbox": false,
+  "burnedInSubtitles": true,
+  "glyphCount": 275,
+  "browserErrors": [],
+  "human_sign_off": false,
+  "full_listening_review": false,
+  "shots": [
+    [
+      "S01",
+      0,
+      8.087599999999998
+    ],
+    [
+      "S02",
+      8.087599999999998,
+      12.040000000000001
+    ],
+    [
+      "S03",
+      12.040000000000001,
+      20.34
+    ],
+    [
+      "S04",
+      20.34,
+      24.42808
+    ],
+    [
+      "S05",
+      24.42808,
+      28.49
+    ],
+    [
+      "S06",
+      28.49,
+      36.172799999999995
+    ],
+    [
+      "S07",
+      36.172799999999995,
+      40.768559999999994
+    ],
+    [
+      "S08",
+      40.768559999999994,
+      44.74
+    ],
+    [
+      "S09",
+      44.74,
+      48.84
+    ],
+    [
+      "S10",
+      48.84,
+      52.89
+    ],
+    [
+      "S11",
+      52.89,
+      57.10903999999999
+    ],
+    [
+      "S12",
+      57.10903999999999,
+      60.683519999999994
+    ],
+    [
+      "S13",
+      60.683519999999994,
+      64.76864
+    ],
+    [
+      "S14",
+      64.76864,
+      68.85376000000001
+    ],
+    [
+      "S15",
+      68.85376000000001,
+      72.42824
+    ],
+    [
+      "S16",
+      72.42824,
+      76.51336
+    ],
+    [
+      "S17",
+      76.51336,
+      79.47
+    ],
+    [
+      "S18",
+      79.47,
+      80.59848000000001
+    ],
+    [
+      "S19",
+      80.59848000000001,
+      84.68360000000001
+    ],
+    [
+      "S20",
+      84.68360000000001,
+      89.08999999999999
+    ],
+    [
+      "S21",
+      89.08999999999999,
+      92.85384
+    ],
+    [
+      "S22",
+      92.85384,
+      96.93896000000001
+    ],
+    [
+      "S23",
+      96.93896000000001,
+      100.89
+    ],
+    [
+      "S24",
+      100.89,
+      111.5
+    ]
+  ],
+  "audioVerification": {
+    "method": "Decoded AAC vs sample-domain faded reference, mono timing correlation >0.98; search ±80 samples at 44.1kHz requires best lag zero. Stereo correlation retained as informational, not byte equality.",
+    "windows": [
+      {
+        "start": 0.5,
+        "duration": 1,
+        "zeroLagCorrelation": 0.9842049711527663,
+        "stereoZeroLagCorrelation": 0.9790914315197388,
+        "referenceRmsPcm16": 69.66948444973642,
+        "bestLagSamples": 0,
+        "bestLagCorrelation": 0.9842049711527663
+      },
+      {
+        "start": 20,
+        "duration": 1,
+        "zeroLagCorrelation": 0.9992826996366247,
+        "stereoZeroLagCorrelation": 0.9989637625683175,
+        "referenceRmsPcm16": 3654.736953286938,
+        "bestLagSamples": 0,
+        "bestLagCorrelation": 0.9992826996366247
+      },
+      {
+        "start": 60,
+        "duration": 1,
+        "zeroLagCorrelation": 0.9993408161183165,
+        "stereoZeroLagCorrelation": 0.9990373631504401,
+        "referenceRmsPcm16": 3554.166168643648,
+        "bestLagSamples": 0,
+        "bestLagCorrelation": 0.9993408161183165
+      },
+      {
+        "start": 100,
+        "duration": 1,
+        "zeroLagCorrelation": 0.9974446523685424,
+        "stereoZeroLagCorrelation": 0.9963290882077117,
+        "referenceRmsPcm16": 10130.611256220978,
+        "bestLagSamples": 0,
+        "bestLagCorrelation": 0.9974446523685424
+      },
+      {
+        "start": 108,
+        "duration": 1,
+        "zeroLagCorrelation": 0.9990398373000308,
+        "stereoZeroLagCorrelation": 0.998618209901597,
+        "referenceRmsPcm16": 2222.8124700926855,
+        "bestLagSamples": 0,
+        "bestLagCorrelation": 0.9990398373000308
+      }
+    ],
+    "referenceSamplesPerChannel": 4917150,
+    "encodedSamplesPerChannel": 4917248,
+    "aacTrailingPaddingSamples": 98
+  },
+  "sixFrameIndices": {
+    "S01": [
+      0,
+      48,
+      97,
+      145,
+      194,
+      242
+    ],
+    "S02": [
+      243,
+      267,
+      290,
+      314,
+      337,
+      361
+    ],
+    "S03": [
+      362,
+      412,
+      461,
+      511,
+      560,
+      610
+    ],
+    "S04": [
+      611,
+      635,
+      659,
+      684,
+      708,
+      732
+    ],
+    "S05": [
+      733,
+      757,
+      781,
+      806,
+      830,
+      854
+    ],
+    "S06": [
+      855,
+      901,
+      947,
+      993,
+      1039,
+      1085
+    ],
+    "S07": [
+      1086,
+      1113,
+      1141,
+      1168,
+      1196,
+      1223
+    ],
+    "S08": [
+      1224,
+      1248,
+      1271,
+      1295,
+      1318,
+      1342
+    ],
+    "S09": [
+      1343,
+      1367,
+      1392,
+      1416,
+      1441,
+      1465
+    ],
+    "S10": [
+      1466,
+      1490,
+      1514,
+      1538,
+      1562,
+      1586
+    ],
+    "S11": [
+      1587,
+      1612,
+      1637,
+      1663,
+      1688,
+      1713
+    ],
+    "S12": [
+      1714,
+      1735,
+      1756,
+      1778,
+      1799,
+      1820
+    ],
+    "S13": [
+      1821,
+      1845,
+      1870,
+      1894,
+      1919,
+      1943
+    ],
+    "S14": [
+      1944,
+      1968,
+      1992,
+      2017,
+      2041,
+      2065
+    ],
+    "S15": [
+      2066,
+      2087,
+      2108,
+      2130,
+      2151,
+      2172
+    ],
+    "S16": [
+      2173,
+      2197,
+      2222,
+      2246,
+      2271,
+      2295
+    ],
+    "S17": [
+      2296,
+      2314,
+      2331,
+      2349,
+      2366,
+      2384
+    ],
+    "S18": [
+      2385,
+      2391,
+      2398,
+      2404,
+      2411,
+      2417
+    ],
+    "S19": [
+      2418,
+      2442,
+      2467,
+      2491,
+      2516,
+      2540
+    ],
+    "S20": [
+      2541,
+      2567,
+      2593,
+      2620,
+      2646,
+      2672
+    ],
+    "S21": [
+      2673,
+      2695,
+      2718,
+      2740,
+      2763,
+      2785
+    ],
+    "S22": [
+      2786,
+      2810,
+      2835,
+      2859,
+      2884,
+      2908
+    ],
+    "S23": [
+      2909,
+      2932,
+      2956,
+      2979,
+      3003,
+      3026
+    ],
+    "S24": [
+      3027,
+      3090,
+      3154,
+      3217,
+      3281,
+      3344
+    ]
+  },
+  "edgeScan": {
+    "decodedFrames": 3345,
+    "candidateFrames": 41,
+    "longestRun": 33,
+    "firstCandidateFrames": [
+      2689,
+      2692,
+      2693,
+      2694,
+      2696,
+      2699,
+      2700,
+      2701,
+      2746,
+      2747,
+      2748,
+      2749,
+      2750,
+      2751,
+      2752,
+      2753,
+      2754,
+      2755,
+      2756,
+      2757,
+      2758,
+      2759,
+      2760,
+      2761,
+      2762,
+      2763,
+      2764,
+      2765,
+      2766,
+      2767
+    ],
+    "method": "At 640x360, simultaneous top/bottom 8 rows >99% pixels below 8/255 and inner mean >20/255. Detects constant black padding, not subjective scene composition.",
+    "candidateShots": {
+      "S21": 41
+    },
+    "unreviewedCandidates": [],
+    "review": "S21 six-frame sheet checked: original black-stage starlight scene with floating character/shot text, not letterbox. Full 1280x720 renderer composites the scene without matte; dark scenery is retained."
+  },
+  "sharedDependencies": [
+    {
+      "path": "交付/逃离童话镇_neno_opus5.5max/源码/public/mv/fonts/ZCOOLKuaiLe-Regular.ttf",
+      "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+      "commit": "d8b40c0e8a65ed4bb82cb8652458ddd11289abe2"
+    },
+    {
+      "path": "交付/逃离童话镇_neno_opus5.5max/源码/public/mv/fonts/OFL-ZCOOLKuaiLe.txt",
+      "sha256": "91ef06981e715027e93a66e95fe827db07c4c959dbca164489509febc0dfe400",
+      "commit": "d8b40c0e8a65ed4bb82cb8652458ddd11289abe2"
+    },
+    {
+      "path": "交付/逃离童话镇_neno_opus5.5max/源码/public/audio/song.mp3",
+      "sha256": "28d5a373f23d7d575e184b749901c035c8b8a8dbc9cd520581a1c06ce8e3b201",
+      "commit": "d8b40c0e8a65ed4bb82cb8652458ddd11289abe2"
+    }
+  ],
+  "fullDecodePassed": true,
+  "sampledFrames": 144,
+  "sixFrameSheets": 24,
+  "subtitles": 30,
+  "sourceFingerprint": "源码指纹.json",
+  "timingProvenance": "Imported original-song timestamps from the requested ZIP, rendered against its matching repository song. No new forced alignment or human listening approval claimed."
+}
