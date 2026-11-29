@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@font-face { font-family: "MV Brush"; src: url("/mv/fonts/brush0.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV Brush"; src: url("/mv/fonts/brush1.woff2") format("woff2"); font-weight: 100 900; font-display: block; unicode-range: U+0000-024F, U+2000-206F; }
+@font-face { font-family: "MV Cute"; src: url("/mv/fonts/cute0.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV Cute"; src: url("/mv/fonts/cute1.woff2") format("woff2"); font-weight: 100 900; font-display: block; unicode-range: U+0000-024F, U+2000-206F; }
+@font-face { font-family: "MV Hei"; src: url("/mv/fonts/hei0.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV Hei"; src: url("/mv/fonts/hei1.woff2") format("woff2"); font-weight: 100 900; font-display: block; unicode-range: U+0000-024F, U+2000-206F; }
+@font-face { font-family: "MV Serif"; src: url("/mv/fonts/serif0.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV Serif"; src: url("/mv/fonts/serif1.woff2") format("woff2"); font-weight: 100 900; font-display: block; unicode-range: U+0000-024F, U+2000-206F; }
+
+html, body { margin: 0; min-height: 100%; background: #0b0507; }
+body { color: #f6eef1; -webkit-font-smoothing: antialiased; font-family: "MV Serif", "Noto Serif SC", "Songti SC", serif; }
+
+.studio-loading { min-height: 100vh; display: grid; place-items: center; color: rgba(255, 255, 255, .7); letter-spacing: .3em; }
+.studio { max-width: 1280px; margin: 0 auto; padding: 22px 18px 48px; }
+/* 出片模式：舞台就是整张画布，不要圆角和投影 */
+.studio-capture { max-width: none; padding: 0; margin: 0; }
+.studio-capture .mv-stage { border-radius: 0; box-shadow: none; width: 1280px; height: 720px; aspect-ratio: auto; }
+.studio-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.studio-kicker { font-family: "MV Hei", sans-serif; font-size: 13px; letter-spacing: .22em; color: #ff7cc4; }
+.studio-title { margin: 6px 0 0; font-family: "MV Brush", "KaiTi", serif; font-size: 34px; font-weight: 400; line-height: 1.1; }
+.studio-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.studio-tabs button { display: grid; grid-template-columns: auto auto; gap: 2px 10px; text-align: left; padding: 8px 14px; border-radius: 10px; cursor: pointer;
+  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .1); color: #f6eef1; transition: background .15s, border-color .15s; }
+.studio-tabs button:hover { background: rgba(240, 18, 138, .14); }
+.studio-tabs button.on { background: rgba(240, 18, 138, .22); border-color: #f0128a; }
+.studio-tabs .no { font-family: "MV Hei", sans-serif; font-size: 12px; letter-spacing: .2em; color: #ff7cc4; }
+.studio-tabs .du { font: 12px/1.4 ui-monospace, Menlo, monospace; color: rgba(255, 255, 255, .55); text-align: right; }
+.studio-tabs .nm { grid-column: 1 / -1; font-family: "MV Hei", sans-serif; font-size: 16px; letter-spacing: .08em; }
+
+/* ── 舞台：16:9，上 86% 是三维画面区，下 14% 是专用字幕带 ── */
+.mv-stage { --u: 7px; position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; overflow: hidden; border-radius: 10px; user-select: none;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 255, 255, .06); }
+.mv-stage:fullscreen { border-radius: 0; width: min(100vw, 100vh * 16 / 9); margin: auto; }
+.mv-view { position: absolute; inset: 0; overflow: hidden; cursor: pointer; }
+.mv-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.mv-vignette { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .45) 100%); }
+.mv-grain { position: absolute; inset: -20%; pointer-events: none; opacity: .08; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grain .7s steps(5) infinite; }
+@keyframes grain { 0% { transform: translate(0, 0) } 20% { transform: translate(-4%, 3%) } 40% { transform: translate(3%, -5%) } 60% { transform: translate(-6%, -2%) } 80% { transform: translate(5%, 4%) } 100% { transform: translate(0, 0) } }
+.mv-flash, .mv-fade { position: absolute; inset: 0; pointer-events: none; opacity: 0; }
+.mv-fade { background: #000; }
+.mv-bar { position: absolute; left: 0; right: 0; top: 0; height: 0; background: #000; pointer-events: none; }
+
+/* 字幕带：独立于画面区，白字 + 粉色当前词，任何画面元素都盖不到 */
+/* 字幕直接压在画面上：位置贴近下沿，只在文字外侧加一层很淡的暗角，不做整条黑带 */
+.mv-band { position: absolute; left: 0; right: 0; bottom: calc(var(--u) * 3.2); z-index: 5; display: flex; align-items: center; justify-content: center;
+  padding: calc(var(--u) * 1.6) calc(var(--u) * 6); pointer-events: none;
+  background: radial-gradient(ellipse 62% 150% at 50% 50%, rgba(0, 0, 0, .52) 0%, rgba(0, 0, 0, .28) 55%, rgba(0, 0, 0, 0) 100%); }
+.mv-sec { position: absolute; left: calc(var(--u) * 2.4); bottom: calc(var(--u) * 9.4); font: 600 calc(var(--u) * 1.55)/1 ui-monospace, Menlo, monospace;
+  letter-spacing: .12em; color: #ff7cc4; opacity: .75; text-shadow: 0 0 calc(var(--u) * .8) #000, 0 calc(var(--u) * .2) 0 #000; }
+.mv-sub { font-family: "MV Hei", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: calc(var(--u) * 4.9); line-height: 1.1; white-space: nowrap;
+  letter-spacing: .18em; padding-left: .18em; color: rgba(255, 255, 255, .58);
+  text-shadow: 0 0 calc(var(--u) * .7) #000, 0 0 calc(var(--u) * .35) #000, 0 calc(var(--u) * .22) 0 #000, 0 0 calc(var(--u) * 1.8) rgba(0, 0, 0, .8); }
+.mv-sub span { display: inline-block; transition: color .08s, transform .12s; }
+.mv-sub span.on { color: #fff; }
+.mv-sub span.now { color: #ff4fae; transform: translateY(-6%) scale(1.1); }
+
+/* 暂停层只在画面底部压一层淡渐变，画面本身保持可看（方便逐帧检查） */
+.mv-cover { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: calc(var(--u) * 1.3);
+  padding-bottom: calc(var(--u) * 3.5); background: linear-gradient(180deg, rgba(10, 1, 3, 0) 50%, rgba(10, 1, 3, .72) 100%); }
+.mv-play { font-family: "MV Hei", sans-serif; font-size: calc(var(--u) * 3.2); letter-spacing: .3em; padding: calc(var(--u) * 1.4) calc(var(--u) * 4.4) calc(var(--u) * 1.4) calc(var(--u) * 4.9);
+  color: #fff; background: #f0128a; border-radius: 999px; cursor: pointer; box-shadow: 0 0 calc(var(--u) * 4) rgba(240, 18, 138, .55); }
+.mv-play:disabled { background: rgba(255, 255, 255, .14); box-shadow: none; cursor: default; }
+.mv-cover-tip { font-family: "MV Hei", sans-serif; font-size: calc(var(--u) * 1.8); letter-spacing: .12em; color: rgba(255, 255, 255, .72); text-align: center; padding: 0 4%; }
+
+/* ── 控制条（在舞台下方，不覆盖画面） ── */
+.mv-ctrl { display: flex; align-items: center; gap: 10px; padding: 12px 2px 4px; flex-wrap: wrap; }
+.mv-btn { height: 32px; min-width: 32px; padding: 0 8px; display: grid; place-items: center; color: #fff; background: rgba(255, 255, 255, .1); border-radius: 999px; cursor: pointer;
+  font-family: "MV Hei", sans-serif; font-size: 13px; letter-spacing: .08em; flex: none; }
+.mv-btn.wide { padding: 0 14px; }
+.mv-btn.on { background: rgba(240, 18, 138, .35); }
+.mv-btn:hover:not(:disabled) { background: #f0128a; }
+.mv-btn:disabled { opacity: .4; cursor: default; }
+.mv-seek { flex: 1 1 240px; height: 18px; position: relative; cursor: pointer; }
+.mv-seek::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 2px; background: rgba(255, 255, 255, .22); }
+.mv-seek-fill { position: absolute; left: 0; top: 8px; height: 2px; width: 0; background: #f0128a; }
+.mv-seek-fill::after { content: ""; position: absolute; right: -5px; top: -4px; width: 10px; height: 10px; border-radius: 999px; background: #fff; }
+.mv-cut { position: absolute; top: 3px; width: 2px; height: 12px; background: #ffd166; margin-left: -1px; }
+.mv-time { font: 12px/1 ui-monospace, Menlo, monospace; color: rgba(255, 255, 255, .8); flex: none; }
+.mv-shot { font: 12px/1 ui-monospace, Menlo, monospace; color: rgba(255, 255, 255, .55); flex: none; }
+.mv-shot b { color: #ffd166; font-weight: 600; }
+
+/* ── 片段信息 + 逐词分镜表 ── */
+.studio-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr); gap: 16px; margin-top: 14px; }
+@media (max-width: 900px) { .studio-grid { grid-template-columns: 1fr; } }
+.studio-info, .studio-board { background: rgba(255, 255, 255, .035); border: 1px solid rgba(255, 255, 255, .08); border-radius: 12px; padding: 14px 16px; }
+.studio-info h2 { margin: 0 0 10px; font-family: "MV Hei", sans-serif; font-size: 18px; font-weight: 400; letter-spacing: .1em; }
+.studio-info dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+.studio-info dt { color: #ff7cc4; font-family: "MV Hei", sans-serif; letter-spacing: .1em; }
+.studio-info dd { margin: 0; color: rgba(255, 255, 255, .82); }
+.studio-info .map { font: 12px/1.6 ui-monospace, Menlo, monospace; }
+.studio-info .notes { margin: 12px 0 0; padding-left: 18px; font-size: 12.5px; line-height: 1.7; color: rgba(255, 236, 200, .85); }
+.studio-info .lyric { margin-top: 12px; border-top: 1px dashed rgba(255, 255, 255, .12); padding-top: 10px; font-family: "MV Hei", sans-serif; font-size: 14px; line-height: 1.9; letter-spacing: .08em; }
+.studio-info .lyric p { margin: 0; }
+.studio-info .lyric .tag { display: inline-block; min-width: 92px; font: 11px/1 ui-monospace, Menlo, monospace; color: rgba(255, 124, 196, .8); letter-spacing: 0; }
+.board-head, .board li { display: grid; grid-template-columns: 64px 40px 72px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.board-head { font: 11px/1 ui-monospace, Menlo, monospace; color: rgba(255, 255, 255, .45); padding: 0 8px 8px; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.board { position: relative; list-style: none; margin: 0; padding: 4px 0 0; max-height: 440px; overflow-y: auto; scroll-behavior: smooth; }
+.board li { padding: 7px 8px; border-radius: 8px; cursor: pointer; font-size: 13px; line-height: 1.55; color: rgba(255, 255, 255, .78); }
+.board li.first { margin-top: 6px; border-top: 1px solid rgba(255, 255, 255, .06); }
+.board li:hover { background: rgba(255, 255, 255, .06); }
+.board li.now { background: rgba(240, 18, 138, .2); color: #fff; }
+.board .tm { font: 12px/1.6 ui-monospace, Menlo, monospace; color: #ffd166; }
+.board .bt { font: 12px/1.6 ui-monospace, Menlo, monospace; color: rgba(255, 255, 255, .45); }
+.board .w { font-family: "MV Hei", sans-serif; font-size: 16px; letter-spacing: .06em; color: #fff; }
+.board li.now .w { color: #ff7cc4; }
+.board .d em { font-style: normal; font: 11px/1 ui-monospace, Menlo, monospace; color: #ff7cc4; margin-right: 8px; padding: 2px 5px; border-radius: 4px; background: rgba(255, 124, 196, .12); }
