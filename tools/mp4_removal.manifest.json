@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "date": "2026-11-26",
+  "request": "清除当前分支所有mp4文件。",
+  "beforeCommit": "3e687a618bcec994a77850f8fc00395b3b80eea6",
+  "scope": "Remove MP4 files from the current branch and working tree only. Do not rewrite Git history, inspect/repack ZIP archives, delete other formats, or unfreeze non-MP4 files.",
+  "tracked": [
+    {
+      "path": "《寂寞烟火》_0.mp4",
+      "gitBlob": "5abff263a2678f58564952c327fcfbaf533f6d75",
+      "bytes": 6227207
+    },
+    {
+      "path": "《把回忆拼好给你》.mp4",
+      "gitBlob": "ef5a57948ea949727feaaa6e654fecd691b14c55",
+      "bytes": 9809983
+    },
+    {
+      "path": "《红色高跟鞋》 .mp4",
+      "gitBlob": "787c17efd6991d28f7440be9d7be49766c61a560",
+      "bytes": 11838192
+    },
+    {
+      "path": "万分之一的光.mp4",
+      "gitBlob": "34295ec62cb9fb7512c519cd378fa38f2cc746b1",
+      "bytes": 18081819
+    },
+    {
+      "path": "交付/逃离童话镇_neno_opus5.5max/成片/逃离童话镇_neno_opus5.5max_无黑边字幕版.mp4",
+      "gitBlob": "015b31c2ca8366887a52de59206b98a73c7f9888",
+      "bytes": 69812665
+    },
+    {
+      "path": "交付/逃离童话镇_重构版sonnet5.5/成片/逃离童话镇_重构版sonnet5.5_无黑边字幕版.mp4",
+      "gitBlob": "dfde642ed9173b147c343267a6235c704fdb772a",
+      "bytes": 51785626
+    },
+    {
+      "path": "情歌_2.mp4",
+      "gitBlob": "acae2bdd373bf080f512be84c33c7644b94a6c8a",
+      "bytes": 18017430
+    },
+    {
+      "path": "我好想你 (1).mp4",
+      "gitBlob": "033321489308ae7a266c2b996ce818b5320170f4",
+      "bytes": 20019396
+    },
+    {
+      "path": "浪人琵琶.mp4",
+      "gitBlob": "73b5da4b563c326f8b4212495a54c34c38cdc0ed",
+      "bytes": 9336116
+    },
+    {
+      "path": "番外MV/万分之一的光/成片/万分之一的光.mp4",
+      "gitBlob": "1e621c1b5b297046b682fe0c73d98e1cea267f39",
+      "bytes": 50816408
+    },
+    {
+      "path": "番外MV/再悲伤的时候/成片/再悲伤的时候.mp4",
+      "gitBlob": "183392ad2a57d4c76845d5b9216bde31b25054dd",
+      "bytes": 17731678
+    },
+    {
+      "path": "番外MV/告白气球_opus5.5/成片/告白气球_opus5.5.mp4",
+      "gitBlob": "afb842bb650131456d188385670abc739e9a55ac",
+      "bytes": 39385249
+    },
+    {
+      "path": "番外MV/告白气球_opus5.5_笨鱼发/成片/告白气球_opus5.5_笨鱼发.mp4",
+      "gitBlob": "f45f959759d49e5cd9ca2f7d84f455478625039c",
+      "bytes": 82438033
+    },
+    {
+      "path": "番外MV/坏女孩Fable/成片/坏女孩_fable5.2.mp4",
+      "gitBlob": "281f257a8a7466222618a94a65c4499ef5c4c169",
+      "bytes": 92079319
+    },
+    {
+      "path": "番外MV/寂寞烟火/成片/寂寞烟火.mp4",
+      "gitBlob": "5652a4914ae84a08d55a8fa74f83c8315c4c3c1d",
+      "bytes": 24903740
+    },
+    {
+      "path": "番外MV/情歌_opus5.5max-gpt6max开头/成片/情歌_opus5.5max-gpt6max开头.mp4",
+      "gitBlob": "21ce1a3749c1ea20263c22f8db5ecb22ca60934d",
+      "bytes": 71188971
+    },
+    {
+      "path": "番外MV/情歌_opus5.5max/成片/情歌_opus5.5max.mp4",
+      "gitBlob": "e8d088edc774cc292a7b9f9c8f689c1f78a4e1da",
+      "bytes": 75674772
+    },
+    {
+      "path": "番外MV/我和你_low3d/成片/我和你_3D_MV.mp4",
+      "gitBlob": "cdbfddc60fb8c71c98f9cf8f220a4cb89fe1c59f",
+      "bytes": 27388106
+    },
+    {
+      "path": "番外MV/把回忆拼好_opus5.5max/成片/把回忆拼好_opus5.5max.mp4",
+      "gitBlob": "17cefa1b23ae7f9811077d4154cadd1b37369a0d",
+      "bytes": 69795055
+    },
+    {
+      "path": "番外MV/浪人琵琶/成片/浪人琵琶.mp4",
+      "gitBlob": "9918c9d49bfbdba7e8f05b188b0b59b04579c324",
+      "bytes": 83426743
+    },
+    {
+      "path": "番外MV/浪人琵琶_fable5.2/成片/浪人琵琶_fable5.2.mp4",
+      "gitBlob": "b6cccd427034b2e5e42feaf482c3a7974bec4f6a",
+      "bytes": 40581531
+    },
+    {
+      "path": "番外MV/浪人琵琶_字字分镜/成片/浪人琵琶_字字分镜.mp4",
+      "gitBlob": "e3dd0db367443daf150e27eaee3bc653c9fa0439",
+      "bytes": 10650753
+    },
+    {
+      "path": "番外MV/若是月亮fable5.2high/成片/若是月亮还没来_fable5.2high_1980x1080.mp4",
+      "gitBlob": "8257f6c238eb42dfb721295d05da28328e6d6a76",
+      "bytes": 23329348
+    },
+    {
+      "path": "番外MV/若是月亮还没来/成片/若是月亮还没来_1980x1080.mp4",
+      "gitBlob": "a7720b42445205b53edb4b8ae4072288ad472edd",
+      "bytes": 17974108
+    },
+    {
+      "path": "番外MV/超级棒棒糖_童年治愈3D/成片/超级棒棒糖_童年治愈3D.mp4",
+      "gitBlob": "f7a2b4eb24edc827eb3e368ed77504e308a6d371",
+      "bytes": 26168962
+    },
+    {
+      "path": "番外MV/雨爱/成片/雨爱.mp4",
+      "gitBlob": "fb6f208323fee1f70dcb4a0ad8f83798d5548a8f",
+      "bytes": 81389645
+    },
+    {
+      "path": "背对背拥抱.mp4",
+      "gitBlob": "f56b5caf9dc2688a4306590f8fefdbb2c61621a5",
+      "bytes": 10771667
+    },
+    {
+      "path": "譬如我.mp4",
+      "gitBlob": "2bb6caa951602a120960400757c91ed48ca97aa4",
+      "bytes": 7462113
+    }
+  ],
+  "localIgnored": [
+    {
+      "path": "paperdoll/demo/无声样片.mp4",
+      "bytes": 438115
+    },
+    {
+      "path": "paperdoll/demo/重绘本鲸无声样片.mp4",
+      "bytes": 1387029
+    },
+    {
+      "path": "paperdoll/demo/Cutout关节无声样片.mp4",
+      "bytes": 354892
+    },
+    {
+      "path": "paperdoll/demo/Iki面部无声样片.mp4",
+      "bytes": 206906
+    },
+    {
+      "path": "paperdoll/demo/Cutout-Iki组合无声样片.mp4",
+      "bytes": 275482
+    }
+  ],
+  "trackedCount": 28,
+  "localIgnoredCount": 5,
+  "removedReadonlyFiles": [
+    {
+      "path": "番外MV/万分之一的光/成片/万分之一的光.mp4",
+      "type": "file",
+      "sha256": "d2d673d8e766a20ef8a105747211c822ac69ba1b0c50aaf71585a1306f58f6e1",
+      "bytes": 50816408
+    },
+    {
+      "path": "番外MV/再悲伤的时候/成片/再悲伤的时候.mp4",
+      "type": "file",
+      "sha256": "8fa43b1d829962cd00140313a2fea1e5cc217749f10732386b1dce9d96d58fce",
+      "bytes": 17731678
+    },
+    {
+      "path": "番外MV/告白气球_opus5.5/成片/告白气球_opus5.5.mp4",
+      "type": "file",
+      "sha256": "b23d4291aaa8bcac31b1d29f190c229b376cd8a6c34acc9b6d30e7cf682db7c3",
+      "bytes": 39385249
+    },
+    {
+      "path": "番外MV/告白气球_opus5.5_笨鱼发/成片/告白气球_opus5.5_笨鱼发.mp4",
+      "type": "file",
+      "sha256": "bea5562e56034e502f48710c45c526dd7e6b59e3fc0ff3ea8e2a2a9b0ee0735e",
+      "bytes": 82438033
+    },
+    {
+      "path": "番外MV/坏女孩Fable/成片/坏女孩_fable5.2.mp4",
+      "type": "file",
+      "sha256": "df0ef809a73e7dadecc403b97cbb0b0595126ce4809a1c83b24806ebb1a5891e",
+      "bytes": 92079319
+    },
+    {
+      "path": "番外MV/寂寞烟火/成片/寂寞烟火.mp4",
+      "type": "file",
+      "sha256": "3711b0871043ac7b9611d4489093067778e198cf2c3c3d4ad0c62ed0f0904c1c",
+      "bytes": 24903740
+    },
+    {
+      "path": "番外MV/情歌_opus5.5max-gpt6max开头/成片/情歌_opus5.5max-gpt6max开头.mp4",
+      "type": "file",
+      "sha256": "0fcaa53dde040a6879e84e1b89cffb1e3e16a5a1d0c1a4ae7e7a2ab57dfe7c61",
+      "bytes": 71188971
+    },
+    {
+      "path": "番外MV/情歌_opus5.5max/成片/情歌_opus5.5max.mp4",
+      "type": "file",
+      "sha256": "f95ae279f890ee050d39c12773e68e6ae20a507dd6f47b171caec59758b28c9c",
+      "bytes": 75674772
+    },
+    {
+      "path": "番外MV/我和你_low3d/成片/我和你_3D_MV.mp4",
+      "type": "file",
+      "sha256": "32f3b26bec1242a6931f22c770b4455074859b563dbe70dcd44fd241d15181c8",
+      "bytes": 27388106
+    },
+    {
+      "path": "番外MV/把回忆拼好_opus5.5max/成片/把回忆拼好_opus5.5max.mp4",
+      "type": "file",
+      "sha256": "2a87f3f42e08f9f5200424502e259156a976e88fd2f256d89f046d290c1400d6",
+      "bytes": 69795055
+    },
+    {
+      "path": "番外MV/浪人琵琶/成片/浪人琵琶.mp4",
+      "type": "file",
+      "sha256": "92480ade69bbc3b46a3af3402c487bec30e2dd45b164165bb1426ddbf0d04633",
+      "bytes": 83426743
+    },
+    {
+      "path": "番外MV/浪人琵琶_fable5.2/成片/浪人琵琶_fable5.2.mp4",
+      "type": "file",
+      "sha256": "de6e75b44e8e9bc7db91b530b4b9c1beee4ae30612ec09faec6eceedcbb0e804",
+      "bytes": 40581531
+    },
+    {
+      "path": "番外MV/浪人琵琶_字字分镜/成片/浪人琵琶_字字分镜.mp4",
+      "type": "file",
+      "sha256": "02ead5bd85bcd529e71f4a7b53719c35120ca461a35164e7aec5e208f798f66c",
+      "bytes": 10650753
+    },
+    {
+      "path": "番外MV/若是月亮fable5.2high/成片/若是月亮还没来_fable5.2high_1980x1080.mp4",
+      "type": "file",
+      "sha256": "1af6b681589a5fd763441ab1982965ab6c637bfe1d80dd3cb2ea867e7fbb70ce",
+      "bytes": 23329348
+    },
+    {
+      "path": "番外MV/若是月亮还没来/成片/若是月亮还没来_1980x1080.mp4",
+      "type": "file",
+      "sha256": "7cebccf1d5008c9b10471ef8619121f667a6b2c3242ebc6226d9b3d8b8028aa2",
+      "bytes": 17974108
+    },
+    {
+      "path": "番外MV/超级棒棒糖_童年治愈3D/成片/超级棒棒糖_童年治愈3D.mp4",
+      "type": "file",
+      "sha256": "e2ca0526b5bc18446097e68c138eea9fe0d39cd50b93515a60ab17d7f1dbc7ec",
+      "bytes": 26168962
+    },
+    {
+      "path": "番外MV/雨爱/成片/雨爱.mp4",
+      "type": "file",
+      "sha256": "dd2170afa919be308a38972629ac545ccd37e32e388571fbe0952dc969f1e45e",
+      "bytes": 81389645
+    }
+  ]
+}

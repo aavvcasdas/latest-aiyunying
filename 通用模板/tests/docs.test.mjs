@@ -18,6 +18,12 @@ const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const read = (rel) => fs.readFileSync(path.join(REPO, rel), 'utf8');
 const exists = (...p) => fs.existsSync(path.join(REPO, ...p));
 
+// 用户明确清除当前分支全部 MP4；冻结 README 不改写，精确清单内的
+// 历史成片路径仍可用于溯源。不是忽略所有 .mp4 或任意缺失路径。
+const REMOVED_MEDIA = JSON.parse(read('tools/mp4_removal.manifest.json'));
+const retiredMedia = new Set(REMOVED_MEDIA.tracked.map(f => f.path));
+const isRetiredMedia = (p) => retiredMedia.has(path.posix.normalize(p));
+
 /** 现行文档：根目录、模板、每部作品的说明、MV 样板的说明、给 AI 助手的 skill */
 function currentDocs() {
   const docs = ['README.md', 'AGENTS.md', '通用模板/README.md', '媒体说明.md', '素材许可与来源.md'];
@@ -139,12 +145,27 @@ test('文档里写的路径都在：从仓库根写起的、相对文档所在�
       if (/[<>*…{}$|=\s]|NN|DayN|Day1[5-9]|某首歌|\/X\//.test(tok) || isExternalPath(tok)) continue;
       const p = tok.replace(/\/$/, ''), first = p.split('/')[0];
       if (!p.includes('/') && !TOP.has(first)) continue; // 单独一个文件名（cues.json、台词.txt）是泛指，不查
-      if (TOP.has(first)) { checked++; if (!exists(p)) bad.push(`${d}：${tok}`); continue; }
-      if (exists(base, first)) { checked++; if (!exists(base, p)) bad.push(`${d}：${tok}（相对 ${base || '.'}/）`); }
+      if (TOP.has(first)) { checked++; if (!exists(p) && !isRetiredMedia(p)) bad.push(`${d}：${tok}`); continue; }
+      if (exists(base, first)) { checked++; if (!exists(base, p) && !isRetiredMedia(path.posix.join(base, p))) bad.push(`${d}：${tok}（相对 ${base || '.'}/）`); }
     }
   }
   assert.deepEqual([...new Set(bad)], []);
   assert.ok(checked > 80, `应该查到不少路径，实际只查了 ${checked} 处——多半是提取规则坏了`);
+});
+
+test('用户授权清除的 MP4：精确历史清单已删除，非媒体路径不豁免', () => {
+  assert.equal(retiredMedia.size, REMOVED_MEDIA.trackedCount);
+  assert.equal(REMOVED_MEDIA.localIgnored.length, REMOVED_MEDIA.localIgnoredCount);
+  for (const f of [...REMOVED_MEDIA.tracked, ...REMOVED_MEDIA.localIgnored]) {
+    assert.ok(f.path.toLowerCase().endsWith('.mp4'));
+    assert.ok(!path.isAbsolute(f.path) && !f.path.split('/').includes('..'));
+    assert.ok(!exists(f.path), `已清除的 MP4 不应仍在工作区：${f.path}`);
+  }
+  for (const f of REMOVED_MEDIA.tracked) assert.match(f.gitBlob, /^[a-f0-9]{40}$/);
+  assert.equal(isRetiredMedia('通用模板/engine/nope.ts'), false);
+  assert.equal(isRetiredMedia('通用模板/engine/未声明的视频.mp4'), false);
+  const frozen = JSON.parse(read('tools/readonly_paths.manifest.json'));
+  assert.ok(frozen.files.every(f => !retiredMedia.has(f.path)));
 });
 
 test('文档里的站内链接 [文字](路径) 都点得开', () => {
