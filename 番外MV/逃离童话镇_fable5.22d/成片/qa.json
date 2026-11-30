@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "output": "逃离童话镇_fable5.22d.mp4",
+  "sha256": "1c60c12149f3d7c4c39212b62074d0af31000a024f9a21867355695a7a9b1698",
+  "bytes": 79554015,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 3276,
+  "duration": 109.203,
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 44100,
+    "channels": 2,
+    "source": "源码/src/assets/song.mp3（逃离童话镇 (2).mp3，截 0–109.2s）"
+  },
+  "encode": "首渲 crf18 成 166.8 MB 超单文件上限；以 crf24/maxrate6000k 重编码至当前体积（有一代编码损失）",
+  "deterministicSeek": false,
+  "determinismNote": "逆序回放检查：P1/V1a/V1b 等含时间驱动动态效果的镜头正逆序帧不完全一致；成片为 0→109.2s 单次正序渲染，输出自洽",
+  "glyphCount": 306,
+  "browserErrors": [],
+  "human_sign_off": false,
+  "full_listening_review": false
+}

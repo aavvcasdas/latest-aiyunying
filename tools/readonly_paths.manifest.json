@@ -3932,118 +3932,328 @@
       "bytes": 2850
     },
     {
-      "path": "番外MV/雨爱/README.md",
+      "path": "番外MV/逃离童话镇_fable5.22d/README.md",
       "type": "file",
-      "sha256": "64d5f290ff5a54d511ab11605d8e1316e8dca781c8ec84da94b6ee1b053901b9",
-      "bytes": 8088
+      "sha256": "e7aa62a4236edab141cb194872a93cbd4cc775c03065fb5954e38868d0226e6b",
+      "bytes": 2481
     },
     {
-      "path": "番外MV/雨爱/cues.json",
+      "path": "番外MV/逃离童话镇_fable5.22d/render.mjs",
       "type": "file",
-      "sha256": "7fc6406e85c05df72ca327bb54231a032957cb07a9f6d5b9282666f6404fd431",
-      "bytes": 3873
+      "sha256": "f7753f4949719e80f6c9a9e1aef4326f40a149c2d1ada45045f74efe9fc80f5a",
+      "bytes": 8347
     },
     {
-      "path": "番外MV/雨爱/film.json",
+      "path": "番外MV/逃离童话镇_fable5.22d/成片/qa.json",
       "type": "file",
-      "sha256": "3eacdfaf4846c0a25c7a4ec7167387e0160242c448084a604460f65cb972f2f0",
-      "bytes": 249
+      "sha256": "f320d354a92f0b1ba41ede78bcd002d3a760f3400d404bdb0c2363eeac527c23",
+      "bytes": 876
     },
     {
-      "path": "番外MV/雨爱/media/yuai-sifeng.m4a",
+      "path": "番外MV/逃离童话镇_fable5.22d/成片/分镜总览.jpg",
       "type": "file",
-      "sha256": "794767efc2dca3881d6180732c08b61e6192bb4097187f73d95f47037c7dec9a",
-      "bytes": 1232188
+      "sha256": "46f6c8f9695dbb1ef07675368c939e0a7c8cdf5569e554ac6d62351b56fbd2ed",
+      "bytes": 704117
     },
     {
-      "path": "番外MV/雨爱/plan.ts",
+      "path": "番外MV/逃离童话镇_fable5.22d/成片/逃离童话镇_fable5.22d.mp4",
       "type": "file",
-      "sha256": "021617ffb84c57998d3ec136167ca9e02c9772192b24e26967e10767370fd9b1",
-      "bytes": 2693
+      "sha256": "1c60c12149f3d7c4c39212b62074d0af31000a024f9a21867355695a7a9b1698",
+      "bytes": 79554015
     },
     {
-      "path": "番外MV/雨爱/project.tsx",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/index.html",
       "type": "file",
-      "sha256": "bc23f5ff54a6bcf5f5df469f3dc179868cd30b620e85c4340a21fa48bbc34d6d",
-      "bytes": 1099
+      "sha256": "44661ae959f04fc7cdc18b09c1d25868fdb212e101bf55ccb5c719a47a262060",
+      "bytes": 475
     },
     {
-      "path": "番外MV/雨爱/shots/common.ts",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/_metadata.json",
       "type": "file",
-      "sha256": "760b5b23c4ea902f1cae63df373db74940150c270d46df48fc7642d406e4319f",
-      "bytes": 16681
+      "sha256": "a90dd083e07ca22373b25c54d72f5e5e4cde9cef35b6fbe9e4bf54a0b33adcbb",
+      "bytes": 1226
     },
     {
-      "path": "番外MV/雨爱/shots/shotsA.ts",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/chunk-7KO2CHCW.js",
       "type": "file",
-      "sha256": "eba997d841428710347ffb3d1a87642030143515cd38489e28815574ddd628c9",
-      "bytes": 14515
+      "sha256": "436398650663acbb2583e8b7bec6466528474ba5825e813d5573fcff17cef3bd",
+      "bytes": 45702
     },
     {
-      "path": "番外MV/雨爱/shots/shotsB.ts",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/chunk-7KO2CHCW.js.map",
       "type": "file",
-      "sha256": "dd73ab572392918dd440363bb36b3dbb8d94da2e33c666a170f003e8bf0e9983",
-      "bytes": 22995
+      "sha256": "987f8c896d6cf559a457e73c6f36a966a1b0372b8d4b80a5a58a7eab7c82096f",
+      "bytes": 71101
     },
     {
-      "path": "番外MV/雨爱/shots/shotsC.ts",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/chunk-7WK4HVLI.js",
       "type": "file",
-      "sha256": "5f9af7d115d32024e3da92dfce5974afbcf660e0c0f51993011742dd3b2bbaed",
-      "bytes": 14451
+      "sha256": "ff3baa91db2a2b69726b45040faac10f9e2262fa0baf9e3a9f29dfc1de01d120",
+      "bytes": 16108
     },
     {
-      "path": "番外MV/雨爱/封面/剧照_20.40s_无字幕_竖版底图.png",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/chunk-7WK4HVLI.js.map",
       "type": "file",
-      "sha256": "0400d99db62e274c9ce31bd061c6bb84303c6c48bf63a3546c4e178c9422a579",
-      "bytes": 486965
+      "sha256": "11dff50f725efb94f70d28280cbd17b9e8835901df1c4bdc2359535f779ae6b8",
+      "bytes": 26416
     },
     {
-      "path": "番外MV/雨爱/封面/剧照_32.17s_无字幕_横版底图.png",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/package.json",
       "type": "file",
-      "sha256": "6ea02d1250ae66225129ba55609fd89897d357ecf7006c4a64206c47bbc72cdb",
-      "bytes": 726420
+      "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+      "bytes": 23
     },
     {
-      "path": "番外MV/雨爱/封面/雨爱_3比4.png",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react-dom.js",
       "type": "file",
-      "sha256": "94378274747cd7b66f86ae097fd0135f18631356d695c25af46ed7c8093d3ba9",
-      "bytes": 648010
+      "sha256": "caafa2ba2cedb5d2bc49336f780200c02f039f4b59458f0df8040809d4f5b2ca",
+      "bytes": 125
     },
     {
-      "path": "番外MV/雨爱/封面/雨爱_4比3.png",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react-dom.js.map",
       "type": "file",
-      "sha256": "5a06d2289da24293ac2d204e57c3738161c39482325ab41e4004a506182a26eb",
-      "bytes": 563076
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+      "bytes": 93
     },
     {
-      "path": "番外MV/雨爱/成片/qa.json",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react-dom_client.js",
       "type": "file",
-      "sha256": "0d2e5c68d807d9fecd6ef21ffbf540fc13bbdc4962d3eb5813304622714f99b2",
-      "bytes": 4009
+      "sha256": "add2583e5e72392fd4d168e6fe5dcc116260b4447b0780a7d8b8ede7fabfd70f",
+      "bytes": 1005139
     },
     {
-      "path": "番外MV/雨爱/成片/雨爱.srt",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react-dom_client.js.map",
       "type": "file",
-      "sha256": "53f7abf6d7b335698e3122b79762877fb6b453eb15efdbe226975c3a433d8ce6",
-      "bytes": 1459
+      "sha256": "14df911276e30fcdf33a2af710c5a4f0420e8c843001c4ba2ae2c01729233467",
+      "bytes": 1559246
     },
     {
-      "path": "番外MV/雨爱/成片/雨爱_分镜总览.jpg",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react.js",
       "type": "file",
-      "sha256": "6bb0a45676cce283987a7d5a080bb02110a05f033e1b8f68257da3bb58c0910c",
-      "bytes": 913627
+      "sha256": "55cdd16798b1e207661dac64d9eb18f073551ae7af4b076235b0b16e272d8335",
+      "bytes": 87
     },
     {
-      "path": "番外MV/雨爱/文案与封面.md",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react.js.map",
       "type": "file",
-      "sha256": "3dbac0e330ccef01a855d054cc9294465d3d7a152fa11311a7c680a4e361c97c",
-      "bytes": 5245
+      "sha256": "ed562b0bba7ee7214e56ac7f728054b3496bec4597c94a4eb7b4179e6f5cb1c9",
+      "bytes": 93
     },
     {
-      "path": "番外MV/雨爱/歌词.srt",
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react_jsx-dev-runtime.js",
       "type": "file",
-      "sha256": "53f7abf6d7b335698e3122b79762877fb6b453eb15efdbe226975c3a433d8ce6",
-      "bytes": 1459
+      "sha256": "792b5aa47efd00add73fa121ac6b7acc47cc47974826275946dab61565dd6906",
+      "bytes": 12269
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react_jsx-dev-runtime.js.map",
+      "type": "file",
+      "sha256": "08f0fc707fa12a2af4c23829a78dc7697ce2cefa90a880f386929b0d7fff00e9",
+      "bytes": 18692
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react_jsx-runtime.js",
+      "type": "file",
+      "sha256": "2ff8e2532d799e09af6fbf60a6e6af483a5075f04db15b6ffee36cfa90636c96",
+      "bytes": 12631
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/node_modules/.vite/deps/react_jsx-runtime.js.map",
+      "type": "file",
+      "sha256": "1fd4e25f40bca6e338682c0ff4dca86c6b2eb99bc5224629ddc6507a8104f958",
+      "bytes": 19293
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/package-lock.json",
+      "type": "file",
+      "sha256": "40185c653819a7cb0685f05590b989bf20a99ec4afba6036a84ea71a83ed0b65",
+      "bytes": 85622
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/package.json",
+      "type": "file",
+      "sha256": "b0f49f655da6cf2d1ab6a55b970bf4c02556cccdc6eb5ed7ba6157d2949f1af6",
+      "bytes": 629
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/App.tsx",
+      "type": "file",
+      "sha256": "f70e4d8c892123ae0d3d68903ca7d21801cbad7f800475cd24f15b4f51b0f888",
+      "bytes": 87
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/Player.tsx",
+      "type": "file",
+      "sha256": "025cc9ea39f95509c6fc619c23914381e1d663b4a6fcb75699fb1846b8d07f6e",
+      "bytes": 18235
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/cast_atlas.png",
+      "type": "file",
+      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
+      "bytes": 1730639
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/fonts/brush.woff2",
+      "type": "file",
+      "sha256": "e6b4b6362d3f93eb52ec63adf6bb4bbe390b644b48e736b29658b633d7e893e1",
+      "bytes": 373088
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/fonts/dot.woff2",
+      "type": "file",
+      "sha256": "768cc17f8fd83cd744cd578cbf3cd9fa01a365370ab252dfbaa9dc4e44dde200",
+      "bytes": 39744
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/fonts/hei.woff2",
+      "type": "file",
+      "sha256": "d1ddcc351a3c0af96f6cf5b59de106b80ea5f70c3e27b4c89b48c07aeb7f7721",
+      "bytes": 934756
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/fonts/play.woff2",
+      "type": "file",
+      "sha256": "18045a10aa3abc6fb6babb407865d10e31be070e0df37bfc5c63007a9979d795",
+      "bytes": 9724
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/fonts/serif.woff2",
+      "type": "file",
+      "sha256": "3c8788400005f12b15785912bd7215cc991cf2a4013c1bbf49e16b4622047102",
+      "bytes": 1087000
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/fonts/ui.woff2",
+      "type": "file",
+      "sha256": "2380c5c50d155ee9a16a3bd4e70ccc235b0a3a7d2e00f65e4aa5c8f9c2419acc",
+      "bytes": 934752
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/assets/song.mp3",
+      "type": "file",
+      "sha256": "28d5a373f23d7d575e184b749901c035c8b8a8dbc9cd520581a1c06ce8e3b201",
+      "bytes": 8490852
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/index.css",
+      "type": "file",
+      "sha256": "36c27c7d3a5d41ff227f89cb24ccb42bdf581d85fb2942ff705be55bc89d6ed6",
+      "bytes": 1442
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/main.tsx",
+      "type": "file",
+      "sha256": "f268dc44f71240012de0cfb1569d8ac906265cccd45eb3a99059c1a663d2f830",
+      "bytes": 230
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/actions.json",
+      "type": "file",
+      "sha256": "2064ea042b83c3d0fbec8b1dfa1b158beb11b9d7a668389a5423c5011f3219e5",
+      "bytes": 1263
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/atlas.json",
+      "type": "file",
+      "sha256": "61b84ecd35261000d34987dbce52b49660376aec757f4fc271643fae25714236",
+      "bytes": 30477
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/board.ts",
+      "type": "file",
+      "sha256": "0fc45ecd02fcf80c326fb0965398e483a71eaa2b6faa7142e44bf2960a99bbab",
+      "bytes": 14320
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/core.ts",
+      "type": "file",
+      "sha256": "e0d32ce7a910c8a524b117b7c314e5c20e3feff3e189a3531a62b5f6a693e012",
+      "bytes": 31242
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/env.json",
+      "type": "file",
+      "sha256": "8157772569844c9ef06da966798ac1a6aaba7f5865d2f9c5917546eb95345606",
+      "bytes": 10111
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/fx.ts",
+      "type": "file",
+      "sha256": "44c7baae4eaef422156e781bbbaee6f9630380e37ec6f2a7006ea3b2d29657fc",
+      "bytes": 10746
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/lyrics.ts",
+      "type": "file",
+      "sha256": "29f0d5daf2f735e140437cad68dbecb09ba042312fb41cfb01d12e730c60811f",
+      "bytes": 9265
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/post.ts",
+      "type": "file",
+      "sha256": "bd14acd2edc644fec5c0192edfbb64175fd4afa4e0715789e09fcf38e13f84ad",
+      "bytes": 7894
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/scenes1.ts",
+      "type": "file",
+      "sha256": "9e8579549faa543c74e7861c23c159ee69ee5b32b5d862176ebf693e24c4afa0",
+      "bytes": 13994
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/scenes2.ts",
+      "type": "file",
+      "sha256": "2b6dec845dbb0fb1e55685f683a992d9ef048809e6cbb5b81400c62d819a5e93",
+      "bytes": 27037
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/scenes3.ts",
+      "type": "file",
+      "sha256": "67f7dd0ad76054fbe18f06456d33315d8f56d6293a9a4614b391c66e5e3d0245",
+      "bytes": 17815
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/scenes4.ts",
+      "type": "file",
+      "sha256": "1f60affc11812b52315a27c4e69370c97178d5ac75d2ca5b2e9ba035316a681e",
+      "bytes": 27585
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/timeline.ts",
+      "type": "file",
+      "sha256": "141cc7c968a1ce8ef96e3655d74ed311a3dad72023920a4600e7306877da2a37",
+      "bytes": 10114
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/mv/typo.ts",
+      "type": "file",
+      "sha256": "b67194e41bcbce4cd5203427d60c0c0ce3260ae38336508c06ea4d7a35b60d72",
+      "bytes": 9168
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/utils/cn.ts",
+      "type": "file",
+      "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27",
+      "bytes": 169
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/src/vite-env.d.ts",
+      "type": "file",
+      "sha256": "7a0db98cc70a215361474cf3d76158014f0301742da551b5d1afef2363db8397",
+      "bytes": 172
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/tsconfig.json",
+      "type": "file",
+      "sha256": "2a760f56fa49b96935783a2c3b4ce63d67e4547fdace88c4f4361a0c4fc10848",
+      "bytes": 681
+    },
+    {
+      "path": "番外MV/逃离童话镇_fable5.22d/源码/vite.config.ts",
+      "type": "file",
+      "sha256": "665349971fe07f10aaa94e6c9d37ffa0cc3040ceb7d161bc427fca195ca213e5",
+      "bytes": 708
     },
     {
       "path": "番外MV/逃离童话镇_neno_opus5.5max/README.md",
@@ -4290,6 +4500,120 @@
       "type": "file",
       "sha256": "af69c0864a9441015ba916e3b18a64504b70ee96a1bdbc4edeed71fd3c1c9fd9",
       "bytes": 417
+    },
+    {
+      "path": "番外MV/雨爱/README.md",
+      "type": "file",
+      "sha256": "64d5f290ff5a54d511ab11605d8e1316e8dca781c8ec84da94b6ee1b053901b9",
+      "bytes": 8088
+    },
+    {
+      "path": "番外MV/雨爱/cues.json",
+      "type": "file",
+      "sha256": "7fc6406e85c05df72ca327bb54231a032957cb07a9f6d5b9282666f6404fd431",
+      "bytes": 3873
+    },
+    {
+      "path": "番外MV/雨爱/film.json",
+      "type": "file",
+      "sha256": "3eacdfaf4846c0a25c7a4ec7167387e0160242c448084a604460f65cb972f2f0",
+      "bytes": 249
+    },
+    {
+      "path": "番外MV/雨爱/media/yuai-sifeng.m4a",
+      "type": "file",
+      "sha256": "794767efc2dca3881d6180732c08b61e6192bb4097187f73d95f47037c7dec9a",
+      "bytes": 1232188
+    },
+    {
+      "path": "番外MV/雨爱/plan.ts",
+      "type": "file",
+      "sha256": "021617ffb84c57998d3ec136167ca9e02c9772192b24e26967e10767370fd9b1",
+      "bytes": 2693
+    },
+    {
+      "path": "番外MV/雨爱/project.tsx",
+      "type": "file",
+      "sha256": "bc23f5ff54a6bcf5f5df469f3dc179868cd30b620e85c4340a21fa48bbc34d6d",
+      "bytes": 1099
+    },
+    {
+      "path": "番外MV/雨爱/shots/common.ts",
+      "type": "file",
+      "sha256": "760b5b23c4ea902f1cae63df373db74940150c270d46df48fc7642d406e4319f",
+      "bytes": 16681
+    },
+    {
+      "path": "番外MV/雨爱/shots/shotsA.ts",
+      "type": "file",
+      "sha256": "eba997d841428710347ffb3d1a87642030143515cd38489e28815574ddd628c9",
+      "bytes": 14515
+    },
+    {
+      "path": "番外MV/雨爱/shots/shotsB.ts",
+      "type": "file",
+      "sha256": "dd73ab572392918dd440363bb36b3dbb8d94da2e33c666a170f003e8bf0e9983",
+      "bytes": 22995
+    },
+    {
+      "path": "番外MV/雨爱/shots/shotsC.ts",
+      "type": "file",
+      "sha256": "5f9af7d115d32024e3da92dfce5974afbcf660e0c0f51993011742dd3b2bbaed",
+      "bytes": 14451
+    },
+    {
+      "path": "番外MV/雨爱/封面/剧照_20.40s_无字幕_竖版底图.png",
+      "type": "file",
+      "sha256": "0400d99db62e274c9ce31bd061c6bb84303c6c48bf63a3546c4e178c9422a579",
+      "bytes": 486965
+    },
+    {
+      "path": "番外MV/雨爱/封面/剧照_32.17s_无字幕_横版底图.png",
+      "type": "file",
+      "sha256": "6ea02d1250ae66225129ba55609fd89897d357ecf7006c4a64206c47bbc72cdb",
+      "bytes": 726420
+    },
+    {
+      "path": "番外MV/雨爱/封面/雨爱_3比4.png",
+      "type": "file",
+      "sha256": "94378274747cd7b66f86ae097fd0135f18631356d695c25af46ed7c8093d3ba9",
+      "bytes": 648010
+    },
+    {
+      "path": "番外MV/雨爱/封面/雨爱_4比3.png",
+      "type": "file",
+      "sha256": "5a06d2289da24293ac2d204e57c3738161c39482325ab41e4004a506182a26eb",
+      "bytes": 563076
+    },
+    {
+      "path": "番外MV/雨爱/成片/qa.json",
+      "type": "file",
+      "sha256": "0d2e5c68d807d9fecd6ef21ffbf540fc13bbdc4962d3eb5813304622714f99b2",
+      "bytes": 4009
+    },
+    {
+      "path": "番外MV/雨爱/成片/雨爱.srt",
+      "type": "file",
+      "sha256": "53f7abf6d7b335698e3122b79762877fb6b453eb15efdbe226975c3a433d8ce6",
+      "bytes": 1459
+    },
+    {
+      "path": "番外MV/雨爱/成片/雨爱_分镜总览.jpg",
+      "type": "file",
+      "sha256": "6bb0a45676cce283987a7d5a080bb02110a05f033e1b8f68257da3bb58c0910c",
+      "bytes": 913627
+    },
+    {
+      "path": "番外MV/雨爱/文案与封面.md",
+      "type": "file",
+      "sha256": "3dbac0e330ccef01a855d054cc9294465d3d7a152fa11311a7c680a4e361c97c",
+      "bytes": 5245
+    },
+    {
+      "path": "番外MV/雨爱/歌词.srt",
+      "type": "file",
+      "sha256": "53f7abf6d7b335698e3122b79762877fb6b453eb15efdbe226975c3a433d8ce6",
+      "bytes": 1459
     }
   ]
 }

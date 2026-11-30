@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* 字体均为按本片用字裁剪的子集（SIL OFL）：Noto Serif SC / Noto Sans SC / Ma Shan Zheng / DotGothic16 / Playfair Display */
+@font-face { font-family: "MV Serif"; src: url("./assets/fonts/serif.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV Hei"; src: url("./assets/fonts/hei.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV Brush"; src: url("./assets/fonts/brush.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV Dot"; src: url("./assets/fonts/dot.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "MV UI"; src: url("./assets/fonts/ui.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "MV Play"; src: url("./assets/fonts/play.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: block; }
+
+html, body { margin: 0; background: #0a0508; }
+body { font-family: "MV UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+:fullscreen canvas { height: 100vh; width: 100vw; object-fit: contain; }
+::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-thumb { background: rgba(255, 51, 85, .45); border-radius: 4px; } ::-webkit-scrollbar-track { background: transparent; }
