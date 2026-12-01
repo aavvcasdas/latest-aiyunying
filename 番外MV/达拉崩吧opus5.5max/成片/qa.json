@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "output": "达拉崩吧opus5.5max.mp4",
+  "sha256": "e45e4cdfa9f44726670e0a8feca5ba65c60c5625795522fd6ee9793247fed7cb",
+  "bytes": 53713394,
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "r_frame_rate": "0/0"
+    }
+  ],
+  "format": {
+    "duration": "132.750000",
+    "size": "53713394"
+  },
+  "audio": "源码/public/audio/dalabengba.mp3（自 番外MV/达拉崩吧/dalabengba.mp4 抽取的原曲音轨）",
+  "source": "达拉崩吧opus5.5max.zip（Claude 重构版，软3D 童话剧场）",
+  "deterministicSeek": false,
+  "browserErrors": [],
+  "human_sign_off": false,
+  "full_listening_review": false
+}

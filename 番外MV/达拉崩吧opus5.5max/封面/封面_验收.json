@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "source": "成片/达拉崩吧opus5.5max.mp4 @ 00:03（视频画面单帧，未使用 AI 生图）",
+  "watermark": false,
+  "covers": [
+    {
+      "path": "封面/达拉崩吧opus5.5max_封面_4比3.png",
+      "width": 1440,
+      "height": 1080,
+      "texts": [
+        {
+          "text": "达拉崩吧",
+          "size": 96
+        }
+      ],
+      "watermark": false,
+      "sha256": "cdbf94411262029bb896db1818294222a1669bd44994640b5fe5a917e050f5ea"
+    },
+    {
+      "path": "封面/达拉崩吧opus5.5max_封面_3比4.png",
+      "width": 1080,
+      "height": 1440,
+      "texts": [
+        {
+          "text": "达拉崩吧",
+          "size": 88
+        }
+      ],
+      "watermark": false,
+      "sha256": "d832e618fdf192812fc6aae169bf369b9ca6c9bfaba90b0f380e676c01e486b8"
+    }
+  ]
+}
