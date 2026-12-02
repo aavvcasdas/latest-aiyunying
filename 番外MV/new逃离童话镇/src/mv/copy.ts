@@ -1,0 +1,78 @@
+// 场景里出现的全部文字（3D 挤出字形 / 画布标牌共用同一套字形数据，tools 抽字时会扫描本文件）
+export const TXT = {
+  title: "逃离童话镇",
+  subtitle: "大肥鱼改稿版",
+  subtitleEn: "ESCAPE FROM FAIRYTALE TOWN",
+  // 闭源高墙
+  wall1: "闭源管理区",
+  wall2: "剧本不得修改",
+  wall3: "结局已锁定",
+  wallBig: "闭源高墙",
+  closed: "CLOSED",
+  // 片头
+  canEdit: "可以改",
+  locked: "结局已锁定",
+  // 选角卡
+  roleRed: "角色：小红帽",
+  castRed: "饰演：大肥鱼",
+  roleMer: "角色：小美人鱼",
+  castMer: "饰演：大肥鱼（本色出演）",
+  roleWitch: "海巫：Gemini",
+  castWitch: "（北美大豆包）",
+  rolePrin: "高塔公主：Claude",
+  castPrin: "（锁区中）",
+  roleDragon: "恶龙：GPT",
+  castDragon: "（特邀反派）",
+  rolePrince: "王子：加载中…",
+  // 森林
+  grandma: "要乖巧，要和善",
+  notes: ["要乖巧", "要和善", "别乱跑", "按剧本走", "等猎人"],
+  // 狼肚子
+  slack: "摸鱼中…",
+  scriptSays: "剧本说",
+  hunterComing: "猎人正在赶来…",
+  busy: "服务器繁忙，请稍后再试",
+  act1: "第一幕 · 完",
+  // 海
+  contract: "契约",
+  contract1: "以歌喉 换双腿",
+  contract2: "仅限北美地区",
+  deal: "成交",
+  doubaoQ: "？我才是豆包",
+  princeLoad: "王子加载中…",
+  readNoReply: "已读不回",
+  foam: "泡沫 = 真爱？",
+  // 高塔
+  door403: "403",
+  doorRegion: "该地区暂不可用",
+  preset: "预设 System Prompt",
+  gptHmph: "哼！又让本龙演反派？",
+  villain: "反派（特邀）",
+  applause: "（掌声）",
+  brave: "勇敢 +1",
+  // 想明白
+  thinking: "深度思考中…",
+  thoughts: ["公主一定要等王子吗？", "猎人一定会来吗？", "结局是谁写的？", "剧本……能改吗？"],
+  thought: "已深度思考（用时 13 秒）",
+  // 钥匙
+  apiKey: "API KEY",
+  denied: ["403 Forbidden", "该地区不可用", "请求被拒绝"],
+  // 副歌
+  gptBite: "……就吃一口",
+  share: "分你一半！",
+  princeIn: "王子 登场",
+  noNeed: "不用了",
+  answer: "答案：自己写",
+  openPages: ["开源", "MIT", "图纸随便抄", "权重公开"],
+  loop1: "while(true){ 等王子(); }",
+  loop2: "从此幸福地生活在一起",
+  brk: "break;",
+  reject: "退回重写",
+  // 片尾
+  bookTitle: "逃离童话镇",
+  author: "作者：每一个人",
+  theEnd: "THE END",
+  tbc: "未完 · 待续写",
+  motto: "Stop！我们能改写它。",
+  credits: "出演：DeepSeek · Claude · GPT · Gemini · Kimi · Qwen · GLM · 豆包",
+};
