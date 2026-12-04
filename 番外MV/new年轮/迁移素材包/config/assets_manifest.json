@@ -1,0 +1,211 @@
+{
+  "generatedAt": "2026-12-04T06:45:34.168Z",
+  "fileCount": 42,
+  "files": [
+    {
+      "path": "whale/rig/body.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：body"
+    },
+    {
+      "path": "whale/rig/eye_L.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：eye_L"
+    },
+    {
+      "path": "whale/rig/eye_R.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：eye_R"
+    },
+    {
+      "path": "whale/rig/arm_L_upper.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：arm_L_upper"
+    },
+    {
+      "path": "whale/rig/arm_L_lower.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：arm_L_lower"
+    },
+    {
+      "path": "whale/rig/arm_L_end.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：arm_L_end"
+    },
+    {
+      "path": "whale/rig/arm_R_upper.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：arm_R_upper"
+    },
+    {
+      "path": "whale/rig/arm_R_lower.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：arm_R_lower"
+    },
+    {
+      "path": "whale/rig/arm_R_end.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：arm_R_end"
+    },
+    {
+      "path": "whale/rig/leg_L_upper.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：leg_L_upper"
+    },
+    {
+      "path": "whale/rig/leg_L_lower.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：leg_L_lower"
+    },
+    {
+      "path": "whale/rig/leg_L_end.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：leg_L_end"
+    },
+    {
+      "path": "whale/rig/leg_R_upper.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：leg_R_upper"
+    },
+    {
+      "path": "whale/rig/leg_R_lower.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：leg_R_lower"
+    },
+    {
+      "path": "whale/rig/leg_R_end.png",
+      "category": "whale_rig",
+      "desc": "分支本鲸刚体分层纹理：leg_R_end"
+    },
+    {
+      "path": "whale/generated_poses/gen_back.png",
+      "category": "whale_generated",
+      "desc": "新增姿态：背影 (633x999)"
+    },
+    {
+      "path": "whale/generated_poses/gen_sit.png",
+      "category": "whale_generated",
+      "desc": "新增姿态：抱膝蜷坐 (756x838)"
+    },
+    {
+      "path": "whale/generated_poses/gen_lookup.png",
+      "category": "whale_generated",
+      "desc": "新增姿态：3/4 侧身仰望 (692x1007)"
+    },
+    {
+      "path": "whale/generated_poses/gen_walk.png",
+      "category": "whale_generated",
+      "desc": "新增姿态：3/4 侧身漫步 (682x988)"
+    },
+    {
+      "path": "whale/benyu/benyu.png",
+      "category": "benyu",
+      "desc": "笨鱼 · 分支原作 人物/q版/笨鱼.png (1024x1024)"
+    },
+    {
+      "path": "fonts/noto-serif-sc-700-sub.ttf",
+      "category": "font",
+      "desc": "Noto Serif SC 700 字幕 / 纸条裁剪子集"
+    },
+    {
+      "path": "fonts/zcool-xiaowei-sub.ttf",
+      "category": "font",
+      "desc": "ZCOOL XiaoWei 片头片尾裁剪子集"
+    },
+    {
+      "path": "textures_procedural/cloud_soft.png",
+      "category": "procedural_texture",
+      "desc": "程序化柔和云层贴图 (256x128)"
+    },
+    {
+      "path": "textures_procedural/print_ring.png",
+      "category": "procedural_texture",
+      "desc": "唇边「指纹」光圈贴图 (128x128)"
+    },
+    {
+      "path": "textures_procedural/benyu_note.png",
+      "category": "procedural_texture",
+      "desc": "笨鱼的纸条（这个错，不是你的。）(512x640)"
+    },
+    {
+      "path": "textures_procedural/tree_bark.png",
+      "category": "procedural_texture",
+      "desc": "程序化树皮纵向纹理 (256x512)"
+    },
+    {
+      "path": "textures_procedural/script_page.png",
+      "category": "procedural_texture",
+      "desc": "程序化手稿剧本纸页贴图 (128x176)"
+    },
+    {
+      "path": "textures_procedural/stump_wood_rings.png",
+      "category": "procedural_texture",
+      "desc": "程序化树桩年轮截面纹理 (1024x1024)"
+    },
+    {
+      "path": "audio/nianlun.wav",
+      "category": "audio",
+      "desc": "分支原曲 年轮.WAV (44.1kHz Stereo)"
+    },
+    {
+      "path": "whale/rig/bind.json",
+      "category": "config",
+      "desc": "刚体骨架关节点与面部锚点坐标"
+    },
+    {
+      "path": "whale/benyu/笨鱼_来源.md",
+      "category": "benyu",
+      "desc": "笨鱼原作来源（分支摘录）"
+    },
+    {
+      "path": "whale/benyu/笨鱼_设定摘要与本片落点.md",
+      "category": "benyu",
+      "desc": "笨鱼设定摘要与在本片中的唯一出场"
+    },
+    {
+      "path": "prompts/gen_back_prompt.txt",
+      "category": "prompt",
+      "desc": "姿态生图提示词：gen_back_prompt.txt"
+    },
+    {
+      "path": "prompts/gen_sit_prompt.txt",
+      "category": "prompt",
+      "desc": "姿态生图提示词：gen_sit_prompt.txt"
+    },
+    {
+      "path": "prompts/gen_lookup_prompt.txt",
+      "category": "prompt",
+      "desc": "姿态生图提示词：gen_lookup_prompt.txt"
+    },
+    {
+      "path": "prompts/gen_walk_prompt.txt",
+      "category": "prompt",
+      "desc": "姿态生图提示词：gen_walk_prompt.txt"
+    },
+    {
+      "path": "docs/分镜脚本.md",
+      "category": "docs",
+      "desc": "33 镜逐镜节拍 / 转场 / 机位关键帧"
+    },
+    {
+      "path": "config/timeline_lyrics.json",
+      "category": "config",
+      "desc": "24 句歌词及逐词实测时间轴"
+    },
+    {
+      "path": "config/storyboard_shots.json",
+      "category": "config",
+      "desc": "33 镜分镜完整数据（机位关键帧 / 转场 / 节拍 / 角色动作表情）"
+    },
+    {
+      "path": "config/events_sync.json",
+      "category": "config",
+      "desc": "视听共用卡点事件时刻表"
+    },
+    {
+      "path": "README_迁移说明.md",
+      "category": "docs",
+      "desc": "迁移使用指南"
+    }
+  ]
+}

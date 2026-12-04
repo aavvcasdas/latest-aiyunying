@@ -1,0 +1,27 @@
+{
+  "ready": true,
+  "fontReady": true,
+  "duration": 78.878,
+  "shots": 33,
+  "beats": 98,
+  "dissolves": 9,
+  "lines": 24,
+  "audioSelfTest": {
+    "cues": 287,
+    "errors": [],
+    "vocalMean": 0.500493167185312,
+    "vocalP90": 1
+  },
+  "pack": {
+    "bytes": 19840042,
+    "fileCount": 44,
+    "proceduralTextures": 6
+  },
+  "errors": [],
+  "sampledCount": 78,
+  "migrationDataMatchesRuntime": true,
+  "typecheck": "passed",
+  "build": "passed",
+  "fontGlyphCheck": "passed for lyrics, note text and title",
+  "mp4Exported": false
+}

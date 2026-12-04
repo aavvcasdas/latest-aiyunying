@@ -1,0 +1,16 @@
+{
+  "addedFromMigrationPack": [
+    "源码/src/assets/whale/body.png",
+    "源码/src/assets/whale/leg_L_upper.png",
+    "源码/src/assets/whale/leg_L_lower.png",
+    "源码/src/assets/whale/leg_R_upper.png",
+    "源码/src/assets/whale/leg_R_lower.png",
+    "源码/src/assets/whale/leg_R_end.png",
+    "源码/src/assets/whale/gen_sit.png",
+    "源码/src/assets/whale/gen_lookup.png",
+    "源码/src/assets/whale/gen_walk.png",
+    "源码/src/assets/benyu/benyu.png",
+    "源码/src/assets/nianlun.wav"
+  ],
+  "note": "原始迁移素材包未改动；字体许可另补。"
+}

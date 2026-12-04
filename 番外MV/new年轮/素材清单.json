@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "path": "new年轮.zip",
+      "sha256": "e19023f2a00a57fa9451892c446b42278d6588c93082cb72ec4947884144b410",
+      "bytes": 1292346
+    },
+    {
+      "path": "new年轮_本鲸MV_v3_完整迁移包(含WAV).zip",
+      "sha256": "a3bbfb80376c0ef5bcbfd959c1d3ea59bd967f72ace6c0cd723a92a6612cbd91",
+      "bytes": 20096399
+    }
+  ],
+  "assets": [
+    {
+      "path": "源码/src/assets/benyu/benyu.png",
+      "sha256": "b27a19db77b222c1b621c41d79e4ef7e4abcb0ce6ffb2e4809ec0ae08212eb57",
+      "bytes": 103100,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "源码/src/assets/fonts/OFL-NotoSerifSC.txt",
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+      "bytes": 4350
+    },
+    {
+      "path": "源码/src/assets/fonts/OFL-ZCOOLXiaoWei.txt",
+      "sha256": "a094514ca57cf8f9c5e8d8d1adab5d8cd3a377297ff016f9df2c05b3ecd77f0a",
+      "bytes": 4400
+    },
+    {
+      "path": "源码/src/assets/fonts/noto-serif-sc-700-sub.ttf",
+      "sha256": "da6924ed946504dfb7e9612a3ee91a824136c902ded74efbf0b33511ca1017e9",
+      "bytes": 66816
+    },
+    {
+      "path": "源码/src/assets/fonts/zcool-xiaowei-sub.ttf",
+      "sha256": "0495b3eed518ca44302de670522447d112cd3cdc45eb9d77d77ae9700eaaa08d",
+      "bytes": 113776
+    },
+    {
+      "path": "源码/src/assets/nianlun.wav",
+      "sha256": "1f22187f1e114f88a839afb9ac6b01e6308d071eb36756acfe00daaf30d98a83",
+      "bytes": 13914190
+    },
+    {
+      "path": "源码/src/assets/whale/arm_L_end.png",
+      "sha256": "e9408dd8a9b4d2c5044ee37f4b6307e24375d570c0ed92a52c2c693923f5d56f",
+      "bytes": 14581,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/arm_L_lower.png",
+      "sha256": "808187936b08a6e363d57a605c3e6843748d1bd052622795b021c5efe02fdc24",
+      "bytes": 19079,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/arm_L_upper.png",
+      "sha256": "57402a97e1f5522cb2b3f6fc384b5edfaead8f6ce894133291c11de06c448aa6",
+      "bytes": 18782,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/arm_R_end.png",
+      "sha256": "98344c93d335d637cdf3db128e034e3073c2abe163a6f0d97f1582acb327e841",
+      "bytes": 18722,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/arm_R_lower.png",
+      "sha256": "f9a32e4876a1ab09df55d80ae11465a7045034dd2fd48ba8b917f43f399b129d",
+      "bytes": 20000,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/arm_R_upper.png",
+      "sha256": "8c8236d18c2ae29722c52149575e24d2916d2d5199b5a5fecd8bb5a645902e4b",
+      "bytes": 17739,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/bind.json",
+      "sha256": "88df9778f7fde9e3ab176ef4959d52df806d43517b26ceaae4e886fcddf1890a",
+      "bytes": 1702
+    },
+    {
+      "path": "源码/src/assets/whale/body.png",
+      "sha256": "fd8fe70c4aa2b46df520256260fa7bfbbcd1bd6f4af9e78fe577dc143390cc8b",
+      "bytes": 861308,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/eye_L.png",
+      "sha256": "c890e5bbe5c669442b0c706db9c6766d08d459e4365ffd5215766cc3ee3b01d5",
+      "bytes": 18373,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/eye_R.png",
+      "sha256": "bb7439ad837cad70cae9baeb3d38daa823eef6658d8ef07a310a06e650c556f2",
+      "bytes": 18281,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/gen_back.png",
+      "sha256": "0813039c210c6f79de63c7e26d69c3e78e923c1cf0f5e26d18089df04511330f",
+      "bytes": 616249,
+      "width": 633,
+      "height": 999
+    },
+    {
+      "path": "源码/src/assets/whale/gen_lookup.png",
+      "sha256": "9d5a1f7c987122049ccdbe169df68aea5be4aab8c1555010eb13e5b15dd3f030",
+      "bytes": 752906,
+      "width": 692,
+      "height": 1007
+    },
+    {
+      "path": "源码/src/assets/whale/gen_sit.png",
+      "sha256": "3a37a08d3a4df19b50c9808f3c4e17936dc0e1015f8cdbc6e169f02b5a895be9",
+      "bytes": 736121,
+      "width": 756,
+      "height": 838
+    },
+    {
+      "path": "源码/src/assets/whale/gen_walk.png",
+      "sha256": "763470bb12d9154e263c0d272233caae9caa113e8e176bb3fd704eb762850a2d",
+      "bytes": 748365,
+      "width": 682,
+      "height": 988
+    },
+    {
+      "path": "源码/src/assets/whale/leg_L_end.png",
+      "sha256": "b216290506f5733ae1ed642e1b7724d89cccfd87fbe073c9599189507998280e",
+      "bytes": 22490,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/leg_L_lower.png",
+      "sha256": "6fa2ea6ce9b22499bd071a4fafab3a40a5ba6b1cc8053609717a7d5c2dbe8d81",
+      "bytes": 14327,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/leg_L_upper.png",
+      "sha256": "3a6d4fe5b10bd9a5f24346ca8daa3eccec5ebd5751a3b369b0a7611cac255caf",
+      "bytes": 9390,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/leg_R_end.png",
+      "sha256": "2db761dfc772805d120feae0d6e3f2beef966d469b04ede3bdd5e6edaea1babc",
+      "bytes": 22275,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/leg_R_lower.png",
+      "sha256": "5ebfe7dbc70b9299b95bbb2881b23ffe015fbee5b2f8cf59022f5ba0ef73f0c4",
+      "bytes": 14127,
+      "width": 912,
+      "height": 1136
+    },
+    {
+      "path": "源码/src/assets/whale/leg_R_upper.png",
+      "sha256": "9706cfd41784d933b659283bca6991e3b722e852269a21bfc132e33dbd66b6bb",
+      "bytes": 8626,
+      "width": 912,
+      "height": 1136
+    }
+  ],
+  "notes": [
+    "两个上传包互补：源码工程 + v3 素材迁移包，不是两个独立可运行工程。",
+    "笨鱼使用常驻原图，本片副本与人物/q版/笨鱼.png逐字节一致。",
+    "四张姿态沿用上传透明PNG与提示词；模型/版本/seed及绿幕原图未提供，不重新生图。",
+    "程序化贴图由world.ts重建；原上传6张贴图保留在迁移素材包/textures_procedural。"
+  ],
+  "fontLicenses": {
+    "Noto Serif SC": "https://github.com/google/fonts/blob/main/ofl/notoserifsc/OFL.txt",
+    "ZCOOL XiaoWei": "https://github.com/google/fonts/blob/main/ofl/zcoolxiaowei/OFL.txt"
+  }
+}

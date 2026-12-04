@@ -1,0 +1,3722 @@
+{
+  "version": 3,
+  "shotCount": 33,
+  "beatCount": 98,
+  "dissolveCount": 9,
+  "environments": {
+    "mist": {
+      "skyTop": "#bfb2d6",
+      "skyBot": "#f3ddd3",
+      "sunGlow": "#ffe0c8",
+      "sunGlowK": 0.6,
+      "fog": "#ddcfd0",
+      "fogDensity": 0.022,
+      "ground": "#aebd98",
+      "canopy": "#eab5c4",
+      "canopyGlow": 0,
+      "trunk": "#9a7d6b",
+      "grass": "#b9c97a",
+      "hemiSky": "#fff1e2",
+      "hemiGnd": "#8f7a6a",
+      "hemiInt": 1.15,
+      "sunColor": "#fff0dc",
+      "sunInt": 2.2,
+      "sunAz": 150,
+      "sunEl": 22,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.9,
+      "cloudColor": "#fff6f0",
+      "petalK": 0.55,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.4,
+      "dustColor": "#fff0d0",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.18,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0.3,
+      "lampK": 0.35,
+      "bloom": 0.38,
+      "vignette": 0.5,
+      "warmth": 0.32,
+      "grain": 0.5,
+      "exposure": 0.84,
+      "charTint": "#ffffff",
+      "rimColor": "#ffe6c4",
+      "rimK": 0.15,
+      "desat": 0
+    },
+    "spring": {
+      "skyTop": "#8fbbe6",
+      "skyBot": "#f7e6da",
+      "sunGlow": "#ffe1bf",
+      "sunGlowK": 0.7,
+      "fog": "#e6dbd3",
+      "fogDensity": 0.017,
+      "ground": "#b4cf9c",
+      "canopy": "#f3bccb",
+      "canopyGlow": 0,
+      "trunk": "#9a7d6b",
+      "grass": "#b9c97a",
+      "hemiSky": "#fff1e2",
+      "hemiGnd": "#8f7a6a",
+      "hemiInt": 1.15,
+      "sunColor": "#fff0dc",
+      "sunInt": 2.2,
+      "sunAz": 125,
+      "sunEl": 38,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.7,
+      "cloudColor": "#ffffff",
+      "petalK": 0.9,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.3,
+      "dustColor": "#fff0d0",
+      "bokehK": 0.06,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.14,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0.45,
+      "lampK": 0,
+      "bloom": 0.34,
+      "vignette": 0.5,
+      "warmth": 0.3,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#ffffff",
+      "rimColor": "#ffe6c4",
+      "rimK": 0.15,
+      "desat": 0
+    },
+    "memory": {
+      "skyTop": "#8fbbe6",
+      "skyBot": "#f7e6da",
+      "sunGlow": "#ffe1bf",
+      "sunGlowK": 0.7,
+      "fog": "#e6dbd3",
+      "fogDensity": 0.02,
+      "ground": "#b4cf9c",
+      "canopy": "#f3bccb",
+      "canopyGlow": 0,
+      "trunk": "#9a7d6b",
+      "grass": "#b9c97a",
+      "hemiSky": "#fff1e2",
+      "hemiGnd": "#8f7a6a",
+      "hemiInt": 1.15,
+      "sunColor": "#fff0dc",
+      "sunInt": 2.2,
+      "sunAz": 125,
+      "sunEl": 38,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.7,
+      "cloudColor": "#ffffff",
+      "petalK": 0.9,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.3,
+      "dustColor": "#fff0d0",
+      "bokehK": 0.12,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.14,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0.45,
+      "lampK": 0.45,
+      "bloom": 0.38,
+      "vignette": 0.58,
+      "warmth": 0.42,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#fff4ea",
+      "rimColor": "#ffe8c8",
+      "rimK": 0.18,
+      "desat": 0.08
+    },
+    "summer": {
+      "skyTop": "#86bfe6",
+      "skyBot": "#eef6ef",
+      "sunGlow": "#fff2d6",
+      "sunGlowK": 0.7,
+      "fog": "#e2efe6",
+      "fogDensity": 0.018,
+      "ground": "#9cc887",
+      "canopy": "#82c27c",
+      "canopyGlow": 0,
+      "trunk": "#9a7d6b",
+      "grass": "#b9c97a",
+      "hemiSky": "#fff1e2",
+      "hemiGnd": "#8f7a6a",
+      "hemiInt": 1.15,
+      "sunColor": "#fff0dc",
+      "sunInt": 2.5,
+      "sunAz": 185,
+      "sunEl": 62,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.85,
+      "cloudColor": "#ffffff",
+      "petalK": 0.1,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.3,
+      "dustColor": "#fff0d0",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.08,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0.25,
+      "lampK": 0,
+      "bloom": 0.34,
+      "vignette": 0.5,
+      "warmth": 0.3,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#ffffff",
+      "rimColor": "#ffe6c4",
+      "rimK": 0.15,
+      "desat": 0
+    },
+    "autumn": {
+      "skyTop": "#e2a57c",
+      "skyBot": "#f6dcbc",
+      "sunGlow": "#ffcf98",
+      "sunGlowK": 0.8,
+      "fog": "#e6c6a6",
+      "fogDensity": 0.014,
+      "ground": "#cdb07a",
+      "canopy": "#e7a24c",
+      "canopyGlow": 0,
+      "trunk": "#8a6a55",
+      "grass": "#d1b06a",
+      "hemiSky": "#fff1e2",
+      "hemiGnd": "#8f7a6a",
+      "hemiInt": 1.15,
+      "sunColor": "#ffe0b4",
+      "sunInt": 2.2,
+      "sunAz": 245,
+      "sunEl": 26,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.7,
+      "cloudColor": "#ffffff",
+      "petalK": 0,
+      "leafK": 1,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.3,
+      "dustColor": "#fff0d0",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.12,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0.5,
+      "lampK": 0,
+      "bloom": 0.34,
+      "vignette": 0.5,
+      "warmth": 0.5,
+      "grain": 0.5,
+      "exposure": 0.85,
+      "charTint": "#ffffff",
+      "rimColor": "#ffe6c4",
+      "rimK": 0.15,
+      "desat": 0
+    },
+    "dusk": {
+      "skyTop": "#5c5288",
+      "skyBot": "#f6a983",
+      "sunGlow": "#ff9a66",
+      "sunGlowK": 1.25,
+      "fog": "#c39a98",
+      "fogDensity": 0.026,
+      "ground": "#8f7a6e",
+      "canopy": "#b9774e",
+      "canopyGlow": 0,
+      "trunk": "#6f5648",
+      "grass": "#b9c97a",
+      "hemiSky": "#e3b2a8",
+      "hemiGnd": "#4f4048",
+      "hemiInt": 0.8,
+      "sunColor": "#ffa070",
+      "sunInt": 1.7,
+      "sunAz": 191,
+      "sunEl": 7,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.7,
+      "cloudColor": "#ffc0a8",
+      "petalK": 0,
+      "leafK": 0.25,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.5,
+      "dustColor": "#ffc89a",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.08,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0.4,
+      "lampK": 0,
+      "bloom": 0.55,
+      "vignette": 0.6,
+      "warmth": 0.55,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#c9a8b6",
+      "rimColor": "#ffb27a",
+      "rimK": 0.95,
+      "desat": 0
+    },
+    "dusk2": {
+      "skyTop": "#3f3a6e",
+      "skyBot": "#d98a86",
+      "sunGlow": "#e07a8a",
+      "sunGlowK": 0.7,
+      "fog": "#8f7590",
+      "fogDensity": 0.026,
+      "ground": "#8f7a6e",
+      "canopy": "#b9774e",
+      "canopyGlow": 0,
+      "trunk": "#6f5648",
+      "grass": "#b9c97a",
+      "hemiSky": "#e3b2a8",
+      "hemiGnd": "#4f4048",
+      "hemiInt": 0.65,
+      "sunColor": "#ffa070",
+      "sunInt": 0.9,
+      "sunAz": 191,
+      "sunEl": 1,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.7,
+      "cloudColor": "#ffc0a8",
+      "petalK": 0,
+      "leafK": 0.25,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.5,
+      "dustColor": "#ffc89a",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.08,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0,
+      "lampK": 0.95,
+      "bloom": 0.55,
+      "vignette": 0.6,
+      "warmth": 0.55,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#a996b6",
+      "rimColor": "#ff9a8a",
+      "rimK": 0.6,
+      "desat": 0
+    },
+    "night": {
+      "skyTop": "#0e1531",
+      "skyBot": "#2d3b61",
+      "sunGlow": "#5d74b8",
+      "sunGlowK": 0.25,
+      "fog": "#27324f",
+      "fogDensity": 0.03,
+      "ground": "#c5d1e6",
+      "canopy": "#dfe7f4",
+      "canopyGlow": 0.05,
+      "trunk": "#4f475a",
+      "grass": "#8fa0b8",
+      "hemiSky": "#6c80b4",
+      "hemiGnd": "#2a3044",
+      "hemiInt": 0.75,
+      "sunColor": "#9fb6ea",
+      "sunInt": 0.65,
+      "sunAz": 210,
+      "sunEl": 32,
+      "starK": 1,
+      "moonK": 0.9,
+      "cloudK": 0.15,
+      "cloudColor": "#5d6a92",
+      "petalK": 0,
+      "leafK": 0,
+      "snowK": 1,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0,
+      "dustColor": "#fff0d0",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.1,
+      "ringColor": "#b8d4ff",
+      "godRayK": 0,
+      "lampK": 1,
+      "bloom": 0.5,
+      "vignette": 0.66,
+      "warmth": 0.08,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#aebde4",
+      "rimColor": "#a8c8ff",
+      "rimK": 0.45,
+      "desat": 0
+    },
+    "dawn": {
+      "skyTop": "#7183b8",
+      "skyBot": "#ffd0a8",
+      "sunGlow": "#ffcf9a",
+      "sunGlowK": 1.15,
+      "fog": "#e3c8c2",
+      "fogDensity": 0.026,
+      "ground": "#e4e0ea",
+      "canopy": "#efe6ef",
+      "canopyGlow": 0,
+      "trunk": "#6d5f6a",
+      "grass": "#b9c97a",
+      "hemiSky": "#f2d8d0",
+      "hemiGnd": "#6f6670",
+      "hemiInt": 1,
+      "sunColor": "#ffd6a8",
+      "sunInt": 1.6,
+      "sunAz": 150,
+      "sunEl": 6,
+      "starK": 0.12,
+      "moonK": 0.15,
+      "cloudK": 0.7,
+      "cloudColor": "#ffd9c8",
+      "petalK": 0,
+      "leafK": 0,
+      "snowK": 0.22,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0.3,
+      "dustColor": "#fff0d0",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.16,
+      "ringColor": "#ffe0c0",
+      "godRayK": 0.35,
+      "lampK": 0.45,
+      "bloom": 0.5,
+      "vignette": 0.5,
+      "warmth": 0.42,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#ffe9dc",
+      "rimColor": "#ffd0a0",
+      "rimK": 0.55,
+      "desat": 0
+    },
+    "overcast": {
+      "skyTop": "#8e93ad",
+      "skyBot": "#cfc9d3",
+      "sunGlow": "#d8d4e0",
+      "sunGlowK": 0.15,
+      "fog": "#bbb7c6",
+      "fogDensity": 0.03,
+      "ground": "#93a08a",
+      "canopy": "#7a937c",
+      "canopyGlow": 0,
+      "trunk": "#6c5e58",
+      "grass": "#b9c97a",
+      "hemiSky": "#d3d3df",
+      "hemiGnd": "#6a6870",
+      "hemiInt": 1,
+      "sunColor": "#e0e0ea",
+      "sunInt": 0.6,
+      "sunAz": 160,
+      "sunEl": 40,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 1,
+      "cloudColor": "#a9a6b8",
+      "petalK": 0,
+      "leafK": 0.45,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0,
+      "dustColor": "#fff0d0",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.06,
+      "ringColor": "#c8d0ff",
+      "godRayK": 0,
+      "lampK": 0.5,
+      "bloom": 0.35,
+      "vignette": 0.55,
+      "warmth": 0.05,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#dcdde8",
+      "rimColor": "#ffe6c4",
+      "rimK": 0,
+      "desat": 0.22
+    },
+    "overcast2": {
+      "skyTop": "#6d7290",
+      "skyBot": "#aaa7b8",
+      "sunGlow": "#d8d4e0",
+      "sunGlowK": 0.15,
+      "fog": "#9d9aae",
+      "fogDensity": 0.034,
+      "ground": "#93a08a",
+      "canopy": "#7a937c",
+      "canopyGlow": 0,
+      "trunk": "#6c5e58",
+      "grass": "#b9c97a",
+      "hemiSky": "#d3d3df",
+      "hemiGnd": "#6a6870",
+      "hemiInt": 0.85,
+      "sunColor": "#e0e0ea",
+      "sunInt": 0.6,
+      "sunAz": 160,
+      "sunEl": 40,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 1,
+      "cloudColor": "#a9a6b8",
+      "petalK": 0,
+      "leafK": 0.3,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0,
+      "dustColor": "#fff0d0",
+      "bokehK": 0,
+      "bokehColor": "#ffd9b0",
+      "ringK": 0.06,
+      "ringColor": "#c8d0ff",
+      "godRayK": 0,
+      "lampK": 0.68,
+      "bloom": 0.35,
+      "vignette": 0.55,
+      "warmth": 0.05,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#cdd0de",
+      "rimColor": "#ffe6c4",
+      "rimK": 0,
+      "desat": 0.3
+    },
+    "rain": {
+      "skyTop": "#5d6480",
+      "skyBot": "#979db1",
+      "sunGlow": "#d8d4e0",
+      "sunGlowK": 0.15,
+      "fog": "#878da2",
+      "fogDensity": 0.038,
+      "ground": "#5f6873",
+      "canopy": "#5e7766",
+      "canopyGlow": 0,
+      "trunk": "#55494a",
+      "grass": "#b9c97a",
+      "hemiSky": "#aab2c8",
+      "hemiGnd": "#40444f",
+      "hemiInt": 0.85,
+      "sunColor": "#e0e0ea",
+      "sunInt": 0.35,
+      "sunAz": 160,
+      "sunEl": 40,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 1,
+      "cloudColor": "#7d8299",
+      "petalK": 0,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 1,
+      "fireflyK": 0,
+      "fireflyColor": "#ffe9a8",
+      "dustK": 0,
+      "dustColor": "#fff0d0",
+      "bokehK": 0.25,
+      "bokehColor": "#a8b8e0",
+      "ringK": 0.05,
+      "ringColor": "#b8c8ff",
+      "godRayK": 0,
+      "lampK": 0.88,
+      "bloom": 0.38,
+      "vignette": 0.62,
+      "warmth": 0,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#c3c9d8",
+      "rimColor": "#bcd0ff",
+      "rimK": 0.18,
+      "desat": 0.38
+    },
+    "golden": {
+      "skyTop": "#e8b98b",
+      "skyBot": "#fbe6c4",
+      "sunGlow": "#ffd296",
+      "sunGlowK": 1.1,
+      "fog": "#efd6b2",
+      "fogDensity": 0.024,
+      "ground": "#bda56c",
+      "canopy": "#cdb15a",
+      "canopyGlow": 0,
+      "trunk": "#8a6c56",
+      "grass": "#cdb466",
+      "hemiSky": "#ffe9cc",
+      "hemiGnd": "#7a6650",
+      "hemiInt": 1.05,
+      "sunColor": "#ffdca8",
+      "sunInt": 2,
+      "sunAz": 235,
+      "sunEl": 16,
+      "starK": 0,
+      "moonK": 0,
+      "cloudK": 0.7,
+      "cloudColor": "#ffe6cc",
+      "petalK": 0,
+      "leafK": 0.15,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0.75,
+      "fireflyColor": "#ffe9a0",
+      "dustK": 0.85,
+      "dustColor": "#ffe6b8",
+      "bokehK": 0.12,
+      "bokehColor": "#ffd9a0",
+      "ringK": 0.12,
+      "ringColor": "#ffe0b0",
+      "godRayK": 0.55,
+      "lampK": 0.35,
+      "bloom": 0.42,
+      "vignette": 0.5,
+      "warmth": 0.5,
+      "grain": 0.5,
+      "exposure": 0.86,
+      "charTint": "#fff0dc",
+      "rimColor": "#ffcf8a",
+      "rimK": 0.55,
+      "desat": 0
+    },
+    "stage": {
+      "skyTop": "#0a1029",
+      "skyBot": "#202d52",
+      "sunGlow": "#3a5a9a",
+      "sunGlowK": 0.2,
+      "fog": "#18213c",
+      "fogDensity": 0.028,
+      "ground": "#222a3f",
+      "canopy": "#33485a",
+      "canopyGlow": 0,
+      "trunk": "#6a5548",
+      "grass": "#b9c97a",
+      "hemiSky": "#4c628f",
+      "hemiGnd": "#1a1f2e",
+      "hemiInt": 0.75,
+      "sunColor": "#8fa8e0",
+      "sunInt": 0.6,
+      "sunAz": 200,
+      "sunEl": 35,
+      "starK": 1,
+      "moonK": 0.7,
+      "cloudK": 0.12,
+      "cloudColor": "#3d4a70",
+      "petalK": 0,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0.6,
+      "fireflyColor": "#a8ffe0",
+      "dustK": 0.2,
+      "dustColor": "#bfe8ff",
+      "bokehK": 0.06,
+      "bokehColor": "#ffd59a",
+      "ringK": 0.5,
+      "ringColor": "#ffd59a",
+      "godRayK": 0,
+      "lampK": 0,
+      "bloom": 0.55,
+      "vignette": 0.62,
+      "warmth": 0.15,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#c9d3f0",
+      "rimColor": "#ffd59a",
+      "rimK": 0.55,
+      "desat": 0
+    },
+    "dream": {
+      "skyTop": "#2f2556",
+      "skyBot": "#c98a7e",
+      "sunGlow": "#ffb980",
+      "sunGlowK": 0.42,
+      "fog": "#4f4066",
+      "fogDensity": 0.024,
+      "ground": "#3e3450",
+      "canopy": "#33485a",
+      "canopyGlow": 0,
+      "trunk": "#6a5548",
+      "grass": "#b9c97a",
+      "hemiSky": "#b89ac8",
+      "hemiGnd": "#3a3048",
+      "hemiInt": 0.85,
+      "sunColor": "#ffd4a0",
+      "sunInt": 1,
+      "sunAz": 180,
+      "sunEl": 3,
+      "starK": 0.7,
+      "moonK": 0.3,
+      "cloudK": 0.12,
+      "cloudColor": "#3d4a70",
+      "petalK": 0,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0.45,
+      "fireflyColor": "#ffd9a0",
+      "dustK": 0.45,
+      "dustColor": "#ffd9a0",
+      "bokehK": 0.08,
+      "bokehColor": "#ffcf90",
+      "ringK": 0.7,
+      "ringColor": "#ffd98f",
+      "godRayK": 0,
+      "lampK": 0,
+      "bloom": 0.5,
+      "vignette": 0.55,
+      "warmth": 0.4,
+      "grain": 0.5,
+      "exposure": 0.8,
+      "charTint": "#ffe6d6",
+      "rimColor": "#ffd08a",
+      "rimK": 0.75,
+      "desat": 0
+    },
+    "void": {
+      "skyTop": "#05060d",
+      "skyBot": "#0e0e1a",
+      "sunGlow": "#202040",
+      "sunGlowK": 0.1,
+      "fog": "#0a0a13",
+      "fogDensity": 0.035,
+      "ground": "#13131e",
+      "canopy": "#33485a",
+      "canopyGlow": 0,
+      "trunk": "#6a5548",
+      "grass": "#b9c97a",
+      "hemiSky": "#3c3c60",
+      "hemiGnd": "#0c0c14",
+      "hemiInt": 0.7,
+      "sunColor": "#8c92c8",
+      "sunInt": 0.7,
+      "sunAz": 15,
+      "sunEl": 28,
+      "starK": 0.25,
+      "moonK": 0,
+      "cloudK": 0,
+      "cloudColor": "#3d4a70",
+      "petalK": 0,
+      "leafK": 0,
+      "snowK": 0,
+      "rainK": 0,
+      "fireflyK": 0.08,
+      "fireflyColor": "#ffe0a8",
+      "dustK": 0.3,
+      "dustColor": "#ffe6c0",
+      "bokehK": 0,
+      "bokehColor": "#ffd59a",
+      "ringK": 0.18,
+      "ringColor": "#ffd59a",
+      "godRayK": 0,
+      "lampK": 0,
+      "bloom": 0.5,
+      "vignette": 0.85,
+      "warmth": 0.3,
+      "grain": 0.5,
+      "exposure": 0.88,
+      "charTint": "#efe6ff",
+      "rimColor": "#fff0d0",
+      "rimK": 0.4,
+      "desat": 0
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "t0": 0,
+      "t1": 1.829,
+      "name": "序 · 圆圈勾勒",
+      "lyric": "圆圈勾勒",
+      "world": "tree",
+      "env": [
+        [
+          0,
+          "mist"
+        ]
+      ],
+      "note": "高空俯瞰晨雾里的古树：地面金色年轮像笔锋一样一圈圈被勾勒出来，镜头缓缓下降，她小小的背影站在圈纹边缘",
+      "char": {
+        "pose": "back",
+        "x": 4.9,
+        "z": 5.8
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 0,
+            "p": [
+              3.4,
+              19.5,
+              27
+            ],
+            "l": [
+              1,
+              1.5,
+              2.5
+            ],
+            "fov": 44
+          },
+          {
+            "t": 1,
+            "p": [
+              3.6,
+              12.5,
+              23
+            ],
+            "l": [
+              1.4,
+              2.4,
+              2.6
+            ],
+            "fov": 42
+          },
+          {
+            "t": 1.829,
+            "p": [
+              3.8,
+              7.2,
+              19.4
+            ],
+            "l": [
+              1.8,
+              3,
+              2.8
+            ],
+            "fov": 40
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 0,
+          "text": "俯瞰晨雾：古树、长椅与路灯静立"
+        },
+        {
+          "t": 0.969,
+          "text": "「勾勒」：年轮由内向外逐圈描出，笔锋处闪亮"
+        },
+        {
+          "t": 1.4,
+          "text": "镜头下降，背影小小地站在圈纹边缘"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "t0": 1.829,
+      "t1": 3.168,
+      "name": "独行 · 成指纹",
+      "lyric": "成指纹",
+      "world": "tree",
+      "env": [
+        [
+          1.829,
+          "mist"
+        ],
+        [
+          2.2,
+          "spring",
+          0.9
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.45
+      },
+      "note": "叠化至侧面跟拍：她缓步走向古树；「指纹」落拍，一圈年轮波从树下荡出、漫过脚边",
+      "char": {
+        "pose": "walk",
+        "x": 4.9,
+        "z": 5.8,
+        "x1": 3,
+        "z1": 5.4,
+        "flipX": true
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 1.829,
+            "p": [
+              5.7,
+              1.5,
+              9.9
+            ],
+            "l": [
+              3.95,
+              1.32,
+              5.35
+            ],
+            "fov": 37
+          },
+          {
+            "t": 3.168,
+            "p": [
+              3.6,
+              1.58,
+              8.7
+            ],
+            "l": [
+              2.1,
+              1.55,
+              4.4
+            ],
+            "fov": 36
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 1.829,
+          "text": "叠化：侧面跟拍，她迎着古树缓步走近"
+        },
+        {
+          "t": 2.235,
+          "text": "「指纹」：年轮波从树根荡出，漫过脚下"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "t0": 3.168,
+      "t1": 5,
+      "name": "背影 · 望树",
+      "lyric": "印在我的",
+      "world": "tree",
+      "env": [
+        [
+          3.168,
+          "spring"
+        ]
+      ],
+      "note": "身后低机位缓推：花瓣与许愿丝带在风里晃，长椅空着，她静静望着那棵树",
+      "char": {
+        "pose": "back",
+        "x": 3,
+        "z": 5.4
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 3.168,
+            "p": [
+              1.2,
+              1.45,
+              7.3
+            ],
+            "l": [
+              -1.35,
+              1.9,
+              -5.5
+            ],
+            "fov": 38
+          },
+          {
+            "t": 5,
+            "p": [
+              0.7,
+              1.42,
+              5.6
+            ],
+            "l": [
+              -1,
+              2.25,
+              -5.5
+            ],
+            "fov": 38
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 3.168,
+          "text": "身后低机位，花瓣斜飘"
+        },
+        {
+          "t": 4.156,
+          "text": "缓推向背影，树冠在画面上方压下来"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "t0": 5,
+      "t1": 6.491,
+      "name": "嘴唇 · 指尖一印",
+      "lyric": "嘴唇",
+      "world": "tree",
+      "env": [
+        [
+          5,
+          "spring"
+        ],
+        [
+          5.5,
+          "memory",
+          0.9
+        ]
+      ],
+      "extras": {
+        "print": true
+      },
+      "note": "正面近景：她抬起指尖轻触嘴唇，一枚细小的光圈印在唇边——像年轮留下的指纹",
+      "char": {
+        "pose": "rig",
+        "x": 3,
+        "z": 5.4,
+        "sing": true,
+        "arms": [
+          [
+            5,
+            "rest"
+          ],
+          [
+            5.12,
+            "lips"
+          ]
+        ],
+        "face": [
+          [
+            5,
+            "neutral",
+            0.35
+          ],
+          [
+            5.6,
+            "sad",
+            0.2
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 5,
+            "p": [
+              0.32,
+              1.9,
+              2.95
+            ],
+            "l": [
+              0,
+              1.76,
+              0
+            ],
+            "fov": 33
+          },
+          {
+            "t": 6.491,
+            "p": [
+              0.12,
+              1.86,
+              2.48
+            ],
+            "l": [
+              0,
+              1.74,
+              0
+            ],
+            "fov": 33
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 5,
+          "text": "正面近景，眼神放低"
+        },
+        {
+          "t": 5.12,
+          "text": "「嘴唇」：指尖抬起，轻触唇边"
+        },
+        {
+          "t": 5.5,
+          "text": "一枚细小光圈印在唇上，随即淡去"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "t0": 6.491,
+      "t1": 8.191,
+      "name": "回忆 · 长椅旁",
+      "lyric": "回忆苦涩",
+      "world": "tree",
+      "env": [
+        [
+          6.491,
+          "memory"
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.7
+      },
+      "note": "叠化进回忆：长椅与暖灯旁，她侧身仰望树冠深处，画面褪成旧照片的暖色",
+      "char": {
+        "pose": "lookup",
+        "x": -1.1,
+        "z": 3.6
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 6.491,
+            "p": [
+              1.65,
+              1.55,
+              3.85
+            ],
+            "l": [
+              -0.4,
+              1.6,
+              -0.4
+            ],
+            "fov": 35
+          },
+          {
+            "t": 8.191,
+            "p": [
+              1,
+              1.68,
+              3.2
+            ],
+            "l": [
+              -0.2,
+              1.75,
+              -0.6
+            ],
+            "fov": 35
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 6.491,
+          "text": "叠化：色调褪暖，前景光斑浮动"
+        },
+        {
+          "t": 7.338,
+          "text": "「苦涩」：侧身仰望，镜头慢慢横移"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "t0": 8.191,
+      "t1": 9.632,
+      "name": "吻痕 · 抚心",
+      "lyric": "的吻痕",
+      "world": "tree",
+      "env": [
+        [
+          8.191,
+          "memory"
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.5
+      },
+      "note": "叠化回近景：她把手按在胸口，眉眼在回忆里蹙起，背景的长椅虚成一片暖雾",
+      "char": {
+        "pose": "rig",
+        "x": 3,
+        "z": 5.4,
+        "sing": true,
+        "arms": [
+          [
+            8.191,
+            "rest"
+          ],
+          [
+            8.45,
+            "touchChest"
+          ]
+        ],
+        "face": [
+          [
+            8.191,
+            "sad",
+            0.42
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 8.191,
+            "p": [
+              -0.62,
+              1.78,
+              2.75
+            ],
+            "l": [
+              0.05,
+              1.74,
+              0
+            ],
+            "fov": 32
+          },
+          {
+            "t": 9.632,
+            "p": [
+              -0.4,
+              1.76,
+              2.35
+            ],
+            "l": [
+              0.03,
+              1.73,
+              0
+            ],
+            "fov": 32
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 8.191,
+          "text": "叠化：左侧 3/4 近景"
+        },
+        {
+          "t": 8.45,
+          "text": "手按住胸口，眉眼低垂"
+        },
+        {
+          "t": 8.702,
+          "text": "「吻痕」：镜头再贴近一点"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "t0": 9.632,
+      "t1": 12.965,
+      "name": "树根 · 记忆入土",
+      "lyric": "是树根",
+      "world": "tree",
+      "env": [
+        [
+          9.632,
+          "spring"
+        ]
+      ],
+      "note": "形状匹配剪：胸口 → 树皮上的年轮刻痕；镜头沿根须下探，金色光点顺根须流进树心，再沿树干攀升到樱色树冠",
+      "cam": {
+        "keys": [
+          {
+            "t": 9.632,
+            "p": [
+              2.2,
+              1.42,
+              2.85
+            ],
+            "l": [
+              0.62,
+              1.44,
+              0.78
+            ],
+            "fov": 36
+          },
+          {
+            "t": 10.35,
+            "p": [
+              2.95,
+              0.6,
+              4.3
+            ],
+            "l": [
+              0.95,
+              0.32,
+              1.35
+            ],
+            "fov": 40
+          },
+          {
+            "t": 11.55,
+            "p": [
+              3.9,
+              2.3,
+              7
+            ],
+            "l": [
+              0.25,
+              3.3,
+              0.4
+            ],
+            "fov": 43
+          },
+          {
+            "t": 12.965,
+            "p": [
+              4.6,
+              6.6,
+              8.8
+            ],
+            "l": [
+              0,
+              9.6,
+              0
+            ],
+            "fov": 46
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 9.632,
+          "text": "树皮年轮刻痕微距（与上一镜胸口匹配剪）"
+        },
+        {
+          "t": 10.211,
+          "text": "「树根」：镜头下探根须，光点顺根流向树心"
+        },
+        {
+          "t": 10.85,
+          "text": "光点沿树干攀升"
+        },
+        {
+          "t": 11.6,
+          "text": "摇升至粉色树冠，光柱穿过枝叶"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "t0": 12.965,
+      "t1": 16.117,
+      "name": "春去秋来 · 延时",
+      "lyric": "春去秋来的茂盛",
+      "world": "tree",
+      "env": [
+        [
+          12.965,
+          "spring"
+        ],
+        [
+          13.45,
+          "summer",
+          0.85
+        ],
+        [
+          14.45,
+          "autumn",
+          0.7
+        ]
+      ],
+      "note": "一镜到底的延时摄影：她一动不动，树冠由樱粉染作浓绿再烧成金黄，云影飞驰，镜头缓缓横移",
+      "char": {
+        "pose": "rig",
+        "x": 3,
+        "z": 5.4,
+        "freeze": true,
+        "face": [
+          [
+            12.965,
+            "neutral",
+            0.15
+          ]
+        ]
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 12.965,
+            "p": [
+              -1.6,
+              2.4,
+              16.7
+            ],
+            "l": [
+              0.8,
+              4.3,
+              0
+            ],
+            "fov": 40
+          },
+          {
+            "t": 16.117,
+            "p": [
+              2.7,
+              2.8,
+              15
+            ],
+            "l": [
+              0.9,
+              4.5,
+              0.3
+            ],
+            "fov": 40
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 12.985,
+          "text": "「春去秋来」：延时开始，她静止不动"
+        },
+        {
+          "t": 13.45,
+          "text": "树冠转为盛夏浓绿"
+        },
+        {
+          "t": 14.45,
+          "text": "秋色铺开，落叶擦过镜头"
+        },
+        {
+          "t": 15.151,
+          "text": "「茂盛」：金红树冠撑满天际"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "t0": 16.117,
+      "t1": 19.55,
+      "name": "黄昏 · 被遮住",
+      "lyric": "却遮住了黄昏",
+      "world": "tree",
+      "env": [
+        [
+          16.117,
+          "dusk"
+        ],
+        [
+          18.15,
+          "dusk2",
+          1.1
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.6
+      },
+      "note": "叠化至逆光低机位：夕阳沉到粗壮的树干与茂密树冠后面，她只剩金边剪影；镜头左摇让长椅与路灯入画，「黄昏」一到，路灯闪了两下才亮起",
+      "char": {
+        "pose": "rig",
+        "x": 3,
+        "z": 5.4,
+        "sil": 0.5,
+        "face": [
+          [
+            16.117,
+            "neutral",
+            0.2
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 16.117,
+            "p": [
+              -0.95,
+              0.9,
+              4.5
+            ],
+            "l": [
+              0,
+              2.45,
+              -4
+            ],
+            "fov": 40
+          },
+          {
+            "t": 17.2,
+            "p": [
+              -0.7,
+              1.05,
+              3.95
+            ],
+            "l": [
+              0,
+              2.75,
+              -5.5
+            ],
+            "fov": 40
+          },
+          {
+            "t": 18,
+            "p": [
+              0.75,
+              1.55,
+              5.05
+            ],
+            "l": [
+              -2.6,
+              2,
+              -1.8
+            ],
+            "fov": 38
+          },
+          {
+            "t": 19.55,
+            "p": [
+              0.95,
+              1.65,
+              5.4
+            ],
+            "l": [
+              -2.8,
+              2.05,
+              -1.9
+            ],
+            "fov": 38
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 16.117,
+          "text": "叠化：低机位逆光，金边剪影"
+        },
+        {
+          "t": 16.655,
+          "text": "「遮住」：夕阳沉到树干后"
+        },
+        {
+          "t": 17.3,
+          "text": "镜头左摇，长椅与路灯入画"
+        },
+        {
+          "t": 18.065,
+          "text": "「黄昏」：路灯闪烁两下后亮起"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "t0": 19.55,
+      "t1": 22.742,
+      "name": "寒夜 · 剩我一个人",
+      "lyric": "寒夜剩我一个人",
+      "world": "tree",
+      "env": [
+        [
+          19.55,
+          "night"
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.7
+      },
+      "note": "叠化入雪夜：先看见路灯下空空的长椅，镜头摇向抱着双臂发抖的她，再一路升高拉远，雪野里只剩她一个",
+      "char": {
+        "pose": "rig",
+        "x": 3,
+        "z": 5.4,
+        "shiver": 1,
+        "arms": [
+          [
+            19.55,
+            "hug"
+          ]
+        ],
+        "face": [
+          [
+            19.55,
+            "sad",
+            0.55
+          ]
+        ]
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 19.55,
+            "p": [
+              0.6,
+              1.35,
+              9.9
+            ],
+            "l": [
+              -2.4,
+              0.95,
+              2.9
+            ],
+            "fov": 36
+          },
+          {
+            "t": 21.1,
+            "p": [
+              1.3,
+              1.5,
+              9.6
+            ],
+            "l": [
+              2.9,
+              1.4,
+              5.3
+            ],
+            "fov": 36
+          },
+          {
+            "t": 22.742,
+            "p": [
+              1.2,
+              5,
+              16
+            ],
+            "l": [
+              2.4,
+              1.6,
+              4.6
+            ],
+            "fov": 44
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 19.55,
+          "text": "叠化：雪落在空长椅与孤灯下"
+        },
+        {
+          "t": 20.416,
+          "text": "「剩」：镜头缓缓摇过雪地"
+        },
+        {
+          "t": 20.892,
+          "text": "「我」：抱紧双臂发抖的她入画"
+        },
+        {
+          "t": 21.31,
+          "text": "「一个人」：升高拉远，她缩成雪野一点"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "t0": 22.742,
+      "t1": 25.984,
+      "name": "等 · 清晨",
+      "lyric": "等清晨",
+      "world": "tree",
+      "env": [
+        [
+          22.742,
+          "night"
+        ],
+        [
+          23.29,
+          "dawn",
+          1.8
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.8
+      },
+      "note": "长叠化像等了一整夜：闭眼的近景里，地平线一点点亮起；「清晨」后她睁开眼，放下双臂，浅浅地笑",
+      "char": {
+        "pose": "rig",
+        "x": 3,
+        "z": 5.4,
+        "sing": true,
+        "arms": [
+          [
+            22.742,
+            "hug"
+          ],
+          [
+            24.3,
+            "rest"
+          ]
+        ],
+        "face": [
+          [
+            22.742,
+            "sad",
+            0.25,
+            1
+          ],
+          [
+            23.55,
+            "neutral",
+            0.2,
+            0
+          ],
+          [
+            24.35,
+            "happy",
+            0.42,
+            0
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 22.742,
+            "p": [
+              0.24,
+              1.92,
+              2.58
+            ],
+            "l": [
+              0,
+              1.82,
+              0
+            ],
+            "fov": 32
+          },
+          {
+            "t": 23.85,
+            "p": [
+              0.16,
+              1.9,
+              2.46
+            ],
+            "l": [
+              0,
+              1.82,
+              0
+            ],
+            "fov": 32
+          },
+          {
+            "t": 25.984,
+            "p": [
+              -0.38,
+              1.8,
+              3.35
+            ],
+            "l": [
+              0,
+              1.72,
+              0
+            ],
+            "fov": 34
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 22.742,
+          "text": "长叠化：闭眼等待，雪还在下"
+        },
+        {
+          "t": 23.29,
+          "text": "「清晨」：晨光染上脸颊"
+        },
+        {
+          "t": 23.6,
+          "text": "睁眼，放下双臂"
+        },
+        {
+          "t": 24.35,
+          "text": "镜头缓缓后拉，嘴角弯起"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "t0": 25.984,
+      "t1": 29.287,
+      "name": "逆风 · 世间最毒",
+      "lyric": "世间最毒的仇恨",
+      "world": "tree",
+      "env": [
+        [
+          25.984,
+          "overcast"
+        ],
+        [
+          28.23,
+          "overcast2",
+          0.9
+        ]
+      ],
+      "note": "雷声里天色陡然转灰；她侧身迎风向前，长发与丝带向后扬起，镜头平行跟拍",
+      "char": {
+        "pose": "walk",
+        "x": 3.6,
+        "z": 5.9,
+        "x1": 1.3,
+        "z1": 4.85,
+        "flipX": true
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 25.984,
+            "p": [
+              2.7,
+              1.5,
+              10
+            ],
+            "l": [
+              3.45,
+              1.45,
+              5.85
+            ],
+            "fov": 37
+          },
+          {
+            "t": 27.6,
+            "p": [
+              1.75,
+              1.55,
+              9.45
+            ],
+            "l": [
+              2.4,
+              1.48,
+              5.35
+            ],
+            "fov": 36.5
+          },
+          {
+            "t": 29.287,
+            "p": [
+              0.45,
+              1.6,
+              8.95
+            ],
+            "l": [
+              1.35,
+              1.5,
+              4.9
+            ],
+            "fov": 36
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 25.984,
+          "text": "雷声，天色转灰"
+        },
+        {
+          "t": 26.883,
+          "text": "「最毒」：狂风卷起落叶与丝带"
+        },
+        {
+          "t": 28.23,
+          "text": "「仇恨」：她仍逆风向前"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "t0": 29.287,
+      "t1": 32.589,
+      "name": "有缘无分 · 断弦",
+      "lyric": "是有缘却无分",
+      "world": "tree",
+      "env": [
+        [
+          29.287,
+          "overcast2"
+        ]
+      ],
+      "note": "对称正面缓推：暖金与冰蓝两盏光从两侧靠近，金丝牵连；「却」时几乎相触，「无分」时丝线断开，光擦肩而过",
+      "char": {
+        "pose": "rig",
+        "x": 1.3,
+        "z": 4.85,
+        "arms": [
+          [
+            29.287,
+            "rest"
+          ],
+          [
+            30.1,
+            "touchChest"
+          ]
+        ],
+        "face": [
+          [
+            29.287,
+            "sad",
+            0.45
+          ],
+          [
+            31.19,
+            "sad",
+            0.62
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 29.287,
+            "p": [
+              0,
+              1.7,
+              5
+            ],
+            "l": [
+              0,
+              1.66,
+              0
+            ],
+            "fov": 36
+          },
+          {
+            "t": 30.697,
+            "p": [
+              0,
+              1.74,
+              4.3
+            ],
+            "l": [
+              0,
+              1.68,
+              0
+            ],
+            "fov": 36
+          },
+          {
+            "t": 32.589,
+            "p": [
+              -0.12,
+              1.8,
+              3.4
+            ],
+            "l": [
+              0,
+              1.72,
+              0
+            ],
+            "fov": 35
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 29.307,
+          "text": "对称构图，两盏光从画外飞入"
+        },
+        {
+          "t": 29.832,
+          "text": "「有缘」：金丝牵起"
+        },
+        {
+          "t": 30.697,
+          "text": "「却」：两光几乎相触"
+        },
+        {
+          "t": 31.19,
+          "text": "「无分」：丝线断裂，光擦肩远去"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "t0": 32.589,
+      "t1": 35.821,
+      "name": "落雨 · 从未心疼",
+      "lyric": "可惜你从未心疼",
+      "world": "tree",
+      "env": [
+        [
+          32.589,
+          "overcast2"
+        ],
+        [
+          32.62,
+          "rain",
+          0.55
+        ]
+      ],
+      "note": "雨落下来，镜头从中景一路推到泪光特写；「心疼」处两声心跳，蓝色年轮在雨地漾开",
+      "char": {
+        "pose": "rig",
+        "x": 1.3,
+        "z": 4.85,
+        "sing": true,
+        "face": [
+          [
+            32.589,
+            "sad",
+            0.7
+          ],
+          [
+            34.778,
+            "sad",
+            0.95
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 32.589,
+            "p": [
+              -0.65,
+              1.62,
+              4.1
+            ],
+            "l": [
+              0,
+              1.6,
+              0
+            ],
+            "fov": 36
+          },
+          {
+            "t": 34.778,
+            "p": [
+              -0.22,
+              1.88,
+              2.48
+            ],
+            "l": [
+              0,
+              1.82,
+              0
+            ],
+            "fov": 32
+          },
+          {
+            "t": 35.821,
+            "p": [
+              -0.1,
+              1.88,
+              2.22
+            ],
+            "l": [
+              0,
+              1.84,
+              0
+            ],
+            "fov": 31
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 32.609,
+          "text": "「可惜」：中景，雨幕落下"
+        },
+        {
+          "t": 32.8,
+          "text": "雷光一闪"
+        },
+        {
+          "t": 34.778,
+          "text": "「心疼」：推至泪光特写，心跳两声"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "t0": 35.821,
+      "t1": 37.35,
+      "name": "我的笨 · 灯下的笨鱼",
+      "lyric": "我的",
+      "world": "tree",
+      "env": [
+        [
+          35.821,
+          "rain"
+        ]
+      ],
+      "extras": {
+        "benyu": true
+      },
+      "note": "她抱膝蜷在雨里；远处路灯下的长椅上坐着笨鱼——不靠近、脚下没有影子。笨鱼把碗往前推了一点，又收回去；长椅上的纸条被风卷起",
+      "char": {
+        "pose": "sit",
+        "x": 2.7,
+        "z": 3.4
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 35.821,
+            "p": [
+              5.6,
+              1,
+              9.6
+            ],
+            "l": [
+              0,
+              0.9,
+              3
+            ],
+            "fov": 38
+          },
+          {
+            "t": 37.35,
+            "p": [
+              3,
+              0.95,
+              7.3
+            ],
+            "l": [
+              -1.9,
+              0.85,
+              3.1
+            ],
+            "fov": 30
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 35.841,
+          "text": "「我的」：低机位，抱膝的她与积水倒影"
+        },
+        {
+          "t": 36.35,
+          "text": "灯下长椅：笨鱼把碗往前推了一点"
+        },
+        {
+          "t": 36.75,
+          "text": "又收了回去"
+        },
+        {
+          "t": 36.85,
+          "text": "「笨」：长椅上的纸条被风卷起"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "t0": 37.35,
+      "t1": 39.053,
+      "name": "纸条 · 这个错",
+      "lyric": "笨",
+      "world": "tree",
+      "env": [
+        [
+          37.35,
+          "rain"
+        ]
+      ],
+      "note": "纸条落进她脚边的积水里：「这个错，不是你的。」——笨鱼说不出话，只能写在纸上",
+      "char": {
+        "pose": "sit",
+        "x": 2.7,
+        "z": 3.4
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 37.35,
+            "p": [
+              2.45,
+              1.25,
+              5.05
+            ],
+            "l": [
+              2,
+              0.25,
+              4.35
+            ],
+            "fov": 36
+          },
+          {
+            "t": 37.75,
+            "p": [
+              2.32,
+              0.95,
+              4.85
+            ],
+            "l": [
+              2,
+              0.05,
+              4.35
+            ],
+            "fov": 34
+          },
+          {
+            "t": 39.053,
+            "p": [
+              2.22,
+              0.78,
+              4.66
+            ],
+            "l": [
+              2,
+              0.03,
+              4.36
+            ],
+            "fov": 33
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 37.35,
+          "text": "纸条打着旋落下"
+        },
+        {
+          "t": 37.55,
+          "text": "落进积水，涟漪散开"
+        },
+        {
+          "t": 37.75,
+          "text": "字迹显现：这个错，不是你的。"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "t0": 39.053,
+      "t1": 42.326,
+      "name": "荒草丛生 · 青春",
+      "lyric": "荒草丛生的青春",
+      "world": "tree",
+      "env": [
+        [
+          39.053,
+          "rain"
+        ],
+        [
+          39.3,
+          "golden",
+          1.8
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.7
+      },
+      "note": "叠化为延时：纸条留在前景，雨停放晴，荒草把它一点点盖住、高过她的肩；「青春」时萤火升起",
+      "char": {
+        "pose": "sit",
+        "x": 2.7,
+        "z": 3.4,
+        "freeze": true
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 39.053,
+            "p": [
+              -2.3,
+              0.32,
+              3.5
+            ],
+            "l": [
+              -0.2,
+              0.22,
+              0.5
+            ],
+            "fov": 36
+          },
+          {
+            "t": 40.885,
+            "p": [
+              -2,
+              0.62,
+              3.2
+            ],
+            "l": [
+              0,
+              0.6,
+              0
+            ],
+            "fov": 37
+          },
+          {
+            "t": 42.326,
+            "p": [
+              -1.5,
+              1.05,
+              2.85
+            ],
+            "l": [
+              0.05,
+              0.95,
+              0
+            ],
+            "fov": 38
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 39.073,
+          "text": "叠化：纸条在前景，雨歇放晴"
+        },
+        {
+          "t": 39.956,
+          "text": "「丛生」：荒草延时疯长，盖住纸条"
+        },
+        {
+          "t": 41.337,
+          "text": "「青春」：萤火从草海升起"
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "t0": 42.326,
+      "t1": 44,
+      "name": "倒也 · 金田漫步",
+      "lyric": "倒也过的",
+      "world": "tree",
+      "env": [
+        [
+          42.326,
+          "golden"
+        ]
+      ],
+      "note": "平行跟拍：她起身穿过齐膝的金色荒草，白山茶开在脚边，步子很轻",
+      "char": {
+        "pose": "walk",
+        "x": 1.7,
+        "z": 4.85,
+        "x1": 2.85,
+        "z1": 5.3,
+        "flipX": false
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 42.326,
+            "p": [
+              0.9,
+              1.38,
+              8.9
+            ],
+            "l": [
+              1.7,
+              1.28,
+              4.85
+            ],
+            "fov": 36
+          },
+          {
+            "t": 44,
+            "p": [
+              2.6,
+              1.48,
+              8.75
+            ],
+            "l": [
+              2.85,
+              1.3,
+              5.3
+            ],
+            "fov": 36
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 42.346,
+          "text": "「倒也」：平行跟拍，缓步穿过草浪"
+        },
+        {
+          "t": 43.352,
+          "text": "「过的」：路过白山茶"
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "t0": 44,
+      "t1": 45.538,
+      "name": "安稳 · 合掌",
+      "lyric": "安稳",
+      "world": "tree",
+      "env": [
+        [
+          44,
+          "golden"
+        ]
+      ],
+      "note": "正面中近景：双手轻合在胸前，浅浅地笑，年轮微光拂过草尖",
+      "char": {
+        "pose": "rig",
+        "x": 3,
+        "z": 5.4,
+        "sing": true,
+        "arms": [
+          [
+            44,
+            "rest"
+          ],
+          [
+            44.327,
+            "chest"
+          ]
+        ],
+        "face": [
+          [
+            44,
+            "happy",
+            0.3
+          ],
+          [
+            44.327,
+            "happy",
+            0.45
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 44,
+            "p": [
+              0.6,
+              1.55,
+              4
+            ],
+            "l": [
+              0,
+              1.5,
+              0
+            ],
+            "fov": 35
+          },
+          {
+            "t": 45.538,
+            "p": [
+              0.22,
+              1.6,
+              3.3
+            ],
+            "l": [
+              0,
+              1.52,
+              0
+            ],
+            "fov": 35
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 44,
+          "text": "正面中近景"
+        },
+        {
+          "t": 44.327,
+          "text": "「安稳」：双手合拢，嘴角弯起"
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "t0": 45.538,
+      "t1": 49.255,
+      "name": "陪着我的 · 古树化光",
+      "lyric": "代替你陪着我的·是",
+      "world": "tree",
+      "env": [
+        [
+          45.538,
+          "golden"
+        ]
+      ],
+      "note": "她伸手扶住树干；「陪着」时整棵树亮起回应；镜头压低仰拍掠过她，树冠越来越亮，直到化作一片光",
+      "char": {
+        "pose": "rig",
+        "x": 1.55,
+        "z": 0.75,
+        "arms": [
+          [
+            45.538,
+            "rest"
+          ],
+          [
+            45.85,
+            "touchSide"
+          ]
+        ],
+        "face": [
+          [
+            45.538,
+            "neutral",
+            0.2
+          ],
+          [
+            46.852,
+            "happy",
+            0.35
+          ],
+          [
+            48.81,
+            "surprised",
+            0.25
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 45.538,
+            "p": [
+              1.55,
+              1.55,
+              4.2
+            ],
+            "l": [
+              -0.62,
+              1.55,
+              0
+            ],
+            "fov": 37
+          },
+          {
+            "t": 46.852,
+            "p": [
+              1.1,
+              1.42,
+              3.5
+            ],
+            "l": [
+              -0.75,
+              1.95,
+              0
+            ],
+            "fov": 38
+          },
+          {
+            "t": 48.2,
+            "p": [
+              1.65,
+              0.95,
+              3.05
+            ],
+            "l": [
+              -1.2,
+              4.3,
+              -0.6
+            ],
+            "fov": 42
+          },
+          {
+            "t": 49.255,
+            "p": [
+              2.6,
+              1.55,
+              6.6
+            ],
+            "l": [
+              -0.8,
+              4.6,
+              -0.6
+            ],
+            "fov": 46
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 45.558,
+          "text": "「代替」：伸手扶住树干"
+        },
+        {
+          "t": 46.852,
+          "text": "「陪着」：树冠金光回应"
+        },
+        {
+          "t": 47.816,
+          "text": "镜头压低，仰拍掠过她的头顶"
+        },
+        {
+          "t": 48.83,
+          "text": "「是」：强光自树心漫出"
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "t0": 49.255,
+      "t1": 51.378,
+      "name": "年轮 · 舞台",
+      "lyric": "年轮",
+      "world": "stump",
+      "env": [
+        [
+          49.255,
+          "stage"
+        ]
+      ],
+      "note": "闪白——古树化作巨大的年轮树桩，十六圈金环由内向外依次点亮，她张开双臂；镜头升高后拉",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "arms": [
+          [
+            49.255,
+            "open"
+          ],
+          [
+            50.4,
+            "rest"
+          ]
+        ],
+        "face": [
+          [
+            49.255,
+            "surprised",
+            0.35
+          ],
+          [
+            50.3,
+            "neutral",
+            0.3
+          ]
+        ]
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 49.255,
+            "p": [
+              0,
+              2.25,
+              6.4
+            ],
+            "l": [
+              0,
+              1.75,
+              1
+            ],
+            "fov": 42
+          },
+          {
+            "t": 51.378,
+            "p": [
+              0.6,
+              5.6,
+              14.4
+            ],
+            "l": [
+              0,
+              1.5,
+              0
+            ],
+            "fov": 46
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 49.255,
+          "text": "「年轮」：闪白，树桩舞台出现"
+        },
+        {
+          "t": 49.36,
+          "text": "金环由内向外点亮"
+        },
+        {
+          "t": 50.4,
+          "text": "镜头升高后拉，她放下双臂"
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "t0": 51.378,
+      "t1": 54.69,
+      "name": "数着 · 一圈圈",
+      "lyric": "数着一圈圈年轮",
+      "world": "stump",
+      "env": [
+        [
+          51.378,
+          "stage"
+        ]
+      ],
+      "note": "沿年轮外缘缓慢环绕：她伸指去数，每数一圈就亮一圈，金色沙漏浮起",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "arms": [
+          [
+            51.378,
+            "rest"
+          ],
+          [
+            51.75,
+            "point"
+          ]
+        ],
+        "face": [
+          [
+            51.378,
+            "neutral",
+            0.5
+          ]
+        ]
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 51.378,
+            "p": [
+              6.6,
+              1.75,
+              6
+            ],
+            "l": [
+              0,
+              1.6,
+              1
+            ],
+            "fov": 38
+          },
+          {
+            "t": 52.95,
+            "p": [
+              4.3,
+              2.2,
+              8.3
+            ],
+            "l": [
+              0,
+              1.5,
+              1
+            ],
+            "fov": 38
+          },
+          {
+            "t": 54.69,
+            "p": [
+              1.4,
+              2.6,
+              9.1
+            ],
+            "l": [
+              0,
+              1.42,
+              1.1
+            ],
+            "fov": 37
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 51.398,
+          "text": "「数着」：环绕机位，伸指"
+        },
+        {
+          "t": 52.32,
+          "text": "第一圈"
+        },
+        {
+          "t": 52.72,
+          "text": "第二圈"
+        },
+        {
+          "t": 53.12,
+          "text": "第三圈，沙漏浮现"
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "t0": 54.69,
+      "t1": 56.362,
+      "name": "我认真 · 凝视",
+      "lyric": "我认真",
+      "world": "stump",
+      "env": [
+        [
+          54.69,
+          "stage"
+        ]
+      ],
+      "note": "正面特写：脚下金光从下方勾出轮廓，眼神笃定",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "sing": true,
+        "face": [
+          [
+            54.69,
+            "neutral",
+            0.9
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 54.69,
+            "p": [
+              0.26,
+              1.94,
+              2.5
+            ],
+            "l": [
+              0,
+              1.88,
+              0
+            ],
+            "fov": 31
+          },
+          {
+            "t": 56.362,
+            "p": [
+              0.1,
+              1.9,
+              2.2
+            ],
+            "l": [
+              0,
+              1.88,
+              0
+            ],
+            "fov": 31
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 54.71,
+          "text": "特写，金色底光"
+        },
+        {
+          "t": 55.182,
+          "text": "「认真」：镜头再贴近"
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "t0": 56.362,
+      "t1": 59.473,
+      "name": "封存 · 琥珀沉入树心",
+      "lyric": "将心事都封存",
+      "world": "stump",
+      "env": [
+        [
+          56.362,
+          "stage"
+        ]
+      ],
+      "note": "琥珀心事在掌心发光；「封存」时她低头鞠身，镜头跟着琥珀一路下沉，没入年轮，荡出金色圆浪",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "arms": [
+          [
+            56.362,
+            "rest"
+          ],
+          [
+            56.65,
+            "chest"
+          ],
+          [
+            58.358,
+            "bow"
+          ]
+        ],
+        "face": [
+          [
+            56.362,
+            "sad",
+            0.3
+          ],
+          [
+            58.358,
+            "neutral",
+            0.3,
+            1
+          ],
+          [
+            59.1,
+            "neutral",
+            0.3
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 56.362,
+            "p": [
+              -0.35,
+              1.62,
+              3.25
+            ],
+            "l": [
+              0,
+              1.4,
+              0
+            ],
+            "fov": 35
+          },
+          {
+            "t": 58.358,
+            "p": [
+              -0.1,
+              1.42,
+              2.8
+            ],
+            "l": [
+              0,
+              1.15,
+              0
+            ],
+            "fov": 35
+          },
+          {
+            "t": 59.473,
+            "p": [
+              0.35,
+              1.3,
+              3.1
+            ],
+            "l": [
+              0,
+              0.95,
+              0.2
+            ],
+            "fov": 36
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 56.848,
+          "text": "「心事」：琥珀晶在掌心凝成"
+        },
+        {
+          "t": 58.358,
+          "text": "「封存」：低头鞠身"
+        },
+        {
+          "t": 58.62,
+          "text": "琥珀没入树心，金色圆浪荡开"
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "t0": 59.473,
+      "t1": 61.376,
+      "name": "密密麻麻 · 俯瞰",
+      "lyric": "密密麻麻",
+      "world": "stump",
+      "env": [
+        [
+          59.473,
+          "stage"
+        ]
+      ],
+      "note": "天顶俯瞰旋转上升：64 道细密金纹从圆心向外燃满木桩，她是圆心旁小小的一点",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "full": true,
+        "face": [
+          [
+            59.473,
+            "neutral",
+            0.4
+          ]
+        ]
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 59.473,
+            "p": [
+              1.4,
+              9,
+              4
+            ],
+            "l": [
+              0,
+              0.9,
+              0.6
+            ],
+            "fov": 42
+          },
+          {
+            "t": 61.376,
+            "p": [
+              -0.6,
+              16.8,
+              4.7
+            ],
+            "l": [
+              0,
+              0.9,
+              0.4
+            ],
+            "fov": 46
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 59.493,
+          "text": "「密密麻麻」：细纹由内向外燃满"
+        },
+        {
+          "t": 60.5,
+          "text": "镜头旋转上升"
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "t0": 61.376,
+      "t1": 64.397,
+      "name": "是我的自尊 · 顶光",
+      "lyric": "是我的自尊",
+      "world": "stump",
+      "env": [
+        [
+          61.376,
+          "stage"
+        ]
+      ],
+      "note": "镜头从高处降下，绒布幕布在暗处现身；「自尊」时一道顶光落下，压到低机位仰拍，她站得笔直",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "sing": true,
+        "arms": [
+          [
+            61.376,
+            "down"
+          ]
+        ],
+        "face": [
+          [
+            61.376,
+            "neutral",
+            0.7
+          ],
+          [
+            62.914,
+            "neutral",
+            0.9
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 61.376,
+            "p": [
+              -0.8,
+              5.6,
+              6.8
+            ],
+            "l": [
+              0,
+              1.1,
+              0
+            ],
+            "fov": 41
+          },
+          {
+            "t": 62.914,
+            "p": [
+              0,
+              1.5,
+              4.4
+            ],
+            "l": [
+              0,
+              1.62,
+              0
+            ],
+            "fov": 37
+          },
+          {
+            "t": 64.397,
+            "p": [
+              0,
+              0.8,
+              3.5
+            ],
+            "l": [
+              0,
+              1.98,
+              0
+            ],
+            "fov": 34
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 61.376,
+          "text": "「是」：高处缓降，幕布显现"
+        },
+        {
+          "t": 62.914,
+          "text": "「自尊」：顶光轰然落下"
+        },
+        {
+          "t": 63.6,
+          "text": "压到低机位仰拍"
+        }
+      ]
+    },
+    {
+      "id": "S27",
+      "t0": 64.397,
+      "t1": 67.8,
+      "name": "修改 · 一次次离分",
+      "lyric": "修改一次次离分",
+      "world": "stump",
+      "env": [
+        [
+          64.397,
+          "stage"
+        ]
+      ],
+      "note": "手稿纸页从年轮中盘旋飞起；镜头绕她半圈，每一个重音年轮都晃动着被重写",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "face": [
+          [
+            64.397,
+            "neutral",
+            0.35
+          ],
+          [
+            66.763,
+            "sad",
+            0.4
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 64.397,
+            "p": [
+              -2.6,
+              1.65,
+              3.6
+            ],
+            "l": [
+              0.2,
+              1.9,
+              0
+            ],
+            "fov": 38
+          },
+          {
+            "t": 66,
+            "p": [
+              -1.2,
+              1.9,
+              4.25
+            ],
+            "l": [
+              0.1,
+              2.05,
+              0
+            ],
+            "fov": 38
+          },
+          {
+            "t": 67.8,
+            "p": [
+              0.7,
+              1.78,
+              3.65
+            ],
+            "l": [
+              0,
+              1.85,
+              0
+            ],
+            "fov": 36
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 64.417,
+          "text": "「修改」：纸页飞起，年轮晃动"
+        },
+        {
+          "t": 65.347,
+          "text": "「一次次」：环绕半圈"
+        },
+        {
+          "t": 66.763,
+          "text": "「离分」：最后一次震荡，她垂下眼"
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "t0": 67.8,
+      "t1": 69.371,
+      "name": "我承认 · 闭眼",
+      "lyric": "我承认",
+      "world": "stump",
+      "env": [
+        [
+          67.8,
+          "stage"
+        ]
+      ],
+      "note": "极近特写：她闭上眼，轻轻点头",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "sing": true,
+        "face": [
+          [
+            67.8,
+            "sad",
+            0.45
+          ],
+          [
+            67.95,
+            "sad",
+            0.45,
+            1
+          ],
+          [
+            68.75,
+            "sad",
+            0.4
+          ]
+        ],
+        "dip": [
+          [
+            68.313,
+            1
+          ],
+          [
+            68.75,
+            0
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 67.8,
+            "p": [
+              -0.2,
+              1.93,
+              2.42
+            ],
+            "l": [
+              0,
+              1.88,
+              0
+            ],
+            "fov": 31
+          },
+          {
+            "t": 69.371,
+            "p": [
+              -0.1,
+              1.9,
+              2.2
+            ],
+            "l": [
+              0,
+              1.88,
+              0
+            ],
+            "fov": 31
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 67.82,
+          "text": "特写，闭眼"
+        },
+        {
+          "t": 68.313,
+          "text": "「承认」：轻轻点头"
+        }
+      ]
+    },
+    {
+      "id": "S29",
+      "t0": 69.371,
+      "t1": 70.815,
+      "name": "幻想 · 天灯升起",
+      "lyric": "曾幻想",
+      "world": "stump",
+      "env": [
+        [
+          69.371,
+          "stage"
+        ],
+        [
+          69.4,
+          "dream",
+          1.1
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.6
+      },
+      "note": "叠化入梦：天灯从年轮四周缓缓升起，她侧身仰望，头顶浮现三重光环",
+      "char": {
+        "pose": "lookup",
+        "x": 0,
+        "z": 1.2
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 69.371,
+            "p": [
+              -1.1,
+              1.15,
+              3.8
+            ],
+            "l": [
+              0.1,
+              2.15,
+              0
+            ],
+            "fov": 39
+          },
+          {
+            "t": 70.815,
+            "p": [
+              -0.5,
+              1.55,
+              4.45
+            ],
+            "l": [
+              0,
+              2.6,
+              0
+            ],
+            "fov": 39
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 69.391,
+          "text": "「曾」：叠化入梦，暖灯升起"
+        },
+        {
+          "t": 69.851,
+          "text": "「幻想」：光环浮现"
+        }
+      ]
+    },
+    {
+      "id": "S30",
+      "t0": 70.815,
+      "t1": 72.472,
+      "name": "永恒 · 张开双臂",
+      "lyric": "过永恒",
+      "world": "stump",
+      "env": [
+        [
+          70.815,
+          "dream"
+        ]
+      ],
+      "note": "宏大拉远：她向星空张开双臂笑着，光环在「永恒」处闪亮",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "arms": [
+          [
+            70.815,
+            "reach"
+          ]
+        ],
+        "face": [
+          [
+            70.815,
+            "joy",
+            0.65
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 70.815,
+            "p": [
+              0,
+              1.4,
+              4.3
+            ],
+            "l": [
+              0,
+              2.2,
+              0
+            ],
+            "fov": 40
+          },
+          {
+            "t": 72.472,
+            "p": [
+              0,
+              3.6,
+              7.8
+            ],
+            "l": [
+              0,
+              3.5,
+              -1
+            ],
+            "fov": 44
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 70.815,
+          "text": "「过」：张开双臂"
+        },
+        {
+          "t": 71.378,
+          "text": "「永恒」：光环闪耀，镜头升高拉远"
+        }
+      ]
+    },
+    {
+      "id": "S31",
+      "t0": 72.472,
+      "t1": 74.356,
+      "name": "梦碎 · 灯灭",
+      "lyric": "可惜从没人",
+      "world": "stump",
+      "env": [
+        [
+          72.472,
+          "dream"
+        ],
+        [
+          72.55,
+          "void",
+          1.4
+        ]
+      ],
+      "note": "光环碎散，天灯一盏一盏熄灭，她慢慢放下双臂",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "arms": [
+          [
+            72.472,
+            "reach"
+          ],
+          [
+            72.72,
+            "rest"
+          ]
+        ],
+        "face": [
+          [
+            72.472,
+            "joy",
+            0.35
+          ],
+          [
+            72.7,
+            "sad",
+            0.6
+          ]
+        ]
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 72.472,
+            "p": [
+              0,
+              2.2,
+              8.2
+            ],
+            "l": [
+              0,
+              2.6,
+              0
+            ],
+            "fov": 40
+          },
+          {
+            "t": 74.356,
+            "p": [
+              0.35,
+              1.9,
+              7.5
+            ],
+            "l": [
+              0,
+              2.2,
+              0
+            ],
+            "fov": 40
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 72.492,
+          "text": "「可惜」：光环碎散"
+        },
+        {
+          "t": 72.6,
+          "text": "天灯逐一熄灭"
+        },
+        {
+          "t": 73.474,
+          "text": "「从没人」：她放下双臂"
+        }
+      ]
+    },
+    {
+      "id": "S32",
+      "t0": 74.356,
+      "t1": 77.195,
+      "name": "陪我演 · 空座剧场",
+      "lyric": "陪我演这",
+      "world": "stump",
+      "env": [
+        [
+          74.356,
+          "void"
+        ]
+      ],
+      "tin": {
+        "type": "dissolve",
+        "dur": 0.5
+      },
+      "note": "叠化到观众席最后一排：绒布幕布与一排排空座，镜头沿中央过道慢慢推向舞台；「演」时她对着空座深深鞠躬",
+      "char": {
+        "pose": "rig",
+        "x": 0,
+        "z": 1.2,
+        "arms": [
+          [
+            74.356,
+            "rest"
+          ],
+          [
+            76.231,
+            "bow"
+          ]
+        ],
+        "face": [
+          [
+            74.356,
+            "neutral",
+            0.35
+          ],
+          [
+            76.231,
+            "neutral",
+            0.3,
+            1
+          ]
+        ],
+        "dip": [
+          [
+            76.28,
+            1
+          ]
+        ]
+      },
+      "cam": {
+        "keys": [
+          {
+            "t": 74.356,
+            "p": [
+              -1.8,
+              2.3,
+              13.8
+            ],
+            "l": [
+              0,
+              1.35,
+              1.8
+            ],
+            "fov": 38
+          },
+          {
+            "t": 75.773,
+            "p": [
+              -0.6,
+              2,
+              11.2
+            ],
+            "l": [
+              0,
+              1.42,
+              1.5
+            ],
+            "fov": 37
+          },
+          {
+            "t": 77.195,
+            "p": [
+              0,
+              1.72,
+              8.3
+            ],
+            "l": [
+              0,
+              1.45,
+              1.25
+            ],
+            "fov": 36
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 74.356,
+          "text": "叠化：观众席深处，空座无人"
+        },
+        {
+          "t": 75.337,
+          "text": "「陪」：沿中央过道推进"
+        },
+        {
+          "t": 76.231,
+          "text": "「演」：深深鞠躬谢幕"
+        }
+      ]
+    },
+    {
+      "id": "S33",
+      "t0": 77.195,
+      "t1": 78.878,
+      "name": "剧本 · 背影落幕",
+      "lyric": "剧本",
+      "world": "stump",
+      "env": [
+        [
+          77.195,
+          "void"
+        ]
+      ],
+      "note": "从她身后望向空荡荡的观众席，年轮由外向内逐圈熄灭，聚光灯合拢",
+      "char": {
+        "pose": "back",
+        "x": 0,
+        "z": 1.2
+      },
+      "cam": {
+        "rel": true,
+        "keys": [
+          {
+            "t": 77.195,
+            "p": [
+              0.35,
+              1.5,
+              -3.4
+            ],
+            "l": [
+              0,
+              1.2,
+              6
+            ],
+            "fov": 38
+          },
+          {
+            "t": 78.878,
+            "p": [
+              0.2,
+              1.75,
+              -4.8
+            ],
+            "l": [
+              0,
+              1,
+              8.5
+            ],
+            "fov": 38
+          }
+        ]
+      },
+      "beats": [
+        {
+          "t": 77.195,
+          "text": "「剧本」：反打背影"
+        },
+        {
+          "t": 77.6,
+          "text": "年轮由外向内熄灭"
+        },
+        {
+          "t": 78,
+          "text": "片尾字卡"
+        }
+      ]
+    }
+  ]
+}
