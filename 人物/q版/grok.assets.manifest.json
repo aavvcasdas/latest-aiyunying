@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "character": "grok",
+  "type": "standalone-static",
+  "source": "人物/生成/grok_绿幕_Q版.png",
+  "sourceSha256": "b3a8bcabca2e7ea5c2d1b943b28a326ab8b033c1131cd9c08290380df13d0f80",
+  "file": "人物/q版/grok.png",
+  "sha256": "95898412f4c47431f6941f857dc67a9548a558ad3f2a18226a6560289fbf3f3a",
+  "width": 941,
+  "height": 1672,
+  "bbox": [
+    9,
+    122,
+    932,
+    1520
+  ],
+  "alpha": true,
+  "actions": [],
+  "rig": null,
+  "inPixelAtlas": false,
+  "processingScript": "tools/characters/prepare_grok.py",
+  "generationProvenance": "Existing repository image; generator/model/version/seed not recorded here. No new image generation."
+}

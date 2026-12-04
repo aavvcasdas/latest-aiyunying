@@ -76,7 +76,7 @@ def main():
     assert atlas.size == (meta['w'], meta['h']), (atlas.size, meta)
 
     groups = {'q版': {}, '行走': {}, '头像': {}, '变体': {}, '道具': {}, '特效': {}}
-    # 角色顺序以动作表为准（当前 8 位；Grok 已删）
+    # 角色顺序以动作表为准（当前 8 位；Grok 独立静态图不在此表中）
     act_path = os.path.join(ROOT, '通用模板/engine/assets/cast_actions.json')
     cast = list(json.load(open(act_path, encoding='utf-8'))['actions']) if os.path.exists(act_path) \
         else ['whale', 'gpt', 'claude', 'doubao', 'gemini', 'kimi', 'qwen', 'zai']
@@ -98,8 +98,9 @@ def main():
     # 只重写自己管的子目录，别把 人物/动作总表.mp4 之类的成品删掉
     for sub in ('q版', '行走', '头像', '变体', '道具', '特效'):
         p_sub = os.path.join(out, sub)
-        if os.path.isdir(p_sub):
+        if os.path.isdir(p_sub) and sub != 'q版':
             shutil.rmtree(p_sub)
+        # q版 还含 Grok、笨鱼等独立静态图及来源文件，只覆盖下方重建的图集角色。
         os.makedirs(p_sub, exist_ok=True)
     for f in ('atlas.png', 'index.json'):
         p_f = os.path.join(out, f)
