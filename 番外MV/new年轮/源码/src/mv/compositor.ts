@@ -1,4 +1,4 @@
-// 成片合成：WebGL 画面 + 电影遮幅 + 逐词卡拉OK字幕 + 片头/片尾字卡，全部画在同一张画布上，
+// 成片合成：WebGL 满幅画面 + 逐词卡拉OK字幕 + 片头/片尾字卡，全部画在同一张画布上，
 // 预览与导出 MP4 完全一致（字幕烧录进画面）。
 import { LINES } from './timeline';
 
@@ -32,15 +32,13 @@ export class Compositor {
     ctx.restore();
   }
 
-  /** 遮幅 + 片头片尾字卡 + 逐词字幕（叠化期间只画一次，不重影） */
+  /** 满幅 16:9：片头片尾字卡 + 逐词字幕，无上下黑色遮幅。 */
   overlay(T: number) {
-    const { ctx, w, h } = this;
+    const { ctx, h } = this;
     ctx.globalAlpha = 1;
     ctx.shadowBlur = 0;
+    // 仅保留原字幕安全距离，不绘制黑边，也不裁切或拉伸场景。
     const bar = Math.round(h * 0.058);
-    ctx.fillStyle = '#000';
-    ctx.fillRect(0, 0, w, bar);
-    ctx.fillRect(0, h - bar, w, bar);
     this.titles(T);
     this.subtitle(T, bar);
   }

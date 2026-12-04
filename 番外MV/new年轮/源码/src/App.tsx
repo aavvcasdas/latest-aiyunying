@@ -220,7 +220,7 @@ export default function App() {
       } else {
         await sleep(450);
         const { blob } = await rec.stop();
-        downloadBlob(blob, `年轮_本鲸软3DMV_${res}.${pick.ext}`);
+        downloadBlob(blob, `new年轮_v3_无黑边_${res}.${pick.ext}`);
         setToast(`已导出 ${pick.ext.toUpperCase()}（${res}，${(blob.size / 1048576).toFixed(1)} MB）${pick.isMp4 ? '' : '：此浏览器不支持 MP4 编码，已改用 WebM'}`);
       }
     } catch (err) {
@@ -365,9 +365,14 @@ export default function App() {
           </select>
           <button onClick={doExport} disabled={phase === 'boot' || exporting} className="flex items-center gap-2 rounded-lg bg-gradient-to-r from-rose-300 to-amber-200 px-4 py-2 text-xs font-semibold tracking-wider text-[#2a1a22] transition hover:brightness-110 disabled:opacity-40">
             <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current"><path d="M12 3v10.6l3.3-3.3 1.4 1.4-5.7 5.7-5.7-5.7 1.4-1.4L10 13.6V3h2zm-7 15h14v2H5v-2z" /></svg>
-            导出 {mime?.isMp4 ? 'MP4' : 'WebM'}
+            下载无黑边 {mime?.isMp4 ? 'MP4' : 'WebM'}
           </button>
         </div>
+
+        <p className="mt-3 text-xs leading-6 text-amber-100/70">
+          无黑边版 · 完整 16:9 画面，不裁切、不拉伸。选择分辨率后点击“下载无黑边”，浏览器会从头录制约 79 秒并下载视频。
+          录制时请保持本页在前台，不要切换标签、锁屏或关闭页面。若不支持 MP4，按钮会显示 WebM；可先选 720p 减轻设备负担。
+        </p>
 
         <div className="mt-5 grid gap-4 md:grid-cols-[1.15fr_1fr]">
           <section className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
