@@ -1,0 +1,29 @@
+{
+  "archive": "明天你好fable5.2.zip",
+  "sha256": "dee5bbd7640c7a7f11bb40a0086cc6acbd7ad1f54665cd9f868c4084793cc4b0",
+  "original_files": {
+    "index.html": "42126c05c6ddaeed360d9487e18f7b7a053508e8c6003b91cf5028164bb318a9",
+    "package-lock.json": "ea80214caa5921d8a9e24d633b5b6a4a7a417d1655094351e84a8e0fc2773270",
+    "package.json": "7000cf1e7a4ef6176ec011d51754a643494bdf855eb3634a58a1c42ed8f11179",
+    "src/App.tsx": "f945d192750144f9b2328e7058b5c7f9beb3bec107422d7eaafab96326b69cda",
+    "src/index.css": "2d9050d3cae25edcb43e53a27dfbba3913e187c9b88dc4b4dae28203fa3381b4",
+    "src/main.tsx": "f268dc44f71240012de0cfb1569d8ac906265cccd45eb3a99059c1a663d2f830",
+    "src/mv/atlas.ts": "6281a9d8b8b515bb331f8e02b189d4c4a5bc945d6ad606251c9175a39ea06225",
+    "src/mv/engine.ts": "d06e6d66e05748328f2855251bc9515aab836f18d2287d6633e7819993d6e76a",
+    "src/mv/kit.ts": "6bea6aaccb9b57b0e20abe41450d0d80206e1483e87694355dc7d0ee9527a758",
+    "src/mv/scenesA.ts": "682a3f53a26eb646c5d414710feaa22d507c565ac848722cced18ed2e78b8374",
+    "src/mv/scenesB.ts": "4cc33a84ced8c5d9644eece752ad25772ece51b5580dcbe72b8d20ecef6a9405",
+    "src/utils/cn.ts": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27",
+    "src/vite-env.d.ts": "2630da6ffd44dc8bb422bdafe6d672d7fbbf6b0aa3f38387e8bdc1147aa5f6ec",
+    "tsconfig.json": "2a760f56fa49b96935783a2c3b4ce63d67e4547fdace88c4f4361a0c4fc10848",
+    "vite.config.ts": "18dd184b9091357fe23797ee047138e6af7663b59697ac45d6c3c219522db9fa",
+    "src/mv/assets/song.mp3": "4c5530075464ea2d2269cbb5f6e2804f6c81d2aafb1bf9700e2eb073ac201969",
+    "src/mv/assets/atlas.png": "e2cbe6264921026b200be11e8c88037bb2f0dc281d1d3572196af2e765d5631a"
+  },
+  "configured_original_files": [
+    "package-lock.json",
+    "package.json",
+    "vite.config.ts"
+  ],
+  "note": "Original src, atlas and bundled audio retained byte-for-byte; separate offline renderer added. Root WAV variants not substituted."
+}
