@@ -651,16 +651,6 @@
     const hair = { skin: SKIN, eyeL: "#2f7fe0", eyeR: "#2f7fe0", lash: "#1e3a5f", blush: "rgba(244,114,182,0.45)" };
     const hc = { top: "#16265e", mid: "#24418f", tip: "#4a72c8", length: -18, width: 74, style: "long", ahoge: true };
     drawWhaleTail(c);
-    c.strokeStyle = "#f8fafc";
-    c.lineWidth = 11;
-    c.lineCap = "round";
-    c.beginPath();
-    c.arc(0, -204, 47, Math.PI * 1.08, Math.PI * 1.92);
-    c.stroke();
-    for (let i = 0; i <= 10; i++) {
-      const a = Math.PI * (1.08 + i / 10 * 0.84);
-      ell(c, Math.cos(a) * 50, -204 + Math.sin(a) * 50, 4, 3.2, "#f8fafc");
-    }
     hairBack(c, hc);
     drawLegs(c, { leg: "#f8fafc", shoe: "#1e3a8a", shoeDark: "#172554", style: "mary", sock: "#ffffff" }, -62);
     skirt(c, "#1e3a8a", -64, 52);
@@ -689,19 +679,32 @@
     neck(c);
     drawFace(c, hair, o);
     hairFront(c, hc);
+    c.strokeStyle = "#f8fafc";
+    c.lineWidth = 12;
+    c.lineCap = "round";
+    c.beginPath();
+    c.moveTo(-42, -214);
+    c.quadraticCurveTo(0, -252, 42, -214);
+    c.stroke();
+    for (let i = 0; i <= 11; i++) {
+      const t = i / 11;
+      const bx = -42 + t * 84;
+      const by = -213 - Math.sin(t * Math.PI) * 27;
+      ell(c, bx, by, 4.8, 3.8, "#f8fafc");
+    }
     for (const side of [-1, 1]) {
       c.fillStyle = "#1e3a8a";
       c.beginPath();
-      c.moveTo(side * 33, -220);
-      c.quadraticCurveTo(side * 55, -223, side * 60, -211);
-      c.quadraticCurveTo(side * 55, -201, side * 37, -202);
+      c.moveTo(side * 42, -208);
+      c.quadraticCurveTo(side * 66, -212, side * 74, -198);
+      c.quadraticCurveTo(side * 66, -188, side * 44, -192);
       c.closePath();
       c.fill();
-      c.fillStyle = "#f8fafc";
+      c.fillStyle = "#7ea6e0";
       c.beginPath();
-      c.moveTo(side * 38, -216);
-      c.quadraticCurveTo(side * 52, -218, side * 55, -211);
-      c.quadraticCurveTo(side * 49, -205, side * 40, -206);
+      c.moveTo(side * 47, -204);
+      c.quadraticCurveTo(side * 63, -206, side * 66, -197);
+      c.quadraticCurveTo(side * 58, -193, side * 47, -195);
       c.closePath();
       c.fill();
     }
