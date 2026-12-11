@@ -11,7 +11,7 @@ const registryPath = '人物/角色索引.json';
 const registry = JSON.parse(read(registryPath));
 const digest = (p) => crypto.createHash('sha256').update(read(p)).digest('hex');
 const documents = ['AGENTS.md', 'README.md', 'docs/mv/制作入口.md', '.claude/skills/film-template/SKILL.md',
-  '设定/README.md', '设定/AI娘设定总纲.md', '人物/README.md', registryPath, '人物/提示词/本鲸_形象提示词.md',
+  '设定/README.md', '设定/AI娘设定总纲.md', '人物/README.md', '人物/代码/笨鱼/README.md', '人物/代码/笨鱼/benyu.ts', '人物/代码/笨鱼/provenance.json', registryPath, '人物/提示词/本鲸_形象提示词.md',
   ...registry.characters.map((c) => c.persona)];
 const current = () => Object.fromEntries(documents.map((p) => [p, digest(p)]));
 
@@ -47,7 +47,7 @@ export function checkPlan(file) {
         const full = typeof p === 'string' ? path.resolve(ROOT, p) : '';
         if (!full.startsWith(ROOT + path.sep) || !fs.existsSync(full) || !fs.statSync(full).isFile()) errors.push(`${role.name}素材不存在或不在仓库内：${p}`);
       }
-      if (typeof choice.performance !== 'string' || !choice.performance.trim()) errors.push(`${role.name}需说明本片表演与素材能力，静态图不等于已有步态/口型`);
+      if (typeof choice.performance !== 'string' || !choice.performance.trim()) errors.push(`${role.name}需说明本片表演与图片/角色代码能力，区分已有参数和新增实现`);
     }
   }
   // Local scripts are declarations only; never invoke them here.

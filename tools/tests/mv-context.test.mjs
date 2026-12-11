@@ -28,7 +28,10 @@ test('完整名单连接当前人设、真实素材与精确的哈吉米名字',
   assert.equal(new Set(snapshot.characters.map((c) => c.id)).size, 11);
   assert.equal(snapshot.characters.find((c) => c.id === 'gemini').name, '哈吉米');
   const b = snapshot.characters.find((c) => c.id === 'benyu');
-  assert.equal(b.resourceType, 'standalone-image');
+  assert.equal(b.resourceType, 'procedural-canvas');
+  assert.ok(b.assets.some((a) => a.kind === 'editable-canvas-source'));
+  assert.equal(b.capabilities.editableGeometry, true);
+  assert.equal(b.capabilities.editableAnimation, true);
   assert.ok(b.assets.some((a) => a.path === '人物/q版/笨鱼.png'));
   assert.ok(fs.existsSync(path.join(ROOT, b.provenance)));
   for (const c of snapshot.characters) {
@@ -49,9 +52,9 @@ test('笨鱼使用已有静态图并说明表演可通过，无需模板 actor I
   Object.assign(plan.cast.find((c) => c.id === 'benyu'), { decision: 'included', assets: ['人物/q版/笨鱼.png'], performance: '独立图片表演，不冒充有骨架口型' });
   save(); assert.deepEqual(checkPlan(file), []);
 }));
-test('缺图片、假路径或未说明素材能力，不能声称准备完成', () => fixture(({ plan, file, save }) => {
+test('图片/代码假路径或未说明素材能力，不能声称准备完成', () => fixture(({ plan, file, save }) => {
   Object.assign(plan.cast.find((c) => c.id === 'benyu'), { decision: 'included', assets: ['不存在的图片.png'] }); save();
-  assert.match(checkPlan(file).join('\n'), /素材不存在/); assert.match(checkPlan(file).join('\n'), /本片表演与素材能力/);
+  assert.match(checkPlan(file).join('\n'), /素材不存在/); assert.match(checkPlan(file).join('\n'), /本片表演与图片\/角色代码能力/);
 }));
 test('无图的老大可明确无图表达，不强迫造图', () => fixture(({ plan, file, save }) => {
   Object.assign(plan.cast.find((c) => c.id === 'user'), { decision: 'included', assets: [], performance: '画外文字表达原创角色，不伪造用户肖像' });
@@ -87,4 +90,62 @@ test('历史 ZIP 渲染器不再缺省挑 fable，且在 mkdir 之前拒绝未�
   const text = read('tools/render_zip_mv.mjs');
   assert.doesNotMatch(text, /\|\| 'fable'/);
   assert.ok(text.indexOf('必须显式指定历史工程') < text.indexOf('fs.mkdirSync'));
+});
+
+test('笨鱼代码可直接作为素材声明，不要求先生成动作图片', () => fixture(({ plan, file, save }) => {
+  Object.assign(plan.cast.find((c) => c.id === 'benyu'), {
+    decision: 'included', assets: ['人物/代码/笨鱼/benyu.ts'],
+    performance: '直接驱动 tail / blink / mood，并按本片需求扩展绘制代码，不依赖 PNG 差分',
+  });
+  save(); assert.deepEqual(checkPlan(file), []);
+}));
+
+test('笨鱼代码与说明也纳入上下文，修改绘制能力后旧计划应失效', () => {
+  for (const file of ['人物/代码/笨鱼/README.md', '人物/代码/笨鱼/benyu.ts', '人物/代码/笨鱼/provenance.json']) {
+    assert.match(snapshot.documents[file], /^[a-f0-9]{64}$/);
+  }
+});
+
+test('原始 Canvas 角色的表情/尾巴/眨眼/饭碗控制确实执行，不只是文档宣称', async () => {
+  // In-memory command recorder only: no browser, Canvas pixels, images or MV rendering.
+  const { stripTypeScriptTypes } = await import('node:module');
+  const source = stripTypeScriptTypes(read('人物/代码/笨鱼/benyu.ts'));
+  assert.doesNotMatch(source, /@tpl|通用模板\//);
+  const { whale } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
+  function trace(options) {
+    const calls = [], states = []; let state = { globalAlpha: 1 };
+    const c = new Proxy({}, {
+      get(_, key) {
+        if (key in state) return state[key];
+        if (key === 'createLinearGradient') return (...args) => {
+          calls.push([key, ...args]); return { addColorStop: (...s) => calls.push(['colorStop', ...s]) };
+        };
+        return (...args) => {
+          calls.push([key, ...args]);
+          if (key === 'save') states.push({ ...state });
+          if (key === 'restore') state = states.pop();
+        };
+      },
+      set(_, key, value) {
+        state[key] = value;
+        calls.push(['set', key, typeof value === 'object' ? 'gradient' : value]); return true;
+      },
+    });
+    whale(c, { x: 0, y: 0, ...options });
+    assert.equal(states.length, 0, 'save/restore balanced');
+    assert.equal(state.globalAlpha, 1);
+    return calls;
+  }
+  const moods = snapshot.characters.find((c) => c.id === 'benyu').capabilities.existingMoods;
+  assert.equal(moods.length, 8);
+  assert.equal(new Set(moods.map((mood) => JSON.stringify(trace({ mood })))).size, 8);
+  assert.notDeepEqual(trace({ tail: 0 }), trace({ tail: 1 }));
+  assert.notDeepEqual(trace({ blink: 0 }), trace({ blink: 1 }));
+  assert.notDeepEqual(trace({ bowl: 0 }), trace({ bowl: 1 }));
+  assert.notDeepEqual(trace({ bowl: 1, bowlFill: 0 }), trace({ bowl: 1, bowlFill: 1 }));
+  assert.notDeepEqual(trace({ bowl: 1, bowlRot: 0 }), trace({ bowl: 1, bowlRot: 0.5 }));
+  assert.notDeepEqual(trace({ flip: 1 }), trace({ flip: -1 }));
+  const later = trace({ tail: 7, blink: 1, mood: 'cry', bowl: 1 });
+  trace({ tail: 1, mood: 'smile' });
+  assert.deepEqual(trace({ tail: 7, blink: 1, mood: 'cry', bowl: 1 }), later, 'arbitrary-time queries are deterministic');
 });

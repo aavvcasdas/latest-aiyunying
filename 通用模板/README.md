@@ -406,7 +406,7 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不�
 - 表情贴：`fx_heart` `fx_sweat` `fx_anger` `fx_exclaim` `fx_question` `fx_zzz` `fx_sparkle` `fx_dizzy` `fx_bulb` `fx_steam` `fx_gloom` `fx_shine`（`.emote(…)`，也可以 `k.thing('fx_heart_…')` 单独摆）。
 - 图集动作内部仍按格播放（可在动作边界用 transition）、同一动作的格子同尺寸（测试会查），脚底基线不变；跳起类动作（`hop` `surprise` `alert`）的格子顶上留了空，人物在格子里离地，影子留在地上。
 - 龙娘 `cast` 动作只用 `gpt_boss_cast0`（原图 `gpt_boss_cast1` 的小腿是坏的）。
-- 历史图集未接入 Grok 的派生动作，但现有 `人物/q版/grok.png` 独立透明图；笨鱼也有独立图。这与角色存在及可否按素材能力入镜是两回事。
+- 历史图集未接入 Grok 的派生动作，但现有 `人物/q版/grok.png` 独立透明图；笨鱼另有可编辑 Canvas 角色代码及导出图，可持续修改形象与动作，见 `人物/代码/笨鱼/README.md`；不能把图集边界当角色能力上限。
 
 **选角不再全局锁定。** 历史童话样板的公主、反派等映射仅属于当时作品。当前 11 位候选见 `人物/角色索引.json`，不能拿八位图集表排除笨鱼、Grok 或老大。
 

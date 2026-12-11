@@ -1,0 +1,39 @@
+{
+  "archive": "那些没有天赋的人笨鱼版.zip",
+  "gitCommit": "b94c4f38f191c62f954391331a5794807dc95803",
+  "archiveSha256": "0b4538c3cfe93d931867e4055de055757332a89e2f4d76926c9646d79a6f1e7c",
+  "sourceMembers": {
+    "src/mv/art.ts": "88b8d082ccfade8e03e384f4a464a5293233a53855e521990f7367667d5f30dd",
+    "src/mv/fx.ts": "27984ab24d414d911ba6df2993f14a36926c7246610f281ca58b09f615bf4cfd",
+    "src/Cast.tsx": "0ac8f642ab7ef6e947e31de8e8fb00b731fc09a54aa813de649902d600414b83",
+    "src/mv/scenesA.ts": "a6f894c17b648a9f1973816fa660cdba425b58668e9690fbed19cbc3f04ea53a",
+    "src/mv/scenesB.ts": "cd84d987fe1b6a8f0117185ce77b03bb41acb39b98f8f10673cca4cf29020b94"
+  },
+  "extractedSegments": [
+    {
+      "member": "src/mv/fx.ts",
+      "startLine": 5,
+      "endLine": 5,
+      "sha256": "056b644e5bdabdec96412d4189308fe27eb5ee42469dca9a4074f913f101da62"
+    },
+    {
+      "member": "src/mv/fx.ts",
+      "startLine": 29,
+      "endLine": 38,
+      "sha256": "68cac2f0ea03624b4bf6340aef2891ff17982450d46ddcd6cc7450fe732139ea"
+    },
+    {
+      "member": "src/mv/art.ts",
+      "startLine": 4,
+      "endLine": 7,
+      "sha256": "b9d9aa0c0eaabf41225980709f3501eb875b485c806cfa600b59877874cba70d"
+    },
+    {
+      "member": "src/mv/art.ts",
+      "startLine": 231,
+      "endLine": 465,
+      "sha256": "a1e4c6055ed7d47e9af3ac7049a8f6aff6125e4ab93341effd3f236146503df8"
+    }
+  ],
+  "note": "摘录原代码，不还原整个 ZIP，不改写冻结作品；函数正文保持提取时原样。来源哈希用于追溯，不禁止未来按作品需要修改角色代码。原函数名 whale 为历史命名，本资源登记为笨鱼/benyu，不是本鲸少女角色。"
+}

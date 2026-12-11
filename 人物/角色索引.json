@@ -18,8 +18,12 @@
       "id": "benyu",
       "name": "笨鱼",
       "persona": "设定/人物/笨鱼.md",
-      "resourceType": "standalone-image",
+      "resourceType": "procedural-canvas",
       "assets": [
+        {
+          "path": "人物/代码/笨鱼/benyu.ts",
+          "kind": "editable-canvas-source"
+        },
         {
           "path": "人物/q版/笨鱼.png",
           "kind": "static-image"
@@ -34,7 +38,41 @@
         "benyu"
       ],
       "provenance": "人物/q版/笨鱼_来源.md",
-      "note": "独立抱碗鲸鱼形象，不是本鲸换透明度或换色。已有图可作为独立贴图 / Canvas 图片使用；静态图不等于已有骨架、步态或口型。没有模板 ID 不构成角色不存在或不能入镜的依据。"
+      "note": "代码构成的 Canvas 矢量角色，可持续修改绘制轮廓、形象与动作；PNG/像素版只是某次导出，不是能力上限。原代码已有摆尾、眨眼、8种表情、朝向、旋转、碗的显隐/倾斜/饭量/发光等参数；新动作与更细口型可按作品扩展代码，不需要 AI 生图。不是本鲸换色/透明替身；已有参数与本次新增实现必须区分，不声称已有完整分肢骨架或自动音素对齐。",
+      "sourceGuide": "人物/代码/笨鱼/README.md",
+      "capabilities": {
+        "existingParameters": [
+          "x",
+          "y",
+          "s",
+          "rot",
+          "flip",
+          "mood",
+          "tail",
+          "bowl",
+          "bowlFill",
+          "bowlRot",
+          "bowlGlow",
+          "blink",
+          "tint",
+          "tintBelly",
+          "alpha",
+          "silhouette"
+        ],
+        "existingMoods": [
+          "neutral",
+          "sad",
+          "smile",
+          "shock",
+          "grit",
+          "sleep",
+          "cry",
+          "flat"
+        ],
+        "editableGeometry": true,
+        "editableAnimation": true,
+        "aiImageGeneration": false
+      }
     },
     {
       "id": "gpt",
