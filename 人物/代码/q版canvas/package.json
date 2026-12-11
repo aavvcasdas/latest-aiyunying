@@ -1,0 +1,14 @@
+{
+  "name": "qban-canvas",
+  "private": true,
+  "type": "module",
+  "description": "Q 版全员 Canvas 形象重构（阶段一：静态）",
+  "scripts": {
+    "build": "esbuild preview.ts --bundle --format=iife --outfile=preview-bundle.js",
+    "typecheck": "tsc --noEmit --strict --allowImportingTsExtensions --target es2022 --module esnext --moduleResolution bundler --lib es2022,dom chibi.ts characters.ts preview.ts"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.3"
+  }
+}

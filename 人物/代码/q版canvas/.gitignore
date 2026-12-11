@@ -1,0 +1,2 @@
+# 本地核对产出的 PNG（随时可由 render-check.mjs 重新生成，不进仓库）
+.check/
