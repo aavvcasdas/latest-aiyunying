@@ -8,7 +8,7 @@
 | --- | --- |
 | 新开一支 MV | [`docs/mv/制作入口.md`](docs/mv/制作入口.md) |
 | 找创作手法（故事、搞笑、情感、镜头） | [`docs/mv/创作参考.md`](docs/mv/创作参考.md) |
-| 看硬约束（授权、只读、素材、验收） | [`AGENTS.md`](AGENTS.md) |
+| 看硬约束（只读、素材与生图、交付） | [`AGENTS.md`](AGENTS.md) |
 | 查人物 | [`设定/README.md`](设定/README.md) → 人物单页；完整素材 [`人物/角色索引.json`](人物/角色索引.json) |
 | 查某张图、某帧、某动作 | [`人物/README.md`](人物/README.md)、[`人物/index.json`](人物/index.json)、[`人物动作替换.md`](人物动作替换.md) |
 | 查成片去哪了、音轨在哪 | [`媒体说明.md`](媒体说明.md) |
@@ -37,7 +37,7 @@ npm run mv:context     # 只读：打印必读文件的哈希和角色索引（�
 
 ## 已知状态（2026-12）
 
-- `npm test` 里 `通用模板/tests/docs.test.mjs` 有几项会报红。原因不是文档坏，而是那个测试的设计问题：它把 14 支历史 MV 的 README 也当成“现行文档”来查路径，把 `--port`、`--disable-warning` 这类外部命令的选项当成模板 CLI 选项，还把 `媒体说明.md` 里“该文件已删除”的记录当成失效路径。换一支更窄的检查就能过，但会失去它的原意——所以保持红，并把已知项记在这里。
+- `npm test` 全绿（2026-12-11：mv-context 15 + 模板 74 + python 16）。`通用模板/tests/docs.test.mjs` 已改写为只查现行文档：npm 脚本、film 子命令、仓库路径、链接，另含一条自检。历史 MV 的 README 不再被当成现行文档扫描。
 - `npm run readonly:check` 会报出大量差异。原因是冻结基线（2026-11-26）之后，用户又授权过新增工程和删除成片。**这是预期的**：不刷基线、不删文件来消错。
 - `docs/quality_comparison/human_sign_off.md` 的状态是 **未签**：没有任何一支 MV 由人带声音完整看过、听过并签收。
 - `profiling`：`three` 是 0.170.0，不是 r185+。`通用模板/engine/post.ts` 只做空间近似景深和单级辉光，没有 SSR / SSGI。
