@@ -7,7 +7,7 @@
 //   npm run actions -- --gif <目录>     → 另外把每个动作出一张 GIF 预览（×3 放大，带表情贴）+ manifest.json
 //   之后 npm run atlas 重烘 cast_atlas.png。
 //
-// 规矩（AGENTS.md「画面红线」）：不新增生图、不换画风。这里没有任何外部图片：
+// 规矩（AGENTS.md「素材与生图」）：图集里不掺外部生图，也不换画风。这里没有任何外部图片：
 //   动作 = 对原格做形变（motion_core.mjs，只搬像素、不新增颜色）；
 //   道具 / 表情贴 = 几何笔画 + 自动墨线（pixel_things.mjs），颜色只取 px.js 调色板。
 // 动作名与道具清单取自 番外MV/人物设定.md 第 2 节（习性 / 道具 / MV 用法）。

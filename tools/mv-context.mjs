@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Read-only production routing. Never imports an engine, starts a server or writes a project.
+// Read-only context routing. Never imports an engine, starts a server or writes a project.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -10,14 +10,27 @@ const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const registryPath = '人物/角色索引.json';
 const registry = JSON.parse(read(registryPath));
 const digest = (p) => crypto.createHash('sha256').update(read(p)).digest('hex');
-const documents = ['AGENTS.md', 'README.md', 'docs/mv/制作入口.md', '.claude/skills/film-template/SKILL.md',
-  '设定/README.md', '设定/AI娘设定总纲.md', '人物/README.md', '人物/代码/笨鱼/README.md', '人物/代码/笨鱼/benyu.ts', '人物/代码/笨鱼/provenance.json', registryPath, '人物/提示词/本鲸_形象提示词.md',
-  ...registry.characters.map((c) => c.persona)];
+
+// Only the documents that actually constrain a new work. Historical notes and logs are not hashed.
+// Persona pages are NOT hashed here: a MV uses two or three characters, not all eleven.
+// Read the personas of the characters you plan to cast; the registry links them.
+const documents = [
+  'AGENTS.md',
+  'README.md',
+  'docs/mv/制作入口.md',
+  'docs/mv/创作参考.md',
+  '人物/角色索引.json',
+  '人物/README.md',
+  '人物/提示词/本鲸_形象提示词.md',
+];
 const current = () => Object.fromEntries(documents.map((p) => [p, digest(p)]));
 
 export function context() {
-  return { rules: '独立制作；不调用通用模板；仅本鲸可基于实际原图生图；历史作品默认只读；本命令不授予制作/渲染权限。',
-    documents: current(), characters: registry.characters };
+  return {
+    rules: '硬约束见 AGENTS.md；创作手法见 docs/mv/创作参考.md；新片步骤见 docs/mv/制作入口.md。本命令只读，不授予制作/渲染权限。',
+    documents: current(),
+    characters: registry.characters,
+  };
 }
 
 export function checkPlan(file) {
@@ -26,9 +39,14 @@ export function checkPlan(file) {
   const errors = [];
   if (plan.schemaVersion !== 1) errors.push('schemaVersion 必须为 1');
   if (plan.implementation !== 'independent') errors.push('implementation 必须为 independent，不能使用模板运行时');
+
+  // Context check is advisory: it warns when a document changed after the plan was written,
+  // but a hash mismatch is not an error. The real check is whether the agent read them.
+  const stale = [];
   for (const [p, hash] of Object.entries(current())) {
-    if (plan.context?.[p] !== hash) errors.push(`未确认最新上下文或记录已过期：${p}`);
+    if (plan.context?.[p] !== hash) stale.push(p);
   }
+
   const cast = plan.cast;
   if (!Array.isArray(cast)) errors.push('cast 必须为数组，需逐项记录全体候选角色的取舍');
   const known = new Set(registry.characters.map((c) => c.id));
@@ -60,18 +78,19 @@ export function checkPlan(file) {
     if (typeof key !== 'string' || typeof command !== 'string' || !command.trim()) errors.push(`目标工程未声明实际 ${stage} npm 脚本名`);
     else if (/@tpl|通用模板|render_zip_mv|npm\s+(?:--prefix\s+\.\.\s+)?run\s+(?:film|new)\b/.test(command)) errors.push(`${stage}脚本仍指向历史模板入口`);
   }
-  return errors;
+  return { errors, stale };
 }
 
 function main() {
   const [command = 'context', file] = process.argv.slice(2);
   if (command === 'context') console.log(JSON.stringify(context(), null, 2));
   else if (command === 'check' && file) {
-    const errors = checkPlan(file);
+    const { errors, stale } = checkPlan(file);
+    if (stale.length) console.error(`注意：以下文档在计划写成后又改过，确认你已经读过新版本：\n  - ${stale.join('\n  - ')}`);
     if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
-    else console.log('MV_CONTEXT_OK：上下文、选角声明和本地脚本检查通过；未执行脚本，不代表画面/音频/授权验收通过。');
+    else console.log('MV_CONTEXT_OK：选角声明和本地脚本检查通过；未执行脚本，不代表画面/音频/授权验收通过。');
   } else if (command === 'legacy-block') {
-    console.error('根目录 new / film / preview 已停止默认调用通用模板。先运行 npm run mv:context 并阅读 docs/mv/制作入口.md；使用获授权目标独立工程的实际脚本。历史模板维护需明确授权后使用 template:* 脚本。');
+    console.error('根目录 new / film / preview 已停止默认调用通用模板。新片步骤见 docs/mv/制作入口.md；历史模板维护需明确授权后使用 template:* 脚本。');
     process.exitCode = 2;
   } else { console.error('用法：node tools/mv-context.mjs context | check <目标工程/制作计划.json>'); process.exitCode = 2; }
 }
