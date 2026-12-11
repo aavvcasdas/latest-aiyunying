@@ -11,6 +11,9 @@ export default defineProject({
   title: film.title,
   cues: cues as CueFile,
   shots: SHOTS,
+  font: 'serif', // bundled XiaoWei, not an unverified system font
+  subtitleLayout: { anchor: 'bottom', inset: 64, treatment: 'plain', fontScale: 0.82 },
+  subtitleByShot: { L1: { anchor: 'top', align: 'left', maxWidth: 1150 }, L2: { anchor: 'bottom', align: 'right', maxWidth: 1300 } },
   // 排镜：cue = 从第几句（0 起）开口前 2 帧切入；after = 第几句唱完后 0.15 秒切入；第一个镜头永远从 0 秒开始。
   planShots: [
     { id: 'I1' },

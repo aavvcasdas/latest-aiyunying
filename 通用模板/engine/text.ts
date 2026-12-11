@@ -1,7 +1,7 @@
 // 全片文字预检：画面上会出现的每一个字，模板字体里都得有。
 // 单独放一个文件（不放在 register.tsx 里），是为了不带 React 也能在测试里直接跑。
 import type { DrawnText } from './engine';
-import { FONT_FAMILY, FONT_FILE } from './fonts';
+import { FONT_CATALOG } from './fonts';
 import { distinctGlyphs, glyphProblems, type FontCoverage, type TextUse } from './glyphs';
 import { projectTexts, type ProjectDef } from './project';
 
@@ -24,15 +24,16 @@ export interface TextReport {
  * 无头渲染环境里就是豆腐块，渲染照样报成功（实测过：「囧」「喆」画成 ⊠，「→ ★ ♪ ①」被这台机器上的 DejaVu 画了出来）。
  */
 export function textPreflight(p: ProjectDef, drawn: DrawnText[], font: FontCoverage): TextReport {
+  const chosen = FONT_CATALOG[p.font ?? 'playful'];
   const uses: TextUse[] = projectTexts(p);
   const problems: string[] = [];
   const offFont = new Map<string, string[]>();
   for (const d of drawn) {
     uses.push({ where: `镜头 ${d.shot} 画在道具 / 贴图上的字「${d.text}」`, text: d.text });
     // Canvas 上画字没用模板字体：每台机器把 sans-serif 之类解析成不同的系统字体，同一个字长得不一样；没装字体的机器上是豆腐块
-    if (!d.font.includes(FONT_FAMILY)) { const k = `镜头 ${d.shot} 往 Canvas 上画字用的字体是「${d.font}」`; offFont.set(k, [...(offFont.get(k) ?? []), d.text]); }
+    if (!d.font.includes(chosen.family)) { const k = `镜头 ${d.shot} 往 Canvas 上画字用的字体是「${d.font}」`; offFont.set(k, [...(offFont.get(k) ?? []), d.text]); }
   }
   for (const [k, texts] of offFont) problems.push(`${k}，不是模板字体（画的是「${texts.slice(0, 3).join('」「')}」${texts.length > 3 ? ' 等' : ''}）——换一台机器字形就不一样。用 fonts.ts 的 FONT，或 props.ts 的 writeLine()`);
-  problems.push(...glyphProblems(uses, font, FONT_FILE));
+  problems.push(...glyphProblems(uses, font, chosen.file));
   return { uses: uses.length, glyphs: distinctGlyphs(uses), fontGlyphs: font.count, problems };
 }

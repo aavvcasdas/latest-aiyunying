@@ -4,7 +4,7 @@ import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 're
 import { AbsoluteFill, Audio, Sequence, cancelRender, continueRender, delayRender, getRemotionEnvironment, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadAtlas, type AtlasData } from './actors';
 import { FilmEngine, shotMap } from './engine';
-import { FONT, loadFonts } from './fonts';
+import { FONT, fontCss, loadFonts } from './fonts';
 import { clamp01, seg } from './kit';
 import type { ProjectDef } from './project';
 import { DialogBar, LyricBar } from './subtitles';
@@ -49,7 +49,7 @@ export function makeFilm(project: ProjectDef): React.FC<FilmProps> {
 
     useEffect(() => {
       let dead = false;
-      Promise.all([loadAtlas(), loadFonts(), ...(project.preloads ?? []).map((f) => f())])
+      Promise.all([loadAtlas(), loadFonts(project.font), ...(project.preloads ?? []).map((f) => f())])
         .then(([a]) => {
           if (dead || !canvasRef.current) return;
           try { engineRef.current = new FilmEngine(canvasRef.current, width, height, a, project.shots); setAtlas(a); setReady(true); }
@@ -86,25 +86,26 @@ export function makeFilm(project: ProjectDef): React.FC<FilmProps> {
     const cue = showLyrics ? cueAt(tl, t) : null;
     const offF = Math.round(audioOffset * fps);
     const S = height / 1080;
+    const subtitleLayout = { ...project.subtitleLayout, ...project.subtitleByShot?.[st.id] };
 
     return (
-      <AbsoluteFill style={{ backgroundColor: '#05060f', fontFamily: FONT }}>
+      <AbsoluteFill style={{ backgroundColor: '#05060f', fontFamily: project.font ? fontCss(project.font) : FONT }}>
         <canvas ref={canvasRef} width={width} height={height} style={{ width: '100%', height: '100%', display: 'block' }} />
         {audioSrc ? (offF >= 0 ? <Sequence from={offF} layout="none"><Audio src={audioSrc} /></Sequence> : <Audio src={audioSrc} trimBefore={-offF} />) : null}
 
         {titleA > 0.01 && title && (
           <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'flex-start', paddingTop: 70 * S, opacity: titleA }}>
-            <div style={{ fontSize: 150 * S, fontWeight: 900, letterSpacing: 24 * S, color: '#fff6d8', textShadow: project.lyricTone === 'rain' ? `0 ${6 * S}px 0 #2b4a86, 0 0 ${44 * S}px rgba(150,205,255,.9)` : `0 ${6 * S}px 0 #7a2b3a, 0 0 ${40 * S}px rgba(255,200,120,.8)`, transform: `scale(${0.94 + 0.06 * titleA})` }}>{title.main}</div>
-            {title.sub && <div style={{ fontSize: 34 * S, fontWeight: 700, letterSpacing: 10 * S, color: project.lyricTone === 'rain' ? '#d6ecff' : '#ffe2a8', marginTop: 4 * S, textShadow: '0 2px 8px rgba(0,0,0,.6)' }}>{title.sub}</div>}
+            <div style={{ fontSize: 150 * S, fontWeight: 400, letterSpacing: 24 * S, color: '#fff6d8', textShadow: project.lyricTone === 'rain' ? `0 ${6 * S}px 0 #2b4a86, 0 0 ${44 * S}px rgba(150,205,255,.9)` : `0 ${6 * S}px 0 #7a2b3a, 0 0 ${40 * S}px rgba(255,200,120,.8)`, transform: `scale(${0.94 + 0.06 * titleA})` }}>{title.main}</div>
+            {title.sub && <div style={{ fontSize: 34 * S, fontWeight: 400, letterSpacing: 10 * S, color: project.lyricTone === 'rain' ? '#d6ecff' : '#ffe2a8', marginTop: 4 * S, textShadow: '0 2px 8px rgba(0,0,0,.6)' }}>{title.sub}</div>}
           </AbsoluteFill>
         )}
 
-        {cue && project.subtitle === 'lyric' && <LyricBar text={project.lines[cue.i]} cue={cue} fps={fps} S={S} tone={project.lyricTone} />}
-        {cue && project.subtitle === 'dialog' && <DialogBar text={project.lines[cue.i]} cue={cue} fps={fps} S={S} who={project.speakers?.[cue.i] ?? null} face={project.faces?.[cue.i] ?? null} atlas={atlas} />}
+        {cue && project.subtitle === 'lyric' && <LyricBar text={project.lines[cue.i]} cue={cue} fps={fps} S={S} tone={project.lyricTone} layout={subtitleLayout} />}
+        {cue && project.subtitle === 'dialog' && <DialogBar text={project.lines[cue.i]} cue={cue} fps={fps} S={S} who={project.speakers?.[cue.i] ?? null} face={project.faces?.[cue.i] ?? null} atlas={atlas} layout={subtitleLayout} />}
 
         {endA > 0.01 && end && (
           <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', opacity: endA }}>
-            <div style={{ fontSize: 64 * S, fontWeight: 900, letterSpacing: 18 * S, color: '#fff6d8', textShadow: `0 0 ${30 * S}px rgba(120,160,255,.9), 0 3px 0 #1c2a66` }}>{end.text}</div>
+            <div style={{ fontSize: 64 * S, fontWeight: 400, letterSpacing: 18 * S, color: '#fff6d8', textShadow: `0 0 ${30 * S}px rgba(120,160,255,.9), 0 3px 0 #1c2a66` }}>{end.text}</div>
           </AbsoluteFill>
         )}
         {white > 0.004 && <AbsoluteFill style={{ backgroundColor: '#ffffff', opacity: white }} />}

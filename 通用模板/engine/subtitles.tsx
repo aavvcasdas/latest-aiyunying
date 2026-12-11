@@ -5,24 +5,25 @@ import React, { useLayoutEffect, useRef } from 'react';
 import { AbsoluteFill } from 'remotion';
 import type { AtlasData, CharId } from './actors';
 import { SPEAKER_NAME } from './project';
+import { subtitleStyle, type SubtitleLayout } from './subtitle-layout';
 
 export interface CueState { i: number; p: number; age: number }
 
 /** 歌词条（与页面源码 MVComp 的写法逐项一致）。tone: gold=童话书金色；rain=雨天的蓝（《雨爱》用） */
 export type LyricTone = 'gold' | 'rain';
-export const LyricBar: React.FC<{ text: string; cue: CueState; fps: number; S: number; tone?: LyricTone }> = ({ text, cue, fps, S, tone = 'gold' }) => (
-  <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'flex-end', paddingBottom: 46 * S }}>
+export const LyricBar: React.FC<{ text: string; cue: CueState; fps: number; S: number; tone?: LyricTone; layout?: SubtitleLayout }> = ({ text, cue, fps, S, tone = 'gold', layout = {} }) => (
+  <AbsoluteFill style={subtitleStyle(layout, S)}>
     <div
       style={{
-        position: 'relative', padding: `${12 * S}px ${40 * S}px ${14 * S}px`, background: tone === 'rain' ? 'rgba(16,32,62,.66)' : 'rgba(24,18,44,.86)',
+        position: 'relative', display: 'grid', boxSizing: 'border-box', minWidth: 0, padding: `${12 * S}px ${40 * S}px ${14 * S}px`, background: tone === 'rain' ? 'rgba(16,32,62,.66)' : 'rgba(24,18,44,.86)',
         borderTop: `${(tone === 'rain' ? 3 : 4) * S}px solid ${tone === 'rain' ? 'rgba(170,220,255,.9)' : '#ffd166'}`, borderBottom: `${(tone === 'rain' ? 3 : 4) * S}px solid ${tone === 'rain' ? 'rgba(170,220,255,.9)' : '#ffd166'}`, borderRadius: (tone === 'rain' ? 18 : 6) * S,
-        fontSize: 58 * S, fontWeight: 900, letterSpacing: 5 * S, lineHeight: 1.15, whiteSpace: 'nowrap',
+        maxWidth: (layout.maxWidth ?? 1660) * S, fontSize: 58 * S * (layout.fontScale ?? 1), fontWeight: 400, letterSpacing: 5 * S, lineHeight: 1.15, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', textAlign: 'center',
         opacity: Math.min(1, cue.age * fps / 4), transform: `translateY(${(1 - Math.min(1, cue.age * fps / 5)) * 16 * S}px)`,
-        boxShadow: `0 ${8 * S}px ${30 * S}px rgba(0,0,0,.35)`,
+        ...(layout.treatment === 'plain' ? { background: 'transparent', borderColor: 'transparent', boxShadow: 'none', textShadow: '0 2px 5px #000' } : {boxShadow: `0 ${8 * S}px ${30 * S}px rgba(0,0,0,.35)`}),
       }}
     >
-      <span style={{ color: '#ffffff' }}>{text}</span>
-      <span style={{ position: 'absolute', left: 40 * S, top: 12 * S, color: tone === 'rain' ? '#ffdc8f' : '#ffd84a', clipPath: `inset(0 ${(1 - cue.p) * 100}% 0 0)` }}>{text}</span>
+      <span style={{ color: '#ffffff', gridArea: '1 / 1', minWidth: 0 }}>{text}</span>
+      <span style={{ gridArea: '1 / 1', minWidth: 0, color: tone === 'rain' ? '#ffdc8f' : '#ffd84a', clipPath: `inset(0 ${(1 - cue.p) * 100}% 0 0)` }}>{text}</span>
     </div>
   </AbsoluteFill>
 );
@@ -49,18 +50,18 @@ const Portrait: React.FC<{ atlas: AtlasData; cell: string; size: number }> = ({ 
 };
 
 /** 对话条：左边头像，右边名牌 + 台词。一屏一句，整句同时出现。 */
-export const DialogBar: React.FC<{ text: string; cue: CueState; fps: number; S: number; who: CharId | null; face: string | null; atlas: AtlasData | null }> = ({ text, cue, fps, S, who, face, atlas }) => {
+export const DialogBar: React.FC<{ text: string; cue: CueState; fps: number; S: number; who: CharId | null; face: string | null; atlas: AtlasData | null; layout?: SubtitleLayout }> = ({ text, cue, fps, S, who, face, atlas, layout = {} }) => {
   const a = Math.min(1, cue.age * fps / 4);
   const dy = (1 - Math.min(1, cue.age * fps / 5)) * 14 * S;
   const long = text.length > 22;
   return (
-    <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'flex-end', paddingBottom: 44 * S }}>
+    <AbsoluteFill style={subtitleStyle(layout, S)}>
       <div
         style={{
-          display: 'flex', alignItems: 'center', gap: 22 * S, maxWidth: 1660 * S,
+          boxSizing: 'border-box', display: 'flex', alignItems: 'center', gap: 22 * S, maxWidth: (layout.maxWidth ?? 1660) * S,
           padding: `${14 * S}px ${40 * S}px ${14 * S}px ${who && face && atlas ? 16 * S : 40 * S}px`,
           background: 'rgba(24,18,44,.88)', border: `${4 * S}px solid #ffd166`, borderRadius: 18 * S,
-          boxShadow: `0 ${8 * S}px ${30 * S}px rgba(0,0,0,.35)`, opacity: a, transform: `translateY(${dy}px)`,
+          ...(layout.treatment === 'plain' ? { background: 'transparent', borderColor: 'transparent', boxShadow: 'none', textShadow: '0 2px 5px #000' } : {boxShadow: `0 ${8 * S}px ${30 * S}px rgba(0,0,0,.35)`}), opacity: a, transform: `translateY(${dy}px)`,
         }}
       >
         {who && face && atlas && (
@@ -68,9 +69,9 @@ export const DialogBar: React.FC<{ text: string; cue: CueState; fps: number; S: 
             <Portrait atlas={atlas} cell={face} size={128 * S} />
           </div>
         )}
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 4 * S }}>
-          {who && <div style={{ fontSize: 28 * S, fontWeight: 900, letterSpacing: 4 * S, lineHeight: 1.1, color: '#ffd84a' }}>{SPEAKER_NAME[who]}</div>}
-          <div style={{ fontSize: (long ? 48 : 56) * S, fontWeight: 900, letterSpacing: 3 * S, lineHeight: 1.2, color: '#ffffff', whiteSpace: 'nowrap' }}>{text}</div>
+        <div style={{ minWidth: 0, display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 4 * S }}>
+          {who && <div style={{ fontSize: 28 * S, fontWeight: 400, letterSpacing: 4 * S, lineHeight: 1.1, color: '#ffd84a' }}>{SPEAKER_NAME[who]}</div>}
+          <div style={{ fontSize: (long ? 48 : 56) * S * (layout.fontScale ?? 1), fontWeight: 400, letterSpacing: 3 * S, lineHeight: 1.2, color: '#ffffff', whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{text}</div>
         </div>
       </div>
     </AbsoluteFill>

@@ -4,7 +4,7 @@
 import { Player, type PlayerRef } from '@remotion/player';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { makeFilm } from '@tpl/Film';
-import { FONT_FILE, loadFontCoverage } from '@tpl/fonts';
+import { FONT_CATALOG, loadFontCoverage } from '@tpl/fonts';
 import { glyphProblems, missingGlyphs } from '@tpl/glyphs';
 import { projectTexts, type ProjectDef } from '@tpl/project';
 import { FPS, VH, VW, cueAt, fmtTime, shotIndexAt } from '@tpl/timeline';
@@ -64,10 +64,10 @@ export function App() {
     let dead = false;
     setMissing(null);
     if (!project) return;
-    loadFontCoverage().then((font) => {
+    loadFontCoverage(project.font).then((font) => {
       if (dead) return;
       const uses = projectTexts(project);
-      setMissing({ chars: [...new Set(uses.flatMap((u) => missingGlyphs(u.text, font)))], detail: glyphProblems(uses, font, FONT_FILE) });
+      setMissing({ chars: [...new Set(uses.flatMap((u) => missingGlyphs(u.text, font)))], detail: glyphProblems(uses, font, FONT_CATALOG[project.font ?? 'playful'].file) });
     }).catch(() => { /* 字体本身读不出来时播放器会直接报错，这里不重复 */ });
     return () => { dead = true; };
   }, [project]);

@@ -3,6 +3,7 @@
 import { cam, glide, track, type Kit, type ShotDef } from '@tpl/core';
 import { cloud, disc, hash, house, lerp, seg, tree } from '@tpl/kit';
 import { hill } from '@tpl/sets';
+import { EXPRESSIVE_SHOT } from './expressive';
 
 function meadow(k: Kit) {
   k.add(disc(300, 0x86d36b));
@@ -14,16 +15,7 @@ function meadow(k: Kit) {
 const sq = (pulse: number, down: boolean) => pulse * 0.07 * (down ? 1 : 0.6);
 
 export const SHOTS: ShotDef[] = [
-  {
-    id: 'I1', look: 'day', title: '片名', cast: ['whale'], fx: { title: true, whiteOut: true },
-    note: '镜头从高处落到草地，鲸鱼娘站在路中间；片名卡叠在画面上，结尾渐白接下一镜。',
-    build: (k) => {
-      meadow(k);
-      const whale = k.actor('whale');
-      const A = cam([0, 9, 18], [0, 3, 0], 42), B = cam([0, 2.2, 8.5], [0, 1.2, 0], 36);
-      return ({ u, T }) => { whale.front(T).at(0, 0, 0); return glide(A, B, u); };
-    },
-  },
+  { ...EXPRESSIVE_SHOT, id: 'I1', title: '片名', fx: { title: true, whiteOut: true } },
   {
     id: 'L1', look: 'day', title: '第一、二句', cast: ['whale', 'claude'], fx: { whiteIn: true },
     note: '鲸鱼娘从左走到画面中间，Claude 在右边跟着拍子点头。',
@@ -46,7 +38,7 @@ export const SHOTS: ShotDef[] = [
     build: (k) => {
       meadow(k);
       const cast = [k.actor('claude'), k.actor('whale'), k.actor('gemini')];
-      const A = cam([0, 1.5, 7.8], [0, 1.2, 0], 36), B = cam([0.8, 2.4, 6.4], [0, 1.3, 0], 34);
+      const A = cam([0, 1.0, 11], [0, 1.2, 0], 48), B = cam([2.4, 1.2, 10], [0, 1.3, 0], 45);
       return ({ u, T, bt }) => {
         cast.forEach((a, i) => {
           const mine = bt.idx % 3 === i; // 每一拍轮到一个人跳

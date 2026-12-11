@@ -311,6 +311,14 @@ export const LOOKS = {
   afterRain: { top: 0x5fb0ee, hor: 0xfff1d6, fog: [45, 340], sun: 0xfff4d6, sunI: 2.6, dir: [0.5, 0.75, 0.5], amb: 0xc4dcff, ambI: 1.7, card: 0xffffff, stars: 0 },
 } satisfies Record<string, Look>;
 export type LookName = keyof typeof LOOKS;
+/** Linear-light color interpolation; presets are starting points, not a palette whitelist. */
+export function mixLook(a: Look, b: Look, u: number): Look {
+  const t = clamp01(u), c = (x: number, y: number) => new THREE.Color(x).lerp(new THREE.Color(y), t).getHex();
+  return { top: c(a.top,b.top), hor: c(a.hor,b.hor), sun: c(a.sun,b.sun), amb: c(a.amb,b.amb), card: c(a.card,b.card),
+    fog: [lerp(a.fog[0],b.fog[0],t),lerp(a.fog[1],b.fog[1],t)], sunI: lerp(a.sunI,b.sunI,t), ambI: lerp(a.ambI,b.ambI,t),
+    dir: [lerp(a.dir[0],b.dir[0],t),lerp(a.dir[1],b.dir[1],t),lerp(a.dir[2],b.dir[2],t)], stars: lerp(a.stars,b.stars,t) };
+}
+
 
 // ---------- 常用场景件 ----------
 export function tree(h: number, color = 0x4fb85a, seed = 1): THREE.Group {

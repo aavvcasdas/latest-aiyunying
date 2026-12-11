@@ -3,7 +3,8 @@
 //
 // 写镜头的三条硬规矩（引擎靠它们保证「任意跳帧 / 并发渲染都得到同一帧」）：
 //   1. update(frame) 只能读 frame 里的时间（t / u / T / bt / f），不许用 Math.random、Date.now、累积变量；
-//      要随机就用 k.rnd()（按镜头 id 播种，只在 build 里调用）或 kit.ts 的 hash(n)。
+//      禁止的是页面历史依赖，不是物理：可用 motion.ts 的解析弹簧、连续噪声、固定步长预烘焙轨迹。
+//      要随机就用 k.rnd()（仅 build）、noiseAt(time, seed) 或 hash(n)，不要在 update 里推进随机流。
 //   2. 角色和道具每帧的状态都要在 update 里重新写一遍。引擎每帧的 actor.begin() 只复位修饰量（缩放、倾斜、透明度…），
 //      造型、位置、道具都不复位：只在一部分帧里写的状态，会让那一帧的画面取决于之前渲过哪些帧（engine.ts 的预检会查）。
 //   3. 缺素材直接抛错（Actor.set 会抛），不许静默换成别的造型。
@@ -12,6 +13,9 @@ import { Actor, PixelThing, type AtlasData, type CharId } from './actors';
 import { Tachie, TACHIE, isTachieId, type TachieId } from './tachie';
 import { ease, lerp, mulberry, put, type LookName } from './kit';
 import type { Beat } from './timeline';
+import type { CameraMotion } from './motion';
+import type { PostSettings } from './post';
+import type { Look } from './kit';
 
 export type V3 = [number, number, number];
 export interface CamState { p: V3; l: V3; fov: number; roll: number }
@@ -77,6 +81,10 @@ export class Kit {
 export interface ShotFx { flash?: number[]; whiteOut?: boolean; whiteIn?: boolean; blackOut?: boolean; blackIn?: boolean; title?: boolean }
 export interface ShotDef {
   id: string; look: LookName; title: string; note: string; cast: CharId[]; fx?: ShotFx;
+  /** 每帧完整求值，允许连续变光；不再局限在离散预设。 */
+  lighting?: (f: Frame) => Look;
+  post?: PostSettings | ((f: Frame) => PostSettings);
+  cameraMotion?: CameraMotion;
   build: (k: Kit) => (f: Frame) => CamState;
 }
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Capture the whole 本鲸 action set through the real 通用模板 preview engine.
 //
-// Start `npm run preview` first, then run `npm run clarity:shoot`. The script
+// For authorized historical template maintenance, start `npm run template:preview` first, then run `npm run clarity:shoot`. The script
 // opens the `whale-clarity` project in Chromium, forces the Remotion player to
 // its native 1920×1080 composition size, hides UI chrome / controls, seeks to
 // each of the 13 action shots and saves a lossless PNG for each one. It also

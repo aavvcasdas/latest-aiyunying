@@ -4,6 +4,8 @@ import type { CharId } from './actors';
 import atlasJson from './assets/cast_atlas.json';
 import type { ShotDef } from './core';
 import type { TextUse } from './glyphs';
+import type { FontId } from './fonts';
+import { subtitleStyle, type SubtitleLayout } from './subtitle-layout';
 import { planByCues, type BeatGrid, type PlanShot, type Timeline } from './timeline';
 
 /**
@@ -43,6 +45,9 @@ export interface ProjectDef {
   sectionOf?: (cue: number) => string;
   /** 歌词条与片名卡的色调：gold=童话书金色（默认）；rain=雨天的蓝 */
   lyricTone?: 'gold' | 'rain';
+  font?: FontId;
+  subtitleLayout?: SubtitleLayout;
+  subtitleByShot?: Record<string, SubtitleLayout>;
   /** 镜头里要用的图片先在这里解码好（props.preloadImage）；没预载的图会被 props.imageOf 拦下来 */
   preloads?: Array<() => Promise<unknown>>;
 }
@@ -84,9 +89,13 @@ export function defineProject(p: {
   cards?: ProjectDef['cards'];
   sectionOf?: (cue: number) => string;
   lyricTone?: 'gold' | 'rain';
+  font?: FontId;
+  subtitleLayout?: SubtitleLayout;
+  subtitleByShot?: Record<string, SubtitleLayout>;
   preloads?: Array<() => Promise<unknown>>;
 }): ProjectDef {
   if (!ID_OK.test(p.id)) throw new Error(`[project] id「${p.id}」只能用字母、数字和连字符`);
+  if (p.font && !['playful', 'serif'].includes(p.font)) throw new Error('[project] unknown font');
   const lines = p.cues.lines;
   if (!lines?.length) throw new Error(`[project] ${p.id}: cues.json 里没有台词`);
   lines.forEach((l, i) => {
@@ -97,6 +106,8 @@ export function defineProject(p: {
     if (l.face != null && !CELLS[l.face]) throw new Error(`[project] ${p.id}: 第 ${i + 1} 句的头像「${l.face}」不在图集里`);
     if (l.face != null && l.who == null) throw new Error(`[project] ${p.id}: 第 ${i + 1} 句写了 face 却没写 who`);
   });
+  subtitleStyle(p.subtitleLayout);
+  for (const [id, layout] of Object.entries(p.subtitleByShot ?? {})) { if (!p.shots.some(s => s.id === id)) throw new Error(`[project] subtitle shot not found: ${id}`); subtitleStyle(layout); }
   const ids = new Set<string>();
   for (const s of p.shots) { if (ids.has(s.id)) throw new Error(`[project] ${p.id}: 镜头 id 重复 ${s.id}`); ids.add(s.id); }
 
@@ -126,6 +137,6 @@ export function defineProject(p: {
     id: p.id, kind: p.kind, title: p.title, lines: lines.map((l) => l.text), starts, ends,
     speakers: who.some(Boolean) ? who : undefined,
     faces: who.some(Boolean) ? lines.map((l) => l.face ?? (l.who ? SPEAKER_PORTRAIT[l.who] : null)) : undefined,
-    shots: p.shots, plan, subtitle: p.subtitle ?? (p.kind === 'mv' ? 'lyric' : 'dialog'), cards: p.cards, sectionOf: p.sectionOf, lyricTone: p.lyricTone, preloads: p.preloads,
+    shots: p.shots, plan, subtitle: p.subtitle ?? (p.kind === 'mv' ? 'lyric' : 'dialog'), cards: p.cards, sectionOf: p.sectionOf, lyricTone: p.lyricTone, font: p.font, subtitleLayout: p.subtitleLayout, subtitleByShot: p.subtitleByShot, preloads: p.preloads,
   };
 }

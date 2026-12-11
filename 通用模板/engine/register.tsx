@@ -73,7 +73,7 @@ export function registerProject(p: ProjectDef) {
           }
           catch (e) { report = { shots: 0, frames: 0, sprites: {}, problems: [e instanceof Error ? e.message : String(e)], orderChecked: 0, drawn: [] }; }
           let text: TextReport;
-          try { text = textPreflight(p, report.drawn, await loadFontCoverage()); }
+          try { text = textPreflight(p, report.drawn, await loadFontCoverage(p.font)); }
           catch (e) { text = { uses: 0, glyphs: 0, fontGlyphs: 0, problems: [], fontError: e instanceof Error ? e.message : String(e) }; }
           return { props: { ...props, __cast: report, __text: text } };
         }}

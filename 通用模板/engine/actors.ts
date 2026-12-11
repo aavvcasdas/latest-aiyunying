@@ -4,7 +4,7 @@
 //   · 受场景光染色（card tint），不自发光
 //   · 脚下接触阴影
 // 同时落实对旧 Remotion 引擎的修复：缺素材直接抛错（不静默回退）、步态每格 3 个整帧、
-// 换姿势一律硬切（没有「两层半透明交叉淡化」）、所有精灵同一条脚底基线（卡片底边 = 脚底）。
+// 换姿势默认直切，也可显式 transition(from,to,p) 单表面抖动过渡；所有精灵同一条脚底基线。
 //
 // remotion-engine-fix.patch（旧引擎「角色消失 / 被错切」的那份补丁）在这里的对应做法：
 //   · 图集送没送到画面上        → loadAtlas() 先体检（atlasProblems）：PNG 与坐标表必须同一版、每一格都得有像素，否则拒绝加载
@@ -122,6 +122,7 @@ export function pixelMat(tex: THREE.Texture, tw: number, th: number, soft = 0): 
     fog: true, side: THREE.DoubleSide, transparent: true, depthWrite: true,
     uniforms: {
       map: { value: tex }, texSize: { value: new THREE.Vector2(tw, th) }, rect: { value: new THREE.Vector4(0, 0, tw, th) },
+      previousRect: { value: new THREE.Vector4(0, 0, tw, th) }, transition: { value: 1 }, transitionSize: { value: new THREE.Vector2(1, 1) }, previousSize: { value: new THREE.Vector2(1, 1) },
       flip: { value: 0 }, tint: { value: new THREE.Vector3(1, 1, 1) }, sil: { value: 0 }, silColor: { value: rgb(0x120e1f) },
       flash: { value: 0 }, alpha: { value: 1 }, cut: { value: 2 }, soft: { value: soft },
       fogColor: { value: new THREE.Color() }, fogNear: { value: 1 }, fogFar: { value: 1000 },
@@ -132,23 +133,33 @@ void main(){ vUv = uv; vec4 mvPosition = modelViewMatrix * vec4(position,1.0); g
 #include <fog_vertex>
 }`,
     fragmentShader: `uniform sampler2D map; uniform vec2 texSize; uniform vec4 rect; uniform float flip; uniform vec3 tint;
+uniform vec4 previousRect; uniform float transition; uniform vec2 transitionSize, previousSize;
 uniform float sil; uniform vec3 silColor; uniform float flash; uniform float alpha; uniform float cut; uniform float soft; varying vec2 vUv;
 #include <fog_pars_fragment>
 void main(){
   if (1.0 - vUv.y > cut) discard;
   vec2 uv = vUv; if (flip > 0.5) uv.x = 1.0 - uv.x;
-  vec2 pix = rect.xy + vec2(uv.x, 1.0 - uv.y) * rect.zw;
+  vec4 cell = rect;
+  if (transition < 1.0) {
+    // One surface, one selected sprite per pixel: never two translucent silhouettes.
+    float n = fract(sin(dot(floor(gl_FragCoord.xy),vec2(12.9898,78.233))) * 43758.5453);
+    vec2 size = transitionSize;
+    if (n >= transition) { cell = previousRect; size = previousSize; }
+    uv = vec2((uv.x-.5)/size.x+.5, uv.y/size.y);
+    if (uv.x<0.0 || uv.x>1.0 || uv.y<0.0 || uv.y>1.0) discard;
+  }
+  vec2 pix = cell.xy + vec2(uv.x, 1.0 - uv.y) * cell.zw;
   vec2 seam = floor(pix + 0.5);
   vec2 d = max(fwidth(pix), vec2(0.0001));
   pix = seam + clamp((pix - seam) / d, -0.5, 0.5);
-  pix = clamp(pix, rect.xy + 0.5, rect.xy + rect.zw - 0.5);
+  pix = clamp(pix, cell.xy + 0.5, cell.xy + cell.zw - 0.5);
   vec4 c = texture2D(map, pix / texSize);
   if (c.a < 0.5) discard;
   // master_soft: blend a tiny cross of neighboring RGB values without bleeding
   // outside the current atlas cell. Alpha stays sharp enough to reject empty texels.
   if (soft > 0.001) {
     vec2 one = vec2(1.0 / texSize.x, 1.0 / texSize.y);
-    vec2 lo = rect.xy + 0.5, hi = rect.xy + rect.zw - 0.5;
+    vec2 lo = cell.xy + 0.5, hi = cell.xy + cell.zw - 0.5;
     vec4 l = texture2D(map, clamp(pix + vec2(-1.0, 0.0), lo, hi) / texSize);
     vec4 r = texture2D(map, clamp(pix + vec2( 1.0, 0.0), lo, hi) / texSize);
     vec4 u = texture2D(map, clamp(pix + vec2(0.0, -1.0), lo, hi) / texSize);
@@ -323,6 +334,7 @@ export class Actor {
   private layers: { wear: Wear; mesh: THREE.Mesh; mat: THREE.ShaderMaterial }[] = [];
   private key = '';
   private seed: number;
+  private transitionState = '';
   private k = 1;
   // 每帧可写状态（begin() 复位）
   private _size = 1; private _sq = 0; private _tilt = 0; private _lift = 0; private _alpha = 1; private _flash = 0; private _sil = 0;
@@ -360,6 +372,25 @@ export class Actor {
     this.card.scale.set(r[2] * PX * this.k, r[3] * PX * this.k, 1);
     this.height = r[3] * PX * this.k * this.baseSize;
     this.syncLayers();
+    return this;
+  }
+  /** 显式传入两端和进度；单材质屏幕抖动，不读取上一帧，不产生双层半透明重影。
+   * 服饰叠层需要独立匹配，暂不允许 wear + transition，以免悄悄错位。 */
+  transition(from: string, to: string, progress: number): this {
+    if (!Number.isFinite(progress)) throw new Error('[cast] invalid transition progress');
+    if (this.layers.length) throw new Error('[cast] wear layers require authored transitions');
+    const a = this.atlas.rects[from], b = this.atlas.rects[to];
+    if (!a || !b) throw new Error('[cast] missing transition sprite');
+    const p = Math.max(0, Math.min(1, progress));
+    if (p === 0 || p === 1) return this.set(p === 0 ? from : to);
+    this.set(to);
+    const aw = a[2]*scaleFor(from), ah = a[3]*scaleFor(from), bw = b[2]*scaleFor(to), bh = b[3]*scaleFor(to);
+    const w = Math.max(aw,bw), h = Math.max(ah,bh), u = this.mat.uniforms;
+    (u.previousRect.value as THREE.Vector4).set(...a);
+    (u.previousSize.value as THREE.Vector2).set(aw/w,ah/h);
+    (u.transitionSize.value as THREE.Vector2).set(bw/w,bh/h);
+    u.transition.value = p; this.card.scale.set(w*PX,h*PX,1);
+    this.height = h*PX*this.baseSize; this.transitionState = `${from},${to},${p}`;
     return this;
   }
   private syncLayers() {
@@ -485,11 +516,11 @@ export class Actor {
     return [
       '显隐=显示', `造型=${this.key}`, `位置=${p.x},${p.y},${p.z}`, `挂点朝向与缩放=${q.x},${q.y},${q.z},${q.w},${sc.x},${sc.y},${sc.z}`,
       `大小=${this._size}`, `挤压=${this._sq}`, `倾斜=${this._tilt}`, `跳起=${this._lift}`, `透明度=${this._alpha}`, `闪白=${this._flash}`, `剪影=${this._sil}`,
-      `左右翻转=${this._flip}`, `染色=${t ? `${t.x},${t.y},${t.z}` : '无'}`, `阴影=${this._shadow}`, `表情贴=${this._emote || '无'}`,
+      `左右翻转=${this._flip}`, `染色=${t ? `${t.x},${t.y},${t.z}` : '无'}`, `阴影=${this._shadow}`, `表情贴=${this._emote || '无'}`, `过渡=${this.transitionState}`,
     ].join(';');
   }
 
-  begin() { this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; }
+  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; const r = this.atlas.rects[this.key]; this.card.scale.set(r[2]*PX*this.k,r[3]*PX*this.k,1); this.height = r[3]*PX*this.k*this.baseSize; this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; }
 
   private commitEmote() {
     if (!this._emote) { if (this.emoteCard) this.emoteCard.visible = false; return; }

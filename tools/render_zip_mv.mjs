@@ -1,6 +1,6 @@
 // 把 番外MV/坏女孩Fable 这份 Canvas2D 引擎工程用 Remotion 出成 MP4（画面 + 内嵌音轨一起出）。
 // 用法：node tools/render_zip_mv.mjs fable [--frames a:b] [--still 秒] [--out 路径]
-//       入口、合成 id、public 目录都写在下面的 PROJECTS 里，加一部新片子就加一条。
+// 历史坏女孩专用，不是通用 ZIP / 最新工程路由；新作读 docs/mv/制作入口.md，不往此追加。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -34,7 +34,11 @@ const PROJECTS = {
 };
 
 const argv = process.argv.slice(2);
-const key = argv.find((a) => !a.startsWith('--')) || 'fable';
+const key = argv[0];
+if (!key || key.startsWith('--')) {
+  console.error('必须显式指定历史工程 three3d / fable；无默认作品。新作请读 docs/mv/制作入口.md。');
+  process.exit(2);
+}
 const opt = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
 const P = PROJECTS[key];
 if (!P) { console.error(`没有这个工程：${key}（可选：${Object.keys(PROJECTS).join(' / ')}）`); process.exit(1); }

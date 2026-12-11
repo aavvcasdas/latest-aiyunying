@@ -1,9 +1,10 @@
 #!/usr/bin/env node
+// 历史模板维护入口；新作读 docs/mv/制作入口.md，不调用本生成器。
 // 通用模板 · 新开一部作品
 //
 //   node 通用模板/cli/new.mjs <mv|day> <目标目录> [标题]
-//   npm run new -- day Day/Day15 "两只沙漏"
-//   npm run new -- mv 番外MV/某首歌 "某首歌"
+//   npm run template:new -- day Day/Day15 "两只沙漏"
+//   npm run template:new -- mv 番外MV/某首歌 "某首歌"
 //
 // 做的事：把 通用模板/样板/<mv|day>/ 整个抄到目标目录（不抄样板自己的成片），改好 film.json 的 id / title / output，
 // 然后告诉你接下来改哪几个文件。目标目录已经有东西时拒绝执行，不覆盖任何已有文件。
@@ -54,23 +55,23 @@ console.log(`已建好 ${relDest}/（${kind === 'mv' ? '歌词 MV' : '口播片'
 if (kind === 'day') {
   console.log(`接下来：
   1. 写台词        ${p('台词.txt')}（一行一句；行首可写「角色:」或「角色/头像:」）
-  2. 估一份规划轴  npm run film -- plan ${relDest}
+  2. 估一份规划轴  npm run template:film -- plan ${relDest}
   3. 写镜头        ${p('shots/shots.ts')}，排镜在 ${p('project.tsx')} 的 planShots
-  4. 看分镜        npm run film -- sheet ${relDest}        （每个镜头一格的总览图）
-  5. 出无声样片    npm run film -- full ${relDest}
+  4. 看分镜        npm run template:film -- sheet ${relDest}        （每个镜头一格的总览图）
+  5. 出无声样片    npm run template:film -- full ${relDest}
   ——配音到位之后——
   6. 把配音放进    ${p('素材/')}，并在 ${p('film.json')} 里加：
        "audio": { "file": "素材/配音.wav", "offset": 0, "fadeOut": 0, "bgm": { "chip": 128 } }
-  7. 实测对齐      npm run film -- align ${relDest}
-  8. 出成片        npm run film -- full ${relDest}`);
+  7. 实测对齐      npm run template:film -- align ${relDest}
+  8. 出成片        npm run template:film -- full ${relDest}`);
 } else {
   console.log(`接下来：
   1. 把原曲放进    ${p('素材/')}，并在 ${p('film.json')} 里加：
        "audio": { "file": "素材/原曲.mp3", "offset": 0, "fadeOut": 1.5 }
   2. 换歌词        ${p('歌词.srt')}（带时间的 SRT；LRC 先转成 SRT）
-  3. 实测对齐      npm run film -- align ${relDest}        （实测拍点，把每句起点吸附到最近的实拍）
+  3. 实测对齐      npm run template:film -- align ${relDest}        （实测拍点，把每句起点吸附到最近的实拍）
   4. 写镜头        ${p('shots/shots.ts')}，排镜在 ${p('project.tsx')} 的 planShots
-  5. 看分镜        npm run film -- sheet ${relDest}
-  6. 出成片        npm run film -- full ${relDest}`);
+  5. 看分镜        npm run template:film -- sheet ${relDest}
+  6. 出成片        npm run template:film -- full ${relDest}`);
 }
 console.log(`\n写镜头的规矩和可用的布景 / 道具 / 角色造型：通用模板/README.md`);

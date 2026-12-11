@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "purpose": "角色候选与现有资源索引；不是每支片的固定演员表，也不是运行时图集白名单。",
+  "characters": [
+    {
+      "id": "whale",
+      "name": "本鲸",
+      "persona": "设定/人物/本鲸.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/whale.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "benyu",
+      "name": "笨鱼",
+      "persona": "设定/人物/笨鱼.md",
+      "resourceType": "standalone-image",
+      "assets": [
+        {
+          "path": "人物/q版/笨鱼.png",
+          "kind": "static-image"
+        },
+        {
+          "path": "人物/q版/笨鱼_px.png",
+          "kind": "static-pixel-image"
+        }
+      ],
+      "aliases": [
+        "笨鱼",
+        "benyu"
+      ],
+      "provenance": "人物/q版/笨鱼_来源.md",
+      "note": "独立抱碗鲸鱼形象，不是本鲸换透明度或换色。已有图可作为独立贴图 / Canvas 图片使用；静态图不等于已有骨架、步态或口型。没有模板 ID 不构成角色不存在或不能入镜的依据。"
+    },
+    {
+      "id": "gpt",
+      "name": "龙娘",
+      "persona": "设定/人物/龙娘.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/gpt.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "小克",
+      "persona": "设定/人物/小克.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/claude.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "哈吉米",
+      "persona": "设定/人物/哈吉米.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/gemini.png",
+          "kind": "action-sheet"
+        }
+      ],
+      "aliases": [
+        "哈吉米",
+        "Gemini",
+        "猫娘",
+        "猫",
+        "基米",
+        "哈基米"
+      ]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "persona": "设定/人物/Kimi.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/kimi.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "qwen",
+      "name": "千问",
+      "persona": "设定/人物/千问.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/qwen.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "zai",
+      "name": "狐狸",
+      "persona": "设定/人物/狐狸.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/zai.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "persona": "设定/人物/豆包.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/doubao.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "persona": "设定/人物/Grok.md",
+      "resourceType": "standalone-image",
+      "assets": [
+        {
+          "path": "人物/q版/grok.png",
+          "kind": "static-image"
+        }
+      ],
+      "note": "独立静态透明图，不等于已接入动作图集。"
+    },
+    {
+      "id": "user",
+      "name": "老大",
+      "persona": "设定/人物/老大.md",
+      "resourceType": "no-image",
+      "assets": [],
+      "note": "原创用户角色，无图不伪造真实用户形象；可按作品决定画外表达或说明素材缺口。"
+    }
+  ]
+}
