@@ -13,12 +13,9 @@ function context(){
 }
 const meta={w:912,h:1136,neck:480/1136,cx:.5,hx:.48};
 
-test('layered character is additive; legacy eight remain single-layer',()=>{
- assert.equal(Object.keys(TACHIE).length,9);
+test('legacy eight remain single-layer (rigid whale_cutout removed)',()=>{
+ assert.equal(Object.keys(TACHIE).length,8);
  assert.equal(TACHIE.whale.layerStatus,'single-layer');
- assert.equal(TACHIE.whale_cutout.layerStatus,'layered');
- assert.equal(TACHIE.whale_cutout.rig,'rigid/whale/bind.json');
- assert.equal(TACHIE.whale_cutout.layers.hands,null,'never use a flattened hands layer for rigid arms');
 });
 test('drawTachie draws each independent artwork ONCE at its spine attachment',()=>{
  const ctx=context(),base={},eyes={},mouth={},hands={};
@@ -39,8 +36,3 @@ test('preloading an unregistered character fails instead of silently omitting la
  await assert.rejects(preloadTachie('whale_cutout'),/素材未注册/);
 });
 
-test('declared rigid characters NEVER silently fall back to legacy strips',async()=>{
- setTachieUrls({whale_cutout:'test://base.png'});
- try {await assert.rejects(preloadTachie('whale_cutout'),/缺骨架注册.*禁止回退/);}
- finally {TACHIE.whale_cutout.url='';}
-});
