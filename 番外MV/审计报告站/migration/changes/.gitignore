@@ -1,0 +1,29 @@
+# 依赖与缓存
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 模板运行时生成的入口文件、打包缓存
+通用模板/.cache/
+
+# 预览台打包产物
+通用模板/preview/dist/
+
+# 渲染中间产物一律放系统临时目录（见 通用模板/README.md），不进仓库
+*.work/
+
+# 番外 MV 工程的本地构建产物（单文件 dist 会把图集/音轨 base64 塞进 index.html，十几 MB）
+番外MV/坏女孩/dist/
+番外MV/*/源码/dist/
+
+# MP4 默认忽略。成片获准入库的例外见 AGENTS.md；历史版本取回见 媒体说明.md。
+*.mp4
+
+# 本鲸重画的上游原稿只作历史留档，见通用模板/cast/source/whale_redraw_refs/README.md。
+通用模板/cast/source/whale_redraw_refs/whale_*_raw*.png
+
+# 《人是猫》gpt6.3 单文件构建产物（约 815KB，内联字体/音轨）
+番外MV/《人是猫》_gpt6.3分层/dist/
+番外MV/《人是猫》_gpt6.3_3D/dist/

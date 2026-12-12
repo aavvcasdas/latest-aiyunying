@@ -1,0 +1,78 @@
+@font-face {
+  font-family: 'Geist';
+  font-weight: 100 900;
+  font-display: swap;
+  font-style: normal;
+  src: url('@fontsource-variable/geist/files/geist-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Report SC';
+  font-weight: 400 800;
+  font-display: swap;
+  font-style: normal;
+  src: url('./assets/noto-report.woff2') format('woff2');
+}
+
+:root {
+  font-family: 'Geist', 'Report SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', 'Report SC', monospace;
+  --base: #0e0f14;
+  --nav: #111217;
+  --head: #101116;
+  --text: #f0f0f5;
+  --normal: #ceced9;
+  --muted: #a1a2b2;
+  --subtle: #818291;
+  --line: #2a2b35;
+  --hairline: #24252d;
+  --panel: #121319;
+  --soft: #191a22;
+  --hover: #1b1c25;
+  --pop: #1b1c25;
+  --field: #13141b;
+  --input: #31323e;
+  --accent: #b29aff;
+  --active: #27223d;
+  --green: #67d6ab;
+  --gold: #f1b870;
+  --red: #ef919c;
+  --blue: #84b9ff;
+  --glass: #0f1016ed;
+  --shadow: 0 16px 50px #05050970, 0 4px 10px #05050925;
+  --nav-width: clamp(218px, 17.7vw, 252px);
+  --bar-h: 68px;
+  --pad: clamp(32px, 3.75vw, 68px);
+  --table-font: 14px;
+  --page-width: 1380px;
+  background: var(--base);
+  color: var(--text);
+  color-scheme: dark;
+}
+:root[data-tone='light'] {
+  --base: #fcfcfe;
+  --nav: #f5f5fa;
+  --head: #fff;
+  --text: #181926;
+  --normal: #323447;
+  --muted: #5a5d72;
+  --subtle: #73768b;
+  --line: #dde0eb;
+  --hairline: #e8e9f2;
+  --soft: #f5f5fa;
+  --panel: #fff;
+  --pop: #fff;
+  --field: #fff;
+  --input: #dbdce8;
+  --hover: #f4f4f9;
+  --accent: #6346bd;
+  --active: #e9e4fc;
+  --green: #11725a;
+  --gold: #985b0a;
+  --red: #be334b;
+  --blue: #226abb;
+  --glass: #ffffffed;
+  --shadow: 0 16px 50px #2a284d18, 0 4px 10px #28204d11;
+  color-scheme: light;
+}
