@@ -125,8 +125,8 @@
     {
       "path": "tools/render_defaults.json",
       "role": "render-quality-defaults",
-      "sha256": "ecfe667ffe3361a4511be77fca267830e90837a81df2e5e7918d026d4da64baa",
-      "bytes": 300
+      "sha256": "71dfd3703fefe8c0d3eb3805851f2e292b88de9177a851b6a1ae5eb0d70900dc",
+      "bytes": 355
     },
     {
       "path": "requirements.txt",

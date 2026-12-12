@@ -23,7 +23,7 @@ import type { Actor } from './actors';
 import type { Frame } from './core';
 import { imageOf, preloadImage } from './props';
 
-export type TachieId = 'whale' | 'gpt' | 'claude' | 'gemini' | 'kimi' | 'doubao' | 'qwen' | 'zai' | 'whale_cutout';
+export type TachieId = 'whale' | 'gpt' | 'claude' | 'gemini' | 'kimi' | 'doubao' | 'qwen' | 'zai';
 
 export interface TachieAnchor {
   name: string;
@@ -55,7 +55,6 @@ const LAYER_STATUS = (anchorsJson as AnchorJson).layerStatus;
 
 /** 八位角色的长大版。尺寸与骨架参数只读 assets/tachie_anchors.json，网页立绘与模板共用一份 */
 export const TACHIE: Record<TachieId, TachieMeta> = {
-  whale_cutout: { id: 'whale_cutout', url: '', layerStatus: 'layered', ...ANCHORS.whale_cutout },
   whale: { id: 'whale', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.whale },
   gpt: { id: 'gpt', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.gpt },
   claude: { id: 'claude', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.claude },

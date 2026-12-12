@@ -1,5 +1,8 @@
 {
   "schema": 1,
+  "aspect": "16:9",
+  "width": 1920,
+  "height": 1080,
   "imageFormat": "png",
   "jpegQuality": 95,
   "crf": 16,
