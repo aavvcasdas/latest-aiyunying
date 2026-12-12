@@ -42,24 +42,6 @@
       "bytes": 157361
     },
     {
-      "path": "人物/生成/满月篇/assets.manifest.json",
-      "role": "generated-asset-manifest",
-      "sha256": "bcad463d2cdf5c1b03198b59a0630ca51b5ef0b4609ec4014a29a7c54395330e",
-      "bytes": 47743
-    },
-    {
-      "path": "番外MV/若是月亮还没来/源码/src/assets/gen/manifest.json",
-      "role": "generated-postprocess-manifest",
-      "sha256": "530f2752cd3f7171216ee39b8ff320a993db8c6bff55145d93ecdb689a4efd55",
-      "bytes": 3258
-    },
-    {
-      "path": "番外MV/若是月亮fable5.2high/源码/src/assets/gen/manifest.json",
-      "role": "generated-postprocess-manifest",
-      "sha256": "d7e22f881df03654f0b4ec3b4899985ab40609a0c080e426832e755e6ee85643",
-      "bytes": 3261
-    },
-    {
       "path": "番外MV/不小心惹了上帝/源码/src/assets/cast_atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
@@ -82,20 +64,6 @@
     },
     {
       "path": "番外MV/情歌_opus5.5max-gpt6max开头/源码/src/assets/atlas.png",
-      "role": "atlas-mirror",
-      "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
-      "bytes": 1730639
-    },
-    {
-      "path": "番外MV/若是月亮fable5.2high/源码/src/assets/atlas.png",
-      "role": "atlas-mirror",
-      "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
-      "bytes": 1730639
-    },
-    {
-      "path": "番外MV/若是月亮还没来/源码/src/assets/atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
       "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
