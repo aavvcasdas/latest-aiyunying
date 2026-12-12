@@ -34,6 +34,6 @@
 
 - `人物/q版/whale.png`、`paperdoll/assets/reference.png`、`人物/提示词/本鲸_形象提示词.md`：本鲸造型依据。`public/cast/whale.png` 和 `apron.png` 分别是 `paperdoll/assets/whale-regenerated-cutout.png` 的缩图和围裙图案裁切。
 - `人物/代码/笨鱼/benyu.ts`、`人物/q版/笨鱼.png`：笨鱼轮廓、配色、表情与抱碗依据，`public/cast/benyu.png` 为原图缩图。两张缩图用于手机画面，演员本身使用新建的三维模型。
-- `参考资料/项目调研/Agent-Reach研究/ai-girls-memes-and-remotion.md` 及设定页提供性格依据。`人是猫.mp4` 仅作画风与分镜节奏参考，时间线依照 WAV 的实际段落重新编排。
+- `参考资料/项目调研/Agent-Reach研究/ai-girls-memes-and-remotion.md` 及设定页提供性格依据。`人是猫.mp4` 仅作画风与分镜节奏参考（该参考片已于 2026-12-11 删除，仅存 git 历史），时间线依照 WAV 的实际段落重新编排。
 - `public/music/ren-shi-mao.wav` 是原 WAV 的本地副本，SHA-256 为 `1fbd18927b66b53bb6d8532991de525697f19868042e68e0aa070c9a97ea999f`。`src/assets/ren-shi-mao.mp3` 是由它压缩而来的播放/导出音源（160 kbps，44.1 kHz 双声道）；构建时使用 Vite 的 `?inline` 转成内嵌数据 URI。歌词及翻译由用户提供。
 - 字体使用 Noto Sans SC、Dela Gothic One、Nunito、Lilita One 的本地子集，OFL 文本见 `public/fonts/`。音源和角色的公开发布授权需另行确认。

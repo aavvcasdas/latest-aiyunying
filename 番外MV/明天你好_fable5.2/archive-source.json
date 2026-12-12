@@ -1,6 +1,7 @@
 {
   "archive": "明天你好fable5.2.zip",
   "sha256": "dee5bbd7640c7a7f11bb40a0086cc6acbd7ad1f54665cd9f868c4084793cc4b0",
+  "archive_status": "已删除（2026-12-11 应用户要求移出工作区与索引；sha256 为删除前实测值，文件可从 git 历史取回）",
   "original_files": {
     "index.html": "42126c05c6ddaeed360d9487e18f7b7a053508e8c6003b91cf5028164bb318a9",
     "package-lock.json": "ea80214caa5921d8a9e24d633b5b6a4a7a417d1655094351e84a8e0fc2773270",

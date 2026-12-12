@@ -26,7 +26,7 @@
 来源是用户指定的 [arena/2df170f0-latest-aiyunying 分支](https://github.com/aavvcasdas/latest-aiyunying/tree/arena/2df170f0-latest-aiyunying)，取用时指向 [53f9fc5](https://github.com/aavvcasdas/latest-aiyunying/tree/53f9fc5ea9f520c8232b53fc3c7d06646749f576)。没有引入其他 MV 的分镜、引擎或片段。
 
 - BGM：根目录的 `人是猫.wav`，不是同名大写 `.WAV`，Git blob `969dceed1e8102513b2325ac8cbab71d6025780b`。44.1 kHz 双声道，约 132.772 秒。用 FFmpeg 转为 256 kbps 的 `public/hito-wa-neko.mp3`，未剪辑、变速或替换声音。歌词、译文与罗马音来自用户消息。
-- 风格参考：根目录 `人是猫.mp4`。参考了字体动势、色彩切换、调查照、道具配对及镜头节奏，没有使用其视频帧或音轨。参考片的剪辑长度与 WAV 不同。
+- 风格参考：曾参考根目录 `人是猫.mp4` 的字体动势、色彩切换、调查照、道具配对及镜头节奏，没有使用其视频帧或音轨。参考片的剪辑长度与 WAV 不同。该参考片已于 2026-12-11 应用户要求删除，仅存 git 历史，不影响本工程构建与预览。
 - 本鲸：参考 `参考资料/项目调研/Agent-Reach研究/ai-girls-memes-and-remotion.md` 第 11.1 节与 `人物/提示词/本鲸_形象提示词.md`。形象源自上善无形、ZipZipPipe 这一支；使用 `通用模板/engine/assets/rigid/whale/` 已有的身体、四肢与眼睛分层和 `bind.json`。分支记录的原画含历史 AI 辅助重绘。裁去重复的固定腿部，使用同一原画另一侧的完整手部补齐被裁切的手指，打包到 `public/whale.png` 和 `src/film/rig.json`。`public/edge.png` 仅为透明角色轮廓。袖口、猫耳、爪套和表情动作在 `whale.ts` 中绘制。
 - 笨鱼：取自 `人物/代码/笨鱼/benyu.ts`，来源记录在该目录 `provenance.json`；原函数名 `whale` 指抱碗小鲸鱼，不是本鲸少女。本片增加描边、开口、表情和配饰。角色关系参考 `设定/人物/笨鱼.md`，本片为独立喜剧。
 - 所有场景、道具、封面字形及特效均为本片编写的矢量绘制和动效。不使用生成式背景图，不新增 AI 生图。`voice.ts` 只保存离线分析人声音量得到的每秒 30 个强度值，用于辅助嘴部开合，不是逐音素对口型。分析时使用 [UVR MDX-Net Voc FT](https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models)，未打包模型或分离的人声音频。

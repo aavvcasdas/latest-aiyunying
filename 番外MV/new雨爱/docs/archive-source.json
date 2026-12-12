@@ -1,6 +1,7 @@
 {
   "archive": "new雨爱.zip",
   "archive_sha256": "11ceb5eb616b0c3056876d639fffabc97143a5f4d6035baa45c3fe012916e234",
+  "archive_status": "已删除（2026-12-11 应用户要求移出工作区与索引；sha256 为删除前实测值，文件可从 git 历史取回）",
   "files": {
     "docs/character-assets.md": "42685f1a291c620be2199baad9e9bed0c5a7ffa45a584e83b8a9aa118fead403",
     "index.html": "2d6f59ffff405438218073127b6ff3eb8daaa0b73aae60fdc5888e4c958a0d2a",
