@@ -16,12 +16,20 @@ const exists = (...p) => fs.existsSync(path.join(REPO, ...p));
 
 /** 现行文档：根目录、模板、每部作品的说明、MV 样板的说明、给 AI 助手的 skill */
 function currentDocs() {
-  const docs = ['README.md', 'AGENTS.md', '通用模板/README.md', '媒体说明.md', '素材许可与来源.md'];
+  const docs = [
+    'README.md', 'AGENTS.md', '通用模板/README.md', '媒体说明.md', '素材许可与来源.md',
+    'docs/mv/制作入口.md', 'docs/prompts/本鲸_图片生成提示词与资产对应.md',
+    '通用模板/角色骨架.md', 'tools/capture_contract.md',
+  ];
   for (const base of ['番外MV', '通用模板/样板']) {
     for (const name of fs.readdirSync(path.join(REPO, base))) if (exists(base, name, 'README.md')) docs.push(`${base}/${name}/README.md`);
   }
-  const skills = '.claude/skills';
-  for (const name of fs.readdirSync(path.join(REPO, skills))) if (exists(skills, name, 'SKILL.md')) docs.push(`${skills}/${name}/SKILL.md`);
+  for (const base of ['.agents/skills', '.claude/skills']) {
+    if (!exists(base)) continue;
+    for (const name of fs.readdirSync(path.join(REPO, base))) {
+      if (exists(base, name, 'SKILL.md')) docs.push(`${base}/${name}/SKILL.md`);
+    }
+  }
   return docs.filter((d) => exists(d));
 }
 const DOCS = currentDocs();
@@ -46,7 +54,10 @@ function scriptsFor(doc) {
 }
 
 test('现行文档找得全：根目录、模板、作品、skill', () => {
-  for (const d of ['README.md', 'AGENTS.md', '通用模板/README.md', '.claude/skills/film-template/SKILL.md']) {
+  for (const d of [
+    'README.md', 'AGENTS.md', 'docs/mv/制作入口.md', '通用模板/README.md',
+    '.agents/skills/film-template/SKILL.md', '.claude/skills/film-template/SKILL.md',
+  ]) {
     assert.ok(DOCS.includes(d), `应该查到 ${d}`);
   }
 });

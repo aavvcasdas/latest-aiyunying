@@ -18,12 +18,10 @@ __pycache__/
 番外MV/坏女孩/dist/
 番外MV/*/源码/dist/
 
-# 视频一律不入库（2026-11-12 起）：成片、参考原片、素材录像都出库，
-# 只留音轨和静帧。要看某个 mp4 怎么取回来，见 媒体说明.md。
+# MP4 默认忽略。成片获准入库的例外见 AGENTS.md；历史版本取回见 媒体说明.md。
 *.mp4
 
-# 本鲸重画的上游生图原稿（每张 1.5–2 MB，共 30 MB，只是历史留档；
-# 构建只读 *_clean.png / *_ref.png，原稿见 docs/quality_comparison/whale_redraw 说明）
+# 本鲸重画的上游原稿只作历史留档，见通用模板/cast/source/whale_redraw_refs/README.md。
 通用模板/cast/source/whale_redraw_refs/whale_*_raw*.png
 
 # 《人是猫》gpt6.3 单文件构建产物（约 815KB，内联字体/音轨）

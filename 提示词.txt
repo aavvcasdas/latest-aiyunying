@@ -1,5 +1,9 @@
-项目分支：https://github.com/aavvcasdas/latest-aiyunying/blob/arena/2df170f0-latest-aiyunying，这是个制作mv的项目分支，不需要去查看项目别的mv只需要大致看看，使用项目的人物构造mv就行。参照下鲸鱼娘的人设https://github.com/aavvcasdas/latest-aiyunying/blob/arena/2df170f0-latest-aiyunying/%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/%E9%A1%B9%E7%9B%AE%E8%B0%83%E7%A0%94/Agent-Reach%E7%A0%94%E7%A9%B6/ai-girls-memes-and-remotion.md，要根据歌词以及项目的人物制作mv，登场人物用这个分支中的人物，将合适的人物加入合适的分镜。不要生成背景图片！！！可以按照本鲸的提示词重新生成所需要的对应的图片。
-——————————————————
+用途：MV 调用模板。仅在本轮明确委托制作时使用；阅读、审计或修改此文件不代表启动制作。
+项目分支：https://github.com/aavvcasdas/latest-aiyunying/tree/arena%2F2df170f0-latest-aiyunying
+目标：顺着歌词与音乐的转折安排分镜、动作和镜头，只从本分支选用适合各场戏的人物。不必遍历其他 MV。
+人设：鲸鱼娘（本鲸）参考 设定/人物/本鲸.md；具体梗与关系出处见 参考资料/项目调研/Agent-Reach研究/ai-girls-memes-and-remotion.md。
+画面：新网页工程优先用 Three.js 代码布景。背景、道具和其他角色不生图。仅在获准补本鲸时，依据 人物/提示词/本鲸_形象提示词.md，实际传入仓库已有本鲸原图作参考或编辑输入。
+交付：按本轮指定范围完成。只要分镜就交付对应歌词、角色表演和镜头；要源码就交付独立可预览工程、启动方式和验证结果。渲染、导出、发布或提交须另有明确授权。
 歌曲bgm：https://github.com/aavvcasdas/latest-aiyunying/blob/arena/2df170f0-latest-aiyunying/5_20AM.mp3
 歌词：
 我在5:20睡觉13:14准时起

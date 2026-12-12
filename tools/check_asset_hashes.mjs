@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Updateable asset version records, NOT a ban on new/generated artwork. Run `node tools/check_asset_hashes.mjs --write`
-// after an intentional asset rebuild, then commit the regenerated manifest.
+// Use --write for an authorized asset version update. A manifest records hashes;
+// it does not grant permission to generate images or commit changes.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -11,8 +11,7 @@ const MANIFEST = path.join(ROOT, 'assets.manifest.json');
 const MASTER = '通用模板/engine/assets/cast_atlas.png';
 
 // Mirrors must be byte-identical to the master atlas. Variants are deliberately
-// repacked atlases with their own recorded hash. Generated assets are checked by
-// tools/generated_assets/validate_generated.py.
+// repacked atlases with their own recorded hash.
 const SPEC = [
   { path: MASTER, role: 'canonical-atlas', source: MASTER },
   { path: '通用模板/engine/assets/cast_atlas.json', role: 'canonical-rects' },

@@ -51,12 +51,16 @@ that script discovers PNG or JPEG sequences and uses the same defaults.
 | `visualQuality.atlasFilter` | `nearest` | preserve pixel-art edges |
 | `visualQuality.pixelSmoothing` | `0.28` | one-pixel master_soft coverage + gentle cross-sample blend for 本鲸 only |
 
-The after side of `docs/quality_comparison/character_quality_comparison.png` is
-computed from these values; the before side simulates the old JPEG + bloom +
-chromatic chain.
+When requested, the quality demo computes the after image from these values;
+the before image simulates the old JPEG + bloom + chromatic chain. Historical
+comparison files are not required inputs.
 
 ## Human sign-off
 
-Automated checks cannot judge framing, occlusion, taste or lyric sync. After
-rendering a real frame sequence, run `npm run qa:motion -- --frames /tmp/frames`
-and record a human review in `docs/quality_comparison/human_sign_off.md`.
+For authorized delivery of a real frame sequence, check motion with
+`npm run qa:motion -- --frames /tmp/frames --out /tmp/mv-qa` (substitute the
+actual temporary directories). This is not a prerequisite for media analysis.
+Automated checks cannot approve framing, occlusion, taste or lyric sync. Record
+the full human viewing and listening review in the agreed sign-off location,
+or report it as pending. The former `docs/quality_comparison/human_sign_off.md`
+is historical, not permission to recreate or sign it on someone's behalf.
