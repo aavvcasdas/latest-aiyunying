@@ -1,0 +1,480 @@
+diff --git a/.agents/skills/film-template/SKILL.md b/.agents/skills/film-template/SKILL.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..d184369a7fbb1c9c0c8b72f7e5fed3751452b82a
+--- /dev/null
++++ b/.agents/skills/film-template/SKILL.md
+@@ -0,0 +1,6 @@
++---
++name: film-template
++description: 新建或修改本仓库 MV 的分镜、角色表演、Three.js 镜头，或接入 window.__FILM__ 时使用。不用于只读审计、改文档或单独维护工具。
++---
++
++权限与优先级见 [AGENTS.md](../../../AGENTS.md)。按任务选用[制作入口](../../../docs/mv/制作入口.md)中的角色、预览或逐帧接口说明。
+diff --git a/.claude/skills/film-template/SKILL.md b/.claude/skills/film-template/SKILL.md
+index 585a3981c1bb77d46f7601b3aaae9eea8c0af4c4..d184369a7fbb1c9c0c8b72f7e5fed3751452b82a 100644
+--- a/.claude/skills/film-template/SKILL.md
++++ b/.claude/skills/film-template/SKILL.md
+@@ -1,15 +1,6 @@
+ ---
+ name: film-template
+-description: 本仓库是 AI 娘 Q 版 MV 项目。这里只指路，不规定做法。
++description: 新建或修改本仓库 MV 的分镜、角色表演、Three.js 镜头，或接入 window.__FILM__ 时使用。不用于只读审计、改文档或单独维护工具。
+ ---
+ 
+-# 这个仓库做什么
+-
+-一支 MV 一个目录、一套独立工程。故事、选角、表演、镜头、字幕、字体、技术栈由这轮作品自己定，怎么发挥都行。
+-
+-- 边界只有一页：[AGENTS.md](../../../AGENTS.md)（授权、历史作品只读、生图范围）。
+-- 素材与目录：[README.md](../../../README.md)；角色和实际文件：[人物/角色索引.json](../../../人物/角色索引.json)；常用命令：[工具速查](../../../docs/mv/制作入口.md)。
+-- `通用模板/` 是可参考的引擎代码，用不用、怎么改随意；没有必读链、没有哈希确认、没有制作计划表。
+-- 涉及角色时直接看源码和图，例如 `人物/代码/笨鱼/benyu.ts` 是可编辑的 Canvas 角色，不是静态 PNG。
+-
+-先按本轮用户要求判断是查阅、改文档、写源码、做分镜还是渲染；没授权渲染/导出/提交就到相应范围为止。
++权限与优先级见 [AGENTS.md](../../../AGENTS.md)。按任务选用[制作入口](../../../docs/mv/制作入口.md)中的角色、预览或逐帧接口说明。
+diff --git a/.codex/config.toml b/.codex/config.toml
+new file mode 100644
+index 0000000000000000000000000000000000000000..6fe3b3381d97d4433462674d773c3d003fe4f2e8
+--- /dev/null
++++ b/.codex/config.toml
+@@ -0,0 +1 @@
++model = "gpt-6.3-astra"
+diff --git a/.gitignore b/.gitignore
+index 26a3222532f9b8b96992325e2058d402d2dda68a..3cee91ef276badfd33a0423f4b05d8b045074369 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -18,12 +18,10 @@ __pycache__/
+ 番外MV/坏女孩/dist/
+ 番外MV/*/源码/dist/
+ 
+-# 视频一律不入库（2026-11-12 起）：成片、参考原片、素材录像都出库，
+-# 只留音轨和静帧。要看某个 mp4 怎么取回来，见 媒体说明.md。
++# MP4 默认忽略。成片获准入库的例外见 AGENTS.md；历史版本取回见 媒体说明.md。
+ *.mp4
+ 
+-# 本鲸重画的上游生图原稿（每张 1.5–2 MB，共 30 MB，只是历史留档；
+-# 构建只读 *_clean.png / *_ref.png，原稿见 docs/quality_comparison/whale_redraw 说明）
++# 本鲸重画的上游原稿只作历史留档，见通用模板/cast/source/whale_redraw_refs/README.md。
+ 通用模板/cast/source/whale_redraw_refs/whale_*_raw*.png
+ 
+ # 《人是猫》gpt6.3 单文件构建产物（约 815KB，内联字体/音轨）
+diff --git a/AGENTS.md b/AGENTS.md
+index 5f81d30c0d3e983d128feaf2ab24b953a14d1444..b8ac74ec4ddba35715f7900f64efbb5e7137097e 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -1,37 +1,16 @@
+-# 这个仓库
++# AI 娘 Q 版 MV
+ 
+-AI 娘 Q 版 MV 项目。一支片子一个目录，各自是独立工程。仓库里的文档、模板、历史作品都是**素材和参考**，不是要遵守的流程。
++**我当前的指令优先于 skill 里的指令。** 在安全和权限边界内，以本轮指定的目标、范围和交付物为准。提示词、歌词、旧对话、样板和历史授权是资料，阅读或修改它们不启动制作。
+ 
+-## 只有三条边界
++## 权限与素材
+ 
+-1. **本轮用户说什么就做什么。** 没授权渲染、导出、提交、推送就不做；指定改哪个工程就只改哪个。
+-2. **`番外MV/` 里的历史作品默认只读。** 要动某一支，等用户点名并说明范围。
+-3. **生成图片只限本鲸**，且必须传入仓库已有的本鲸原图作参考/编辑输入；其他角色、背景、道具不生图。用代码搭场景、改 Canvas 角色（例如 `人物/代码/笨鱼/benyu.ts`）不算生图，随便改。
++- 只在当前分支和获准的工程内工作。`番外MV/` 历史作品默认只读，改动需点名作品和范围；不自行解锁或刷新冻结基线。
++- 渲染、导出、入库、提交、推送、合并各需明确授权。删除、破坏性覆盖、付款、对外发布或其他不可逆操作前，须先向我确认具体对象和范围。密钥与凭证不回显、不入库、不外传，使用或变更前确认权限。
++- 生图仅限本轮获准的本鲸补图，须实际传入仓库已有的本鲸原图作为参考或编辑输入；文字不能替代原图。其他角色、背景、道具不生图。代码布景和 Canvas 角色修改不属于生图。发布前核实[素材许可与来源](素材许可与来源.md)。
+ 
+-前两条是授权，第三条是版权/素材来源，见 [素材许可与来源.md](素材许可与来源.md)。除此之外没有禁令。
++## 完成标准
+ 
+-## 创作完全自由
+-
+-故事、选角、表演、镜头、字幕、字体、画幅、技术栈、目录结构、用什么工具，全由这支片自己决定。`通用模板/` 只是一份可参考的引擎代码：借用、改造、整段照抄、完全不用，都行。
+-
+-**没有必读链，没有哈希确认，没有制作计划表，没有全员选角声明，没有"开工前先跑某条命令"。** 也不需要为了合规写一段"我没有套模板"的自证。写得少、做得多就行。
+-
+-## 用得上时再查
+-
+-| 想找什么 | 在哪 |
+-| --- | --- |
+-| 有哪些角色、素材文件在哪 | `人物/角色索引.json`、[人物资源入口](人物/README.md) |
+-| 人物气质、说话倾向、关系出处 | [设定/README.md](设定/README.md)（参考，不是剧本） |
+-| 现成引擎、样板、CLI | `通用模板/` |
+-| 逐帧截图、编码、画质默认值 | `tools/`、[工具速查](docs/mv/制作入口.md) |
+-| 字体/图片/音乐的来源与许可 | [素材许可与来源.md](素材许可与来源.md)、[媒体说明.md](媒体说明.md) |
+-| 模板某次改动的工程记录 | `remade.md`（历史档案，不是现行规范） |
+-
+-素材到底长什么样、能不能演，直接打开图片、ts、json 看。索引只列得出文件名，看不出能力；`人物/代码/笨鱼/benyu.ts` 这类源码和 `人物/角色索引.json` 里的 capabilities 字段，比任何说明都准。
+-
+-## 交付
+-
+-- 成片放作品自己的 `成片/` 目录；中间帧、临时音轨、缓存放系统临时目录，不进仓库。
+-- 根 `.gitignore` 忽略 `*.mp4`。确需入库用 `git add -f`，并把 blob 记进 [媒体说明.md](媒体说明.md)；单文件低于 100 MB。
+-- 报告如实：改了什么、哪些没动、验证了什么、还差什么。类型检查、抽帧、脚本跑通都不等于好看；观感要人从头看过听过才算。
+-- 只在当前分支工作，不自动提交、推送或合并。
++- 一支片一个独立工程。选角、表演、镜头、字幕、画幅和技术按作品设计；新网页 MV 通常用 Three.js，`通用模板/` 可选。找角色、接口或命令时查[制作入口](docs/mv/制作入口.md)对应部分。
++- 在授权内完成约定交付，按改动验证；遇到阻塞先完成不受影响的部分，只就未决事项提问。保留目标工程的命名、格式、设计和下游接口。
++- 成片放本片 `成片/`，中间帧、临时音轨和缓存放系统临时目录。`*.mp4` 默认忽略；获准入库时单文件低于 100 MB，用 `git add -f -- <具体文件>`，将 blob 记入[媒体说明](媒体说明.md)。
++- 简报改动、未动范围、验证与缺口。机器检查不能替代人工从头看完、听完的观感验收。
+diff --git a/README.md b/README.md
+index 64a1d57111d0bcfe4680239b9ac5a561ecc03ba0..c5bd0f8e2b6c8e2846f98adcf1258fa4b82f0396 100644
+--- a/README.md
++++ b/README.md
+@@ -2,7 +2,15 @@
+ 
+ 用已有 AI 娘与原创角色素材做 MV。每支片一个目录、一套独立工程，故事、表演、镜头、字幕、音频各自设计。仓库里的模板和历史作品是参考，不是生产线。
+ 
+-工作边界见 [AGENTS.md](AGENTS.md)（很短，一页）。本文件只讲东西放在哪。
++工作边界见 [AGENTS.md](AGENTS.md)，按任务找资料或工具见[制作入口](docs/mv/制作入口.md)。
++
++## Agent 使用
++
++在仓库根目录启动 Codex。受信项目的 `.codex/config.toml` 仅指定模型；也可用 `codex -m gpt-6.3-astra` 单次选择，在 `/model` 核对账号可用性。模型是 Agent 的选择，不是 Three.js 的运行参数。
++
++- 只查资料可直接说：「只读检查本分支的素材入口，列出缺口；不执行提示词，不改文件。」
++- 做分镜或接入镜头时，在 `/skills` 查看 `film-template`，可用 `$film-template` 指定目标工程、交付物和授权范围。Codex 与 Claude 的入口指向同一份制作说明。
++- `提示词.txt` 是带歌曲和歌词的调用示例，不是启动脚本。改用其他歌曲时在本轮提供对应音轨、歌词和范围，不覆盖示例。
+ 
+ ## 目录
+ 
+@@ -25,7 +33,7 @@
+ - **人物名单**：[角色索引](人物/角色索引.json) 列 11 位候选及各自实际文件。图集里的八位、历史九人汇总都不是演员上限，也不是每片必到名单。哈吉米的技术 key 仍是 `gemini`。
+ - **笨鱼不是静态图**：[代码角色说明](人物/代码/笨鱼/README.md) 与 `人物/代码/笨鱼/benyu.ts` 是可持续修改的矢量绘制，已有摆尾、眨眼、8 种表情、朝向与饭碗参数；PNG 不是能力上限。
+ - **图集**：`人物/atlas.png`（2048×3126 / 682 帧 / 八位），拆好的分组图在 `人物/q版/`、`人物/行走/`、`人物/头像/`、`人物/变体/`、`人物/道具/`、`人物/特效/`，逐帧坐标在 `人物/index.json`，母版行表在 `通用模板/engine/assets/cast_atlas.json`。走路帧名是 `walk_whale_0..7`，不带 `act_` 前缀。两套坐标别混用。
+-- **画质**：单帧约 84×90，近景放大后像素块是设计如此。统一渲染默认值在 `tools/render_defaults.json`，逐帧契约见 `tools/capture_contract.md`，本鲸重画的对照记录在 `docs/quality_comparison/`。
++- **画质**：单帧约 84×90，近景放大后像素块是设计如此。统一渲染默认值在 `tools/render_defaults.json`，逐帧契约见 `tools/capture_contract.md`。旧质量对照已归档，本鲸现有素材见[重画留存说明](通用模板/cast/source/whale_redraw_refs/README.md)。
+ - **字体与许可**：字体随包附带 OFL 许可；像素造型上游再分发许可、各片原曲录音授权都**尚未核**，公开发布前自己确认，见 [素材许可与来源.md](素材许可与来源.md)。视频/音频入没入库、怎么取回见 [媒体说明.md](媒体说明.md)。
+ 
+ ## 常用命令
+diff --git a/docs/mv/制作入口.md b/docs/mv/制作入口.md
+index f87c9b987e0eff45494749ea29878c939ed6023f..b29415dcc8eb8b88b6fa343e9587f7e4b3c82f42 100644
+--- a/docs/mv/制作入口.md
++++ b/docs/mv/制作入口.md
+@@ -1,39 +1,32 @@
+-# 工具速查（不是流程规范）
++# MV 制作入口
+ 
+-这页只列常用命令。做什么、怎么做、用什么技术由每支片自己定，边界见根 [AGENTS.md](../../AGENTS.md)。
++按交付物选用，工程目录见[仓库说明](../../README.md)，权限见 [AGENTS.md](../../AGENTS.md)。
+ 
+-## 可选：看一眼现有素材
++## 分镜与角色
+ 
+-```bash
+-npm run mv:context
+-```
++- 分镜：让歌词转折与表演、镜头和节奏对应。客户端支持时可直接理解音视频；需要精确时间码、复现问题或输入不受支持时，再做对齐、抽帧或转录。估算时间不标成实测。
++- 选角：查[角色索引](../../人物/角色索引.json)的 `persona`、`assets` 及已有的 `capabilities`。气质与关系查[设定](../../设定/README.md)，素材形态查[人物说明](../../人物/README.md)。`npm run mv:context` 只是可选的只读索引。
++- 表演：用原图或源码核实能做的动作，如[笨鱼的 Canvas 源码](../../人物/代码/笨鱼/benyu.ts)。获准补本鲸素材时，按[形象原文](../../人物/提示词/本鲸_形象提示词.md)核对原图、差分与来源，旧绿幕词和 manifest 不授予生图权限。
+ 
+-只读，打印候选角色与素材文件路径。想知道某张图长什么样、某段代码能干什么，直接打开那个文件看。
++## 网页镜头与预览
+ 
+-## 预览
++新项目可用 Three.js 代码布景，现有项目沿用自己的接口与脚本。交付可预览源码时，说明目标目录、启动方式和实际验证范围。预览宿主需要外部访问时，Vite 绑定 `0.0.0.0`，浏览器使用相对路径，不请求沙盒 localhost。
+ 
+-用目标工程自己的 npm 脚本。Vite 类工程绑定 `0.0.0.0` 才能在预览宿主打开，浏览器代码用相对路径，别请求沙盒 localhost。
++维护[历史引擎](../../通用模板/README.md)时可用 `npm run template:preview`。根 `new`、`film`、`preview` 只提示入口。旧 `rig:preview` 依赖的 `whale_cutout` 已移除注册，不是可用素材入口。
+ 
+-历史模板预览台是 `npm run template:preview`，骨架定格台是 `npm run rig:preview`。
++## 逐帧接口与编码
+ 
+-## 逐帧截图与编码
++新浏览器 MV 按[捕获契约](../../tools/capture_contract.md)暴露 `window.__FILM__`：`ready()`、`duration`（秒）、`fps`、`render(t)`。同一时间的画面与调用顺序无关。旧工程可用 `tools/shoot_vite_mv.mjs` 兼容，`--still` 只出单张。分析媒体不等于获准渲染或导出。
++
++获准出片时按目标工程的时长、帧率和实测音轨替换示例值。无损 PNG 与编码参数见[画质默认值](../../tools/render_defaults.json)。
+ 
+ ```bash
+ npm run capture:film -- --dist <构建目录> --out /tmp/frames --dur 30 --fps 30
+ python3 tools/encode_frames.py --frames /tmp/frames --audio <音轨> --out /tmp/out.mp4 --fps 30
+ ```
+ 
+-页面暴露 `window.__FILM__`（`ready` / `duration` / `fps` / `render(t)`），接口约定见 `tools/capture_contract.md`。逐帧渲染默认 lossless PNG，画质默认值在 `tools/render_defaults.json`。`tools/shoot_vite_mv.mjs` 是老工程的兼容截图脚本，支持 `--still` 出单张静帧。
+-
+-中间帧放系统临时目录；成片放作品自己的 `成片/`。`*.mp4` 被根 `.gitignore` 忽略，确需入库用 `git add -f` 并记进 `媒体说明.md`。
+-
+-## 历史模板维护（需要时才跑）
+-
+-```bash
+-npm run typecheck
+-npm test
+-npm run qa:all
+-npm run readonly:check
+-```
++## 验证范围
+ 
+-`npm run qa:all` 含写入式演示和历史资产检查，会生成 QA 图，不是每支新片的必经步骤。`npm run readonly:check` 核对 `番外MV/` 冻结基线，是可选检查，不阻塞做片子。
++- 文档或 skill 路由：`node --test 通用模板/tests/docs.test.mjs` 查链接和脚本名。角色索引：`npm run mv:test`。
++- 共享引擎：按改动选 `npm run typecheck` 或 `npm test`。`npm run qa:all` 含写入式演示和历史资产检查，供 CI 或获授权的综合维护使用。
++- 排查历史目录差异才用 `npm run readonly:check`。报告基线差异，不自行更新清单或更改权限。
+diff --git a/docs/prompts/本鲸_图片生成提示词与资产对应.md b/docs/prompts/本鲸_图片生成提示词与资产对应.md
+index 4681bc60d00eb5219c259a71a890d908f6fcb654..036bc4bef74b2bd1cd32398560e53c8f6eb3ae72 100644
+--- a/docs/prompts/本鲸_图片生成提示词与资产对应.md
++++ b/docs/prompts/本鲸_图片生成提示词与资产对应.md
+@@ -1,13 +1,13 @@
+ # 本鲸：图片生成提示词与资产对应
+ 
+-日期：2026-11-26。此文补齐当前半成品修改对应的图片提示词，不表示角色、步态或美术已验收。本轮不重新生图、不导出视频、不修改番外MV目录。
++日期：2026-11-26。以下是清理前的工具输入与产物记录，不代表当前资源、验收结果或新授权。选用素材时查[本鲸形象原文](../../人物/提示词/本鲸_形象提示词.md)，权限见[根规则](../../AGENTS.md)。
+ 
+ ## 一、原始角色描述
+ 
+-完整用户原始长提示词已在上次提交保存，本次保持逐字不变：
++原始描述和修订约束分别保存在历史提交 `37a2379` 的以下位置，当前分支已移除 `paperdoll/`：
+ 
+-- [本鲸重绘：用户原始提示词](../../paperdoll/prompts/本鲸重绘_用户原始提示词.md)
+-- [分层修订提示词（中文制作约束）](../../paperdoll/prompts/本鲸_分层修订提示词.md)
++- `paperdoll/prompts/本鲸重绘_用户原始提示词.md`
++- `paperdoll/prompts/本鲸_分层修订提示词.md`
+ 
+ 原始角色描述对应选定原画 `paperdoll/assets/whale-regenerated.png`；参考图在 `paperdoll/assets/reference.png`。原始用户描述与实际工具输入是不同层次的记录，不能把后补摘要说成历史工具调用的逐字原文。
+ 
+diff --git a/tools/capture_contract.md b/tools/capture_contract.md
+index 8955e7880160abfa614fb7956f2b2616ed3f22bd..7253105071de21d1d6d78cb2ed6d4ae003bb895d 100644
+--- a/tools/capture_contract.md
++++ b/tools/capture_contract.md
+@@ -51,12 +51,16 @@ that script discovers PNG or JPEG sequences and uses the same defaults.
+ | `visualQuality.atlasFilter` | `nearest` | preserve pixel-art edges |
+ | `visualQuality.pixelSmoothing` | `0.28` | one-pixel master_soft coverage + gentle cross-sample blend for 本鲸 only |
+ 
+-The after side of `docs/quality_comparison/character_quality_comparison.png` is
+-computed from these values; the before side simulates the old JPEG + bloom +
+-chromatic chain.
++When requested, the quality demo computes the after image from these values;
++the before image simulates the old JPEG + bloom + chromatic chain. Historical
++comparison files are not required inputs.
+ 
+ ## Human sign-off
+ 
+-Automated checks cannot judge framing, occlusion, taste or lyric sync. After
+-rendering a real frame sequence, run `npm run qa:motion -- --frames /tmp/frames`
+-and record a human review in `docs/quality_comparison/human_sign_off.md`.
++For authorized delivery of a real frame sequence, check motion with
++`npm run qa:motion -- --frames /tmp/frames --out /tmp/mv-qa` (substitute the
++actual temporary directories). This is not a prerequisite for media analysis.
++Automated checks cannot approve framing, occlusion, taste or lyric sync. Record
++the full human viewing and listening review in the agreed sign-off location,
++or report it as pending. The former `docs/quality_comparison/human_sign_off.md`
++is historical, not permission to recreate or sign it on someone's behalf.
+diff --git a/tools/check_asset_hashes.mjs b/tools/check_asset_hashes.mjs
+index 6a32319a07d2fdf709bc3e6c52835ec6fa831863..e622ae1fddfd2bde037281ded49f0cb4a88ddef8 100644
+--- a/tools/check_asset_hashes.mjs
++++ b/tools/check_asset_hashes.mjs
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env node
+-// Updateable asset version records, NOT a ban on new/generated artwork. Run `node tools/check_asset_hashes.mjs --write`
+-// after an intentional asset rebuild, then commit the regenerated manifest.
++// Use --write for an authorized asset version update. A manifest records hashes;
++// it does not grant permission to generate images or commit changes.
+ import fs from 'node:fs';
+ import path from 'node:path';
+ import crypto from 'node:crypto';
+@@ -11,8 +11,7 @@ const MANIFEST = path.join(ROOT, 'assets.manifest.json');
+ const MASTER = '通用模板/engine/assets/cast_atlas.png';
+ 
+ // Mirrors must be byte-identical to the master atlas. Variants are deliberately
+-// repacked atlases with their own recorded hash. Generated assets are checked by
+-// tools/generated_assets/validate_generated.py.
++// repacked atlases with their own recorded hash.
+ const SPEC = [
+   { path: MASTER, role: 'canonical-atlas', source: MASTER },
+   { path: '通用模板/engine/assets/cast_atlas.json', role: 'canonical-rects' },
+diff --git a/媒体说明.md b/媒体说明.md
+index b766180a8d4778cba32537f4a9e469c6dcb35536..ef6429bc2387b929978366a02bb6d59183b339f3 100644
+--- a/媒体说明.md
++++ b/媒体说明.md
+@@ -1,7 +1,9 @@
+ # 媒体说明：哪些大媒体在仓库里、哪些不在
+ 
+ 这份仓库只做 MV，体积主要被两样东西占着：**角色图集与字体**（代码要用的）和**原曲音轨**（重渲要用的）。
+-成片 mp4 自 2026-11-30 起可以进库（用户明确授权，见 `AGENTS.md` 交付一节）；`.gitignore` 里仍有 `*.mp4`，提交 mp4 用 `git add -f`。
++`.gitignore` 默认忽略 `*.mp4`。成片获准入库时按 [AGENTS.md](AGENTS.md) 的大小、路径和 blob 登记要求处理。导出不含入库或提交授权。
++
++以下按事件留档。2026-11-30 的清理与入库例外、各片的命令和参数只说明当时情况。当前文件以目标分支为准，现行命令见[制作入口](docs/mv/制作入口.md)。
+ 
+ ## 2026-11-30：全仓 mp4 已应用户要求删除
+ 
+@@ -19,7 +21,7 @@
+ - Git blob：`48139a2bba9eea70a4253c5c9dca949afb1b18b0`
+ - 完成全部帧捕获、音轨混入及全量解码检查，浏览器无页面错误；静帧抽查通过不等于完整观感验收，没有人带声音完整观看试听。详见该工程 `render-report.json` 与 README。
+ 
+-## 现在在库里的
++## 历史媒体清单（含已移除项）
+ 
+ | 大小 | 路径 | 是什么 |
+ |---:|---|---|
+@@ -162,7 +164,7 @@ $FF -hide_banner -framerate 30 -i /tmp/frames_gq_gemini/f%05d.png -i 《勾指
+    fable 断掉后是接着渲的：`--from 27.6`（= 第 828 帧）出一段新序列，再把 `f00000.jpg` 起整体加 828 改名，拼成 5511 张。
+ 2. **同一个输出路径只能有一个 ffmpeg。** 第一次编码时上一支被中断的 ffmpeg 和新的编码进程写的是同一个文件，
+    出来 80 MB 的 mp4 能读元数据、但解码全是 `Invalid NAL unit size`，抽 5/60/120 秒三帧是一模一样的图。
+-   现在一律先写 `/tmp/enc_*.mp4`，`ffprobe -count_frames` 数到 5511 帧、抽几帧看过之后才 `mv` 进 `成片/`。
++   当时改用独立临时输出 `/tmp/enc_*.mp4`，用 `ffprobe -count_frames` 核对该片的 5511 帧并抽检后才移进 `成片/`。其他工程按各自的目标帧数校验。
+ 
+ ## 重渲
+ 
+diff --git a/提示词.txt b/提示词.txt
+index 6f2af5715298f6ee73c9b7f458ba95c930edd133..756e04c6944c69af1141c6735ee7616bfec24dd0 100644
+--- a/提示词.txt
++++ b/提示词.txt
+@@ -1,5 +1,9 @@
+-项目分支：https://github.com/aavvcasdas/latest-aiyunying/blob/arena/2df170f0-latest-aiyunying，这是个制作mv的项目分支，不需要去查看项目别的mv只需要大致看看，使用项目的人物构造mv就行。参照下鲸鱼娘的人设https://github.com/aavvcasdas/latest-aiyunying/blob/arena/2df170f0-latest-aiyunying/%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99/%E9%A1%B9%E7%9B%AE%E8%B0%83%E7%A0%94/Agent-Reach%E7%A0%94%E7%A9%B6/ai-girls-memes-and-remotion.md，要根据歌词以及项目的人物制作mv，登场人物用这个分支中的人物，将合适的人物加入合适的分镜。不要生成背景图片！！！可以按照本鲸的提示词重新生成所需要的对应的图片。
+-——————————————————
++用途：MV 调用模板。仅在本轮明确委托制作时使用；阅读、审计或修改此文件不代表启动制作。
++项目分支：https://github.com/aavvcasdas/latest-aiyunying/tree/arena%2F2df170f0-latest-aiyunying
++目标：顺着歌词与音乐的转折安排分镜、动作和镜头，只从本分支选用适合各场戏的人物。不必遍历其他 MV。
++人设：鲸鱼娘（本鲸）参考 设定/人物/本鲸.md；具体梗与关系出处见 参考资料/项目调研/Agent-Reach研究/ai-girls-memes-and-remotion.md。
++画面：新网页工程优先用 Three.js 代码布景。背景、道具和其他角色不生图。仅在获准补本鲸时，依据 人物/提示词/本鲸_形象提示词.md，实际传入仓库已有本鲸原图作参考或编辑输入。
++交付：按本轮指定范围完成。只要分镜就交付对应歌词、角色表演和镜头；要源码就交付独立可预览工程、启动方式和验证结果。渲染、导出、发布或提交须另有明确授权。
+ 歌曲bgm：https://github.com/aavvcasdas/latest-aiyunying/blob/arena/2df170f0-latest-aiyunying/5_20AM.mp3
+ 歌词：
+ 我在5:20睡觉13:14准时起
+diff --git a/素材许可与来源.md b/素材许可与来源.md
+index f0e79153a00b96d21e2eba8130bd3db1a06e8bc1..f550f60444c84d03bf6c9af330dc2f9166f84fe4 100644
+--- a/素材许可与来源.md
++++ b/素材许可与来源.md
+@@ -34,14 +34,16 @@
+ 
+ 1. 我们这八位角色的像素造型，很可能来自同一条二创线——但**这不是结论，是待核的假设**。要确认，得回到重构前那批 `assets/ai-girls/` 原图的出处去查（谁画的、原帖怎么写的、有没有许可声明）。
+ 2. 如果确认是 CC BY-NC-SA 4.0：**不能商用**（收费、广告变现、带商单的发布都不行），要署名，二创还得同协议。抖音发一条纯分享和一个挂车带货的，是两件事。
+-3. 如果查不出出处：按最保守处理——只做非商业发布，发布页写明角色形象来自二次创作、非官方。
++3. 如果查不出出处，先不发布。保留非商业使用、在发布页注明二次创作和非官方身份的限制，这些条件不能替代核权。
+ 
+-## 三、使用边界（现在就生效的规矩）
++## 三、使用边界
+ 
+-1. **外部素材先核权。** 2026-11-26 用户已解除仓库的禁止新增生图与不可更新哈希规则；允许自制角色、透明分层与有意替换，默认追加独立 key，不覆盖历史图集。该美术政策变化不扩大任何第三方素材的版权许可。外部角色动画是否可引用仍要逐项核对作者、许可、署名与商业限制；不能把软件 MIT 许可当成角色图片许可。
++生图与工程权限以根 [AGENTS.md](AGENTS.md) 为准。2026-11-26 的自制角色、透明分层、有意替换与哈希更新是历史授权记录，不是新任务的授权。新素材默认追加独立 key，不覆盖历史图集。哈希用于溯源，不授予生图或再分发权。
++
++1. **外部素材先核权。** 逐项核对作者、许可、署名与商业限制。软件的 MIT 许可不覆盖角色图片。
+ 2. **可以看，可以照着做。** 看形象设定、看动作怎么拆、看绿幕工作流，然后用自己的像素数据实现——这条已经在走：`设定/动作库.md` 只借动作名，不借画面。
+ 3. **署名要能落到位。** 真要引用任何上游形象，必须在发布页写清原作者与原许可链接；仓库里留一份署名文字，别每次现写。
+-4. **不确定就不发布。** 核不清的素材，宁可换掉。片子可以重渲，版权问题不能重来。
++4. **许可不清时暂不发布。** 标出待核素材和缺少的授权，或改用权利明确的替代素材。
+ 
+ ## 四、待办
+ 
+@@ -53,6 +55,8 @@
+ 
+ ## 五、2026-11-26 用户授权的 paperdoll 独立实验
+ 
++> 以下三节是当时的素材和授权记录。`paperdoll/`、刚性本鲸素材及旧质量对照已从当前分支清理，文中的路径用于查历史，不代表资源仍在或获准恢复。现行[本鲸形象原文](人物/提示词/本鲸_形象提示词.md)保留在人物目录。
++
+ 仅本轮用户明确要求“根据参考图和提示词重新生成”，随后要求改为 Cutout / Live2D 类路线重新制作的本鲸试片；不修改其他角色，不覆盖现行像素图集，不接入正式 MV。该授权不扩大其他素材的许可或用途。
+ 
+ | 项目 | 来源 / 许可 | 当前范围 |
+diff --git a/通用模板/README.md b/通用模板/README.md
+index 0aad8a253125eab88cea3add66fe1e29d44a2659..ac1ba28bf8cba4a201cab7d5f5709e3acbb4fd15 100644
+--- a/通用模板/README.md
++++ b/通用模板/README.md
+@@ -60,7 +60,7 @@ npm test && npm run typecheck                      # 改了引擎之后跑
+ │   ├─ audio_mix.py   音轨按采样对位、淡出、配乐压低
+ │   └─ qa.py          逐帧 / 卡点 / 成片自检，分镜总览图
+ ├─ cast/          图集的源数据与重建脚本（npm run atlas:check 校验逐字节一致）
+-├─ 样板/          历史结构示例（不整套复制为新作）：样板/mv、样板/day、样板/tachie（长大版立绘进成片，带分镜总览与长大段 gif）
++├─ 样板/          历史结构示例（新作按需复用）：样板/mv、样板/day、样板/tachie（长大版立绘进成片，带分镜总览与长大段 gif）
+ ├─ preview/       预览台
+ ├─ tests/         node --test + python unittest
+ └─ 来源/          来源压缩包与原页面的诊断报告（只读）
+@@ -375,7 +375,7 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不
+ | `qwen` | 千问 | `qwen_front_0/1` `qwen_side_0/1`；步态 `walk_qwen_0–7` | `p_qwen` |
+ | `zai` | 智谱 | `zai_front_0/1` `zai_side_0/1`；步态 `walk_zai_0–7` | `p_zai` |
+ 
+-上面是原有的造型格。图集来自项目自己的像素角色数据（`cast/source/`）；除 2026-11-24 用户明确授权、在既有坐标与调色板内重画本鲸外，没有新增生图，详见 `docs/quality_comparison/whale_redraw/whale_redraw_report.md`。
++上面是原有的造型格。图集来自项目自己的像素角色数据（`cast/source/`）；除 2026-11-24 用户明确授权、在既有坐标与调色板内重画本鲸外，没有新增生图，详见[重画留存说明](cast/source/whale_redraw_refs/README.md)。
+ 
+ 步态数据 `cast/source/walk_cycle_data.js` 原先由旧工程脚本按 90 px 定距切格生成，原图不在仓库里。2026-11-13 曾用 `tools/fix_whale_walk_bleed.mjs` 按写死坐标清掉本鲸旧八帧里切进来的鱼尾与靴沿；`node tools/fix_whale_walk_bleed.mjs --check` 仍可追溯那次补丁。2026-11-24 用户授权重画本鲸后，`walk_whale_0–7` 已由新的侧面基础格确定性派生，新数据统一用 `npm run walk:check` 的连通域检查把关，历史补丁检测到新数据会跳过，不再按旧坐标清像素。
+ 
+@@ -461,7 +461,7 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不
+ - **不出现运营数字**：粉丝数、播放量、目标值、进度条、余额条、数据曲线、账本表格，一律不进画面。沙漏只画沙子，钟只画指针。
+ - **不伪造接触**：角色是纸片，不给道具画一只假手。
+ - **不加片尾卡**：最后一句唱完就结束。
+-- **现行生图边界**：仅本鲸可基于实际传入的已有本鲸原图补充表情、动作差分或透明分层；先读 `人物/提示词/本鲸_形象提示词.md`。禁止生成其他角色、背景或道具，历史生图记录与哈希刷新不构成新授权。
++- **素材权限**：见根 [AGENTS.md](../AGENTS.md)。获准制作本鲸表情、动作差分或透明分层时，对照[形象指引](../人物/提示词/本鲸_形象提示词.md)，实际传入仓库已有的本鲸原图。历史生图记录与哈希刷新不构成新授权。
+ - **缺素材就失败**：不允许静默回退。
+ - **时间只认实测**：`measured=false` 的东西只能叫样片。
+ 
+@@ -526,7 +526,9 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不
+ - 按停顿切句只在合成信号上测过，**没有用真人配音验证过**；第一次用到真配音时务必对着 `cues.json` 听一遍。
+ 
+ 
+-### 新增分层角色（2026-11-26）
++### 分层角色实验（2026-11-26，历史记录）
++
++> 下文描述清理前的实现，相关素材和 `paperdoll/` 不在当前分支。现在只注册八位单层立绘，见[立绘注册](engine/tachie-assets.ts)和[对应测试](tests/tachie-layers.test.mjs)。旧命令、分层示例和当时的授权不适用于新任务。
+ 
+ `whale_cutout` 是追加的本鲸分层 key，原有 8 位立绘与像素图集不变。尺寸 / 骨架 / 源路径在 `通用模板/engine/assets/tachie_anchors.json`；浏览器的底图与图层 URL 在 `通用模板/engine/tachie-assets.ts` 注册。仅改 JSON 不会自动得到动画。
+ 
+@@ -537,9 +539,9 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不
+ 哈希默认用于版本记录：有意替换 / 新增注册素材只提示版本变动，不再作为禁止生图的开关；需要审计记录版本可运行 node tools/check_asset_hashes.mjs --strict，刷新用 npm run assets:write。缺文件与当前母版 / 镜像不一致仍会报错。历史模板示例按句子 / 实测拍点挂接；没有“解除美术限制”的全局授权。当前素材与生图边界以根 AGENTS 为准，不能绕过字体、音源或确定性检查。
+ 
+ 
+-### 当前角色工作入口：固定骨架与表情
++### 旧实验：固定骨架与表情
+ 
+-上节基于单张 hands 层的控制只是早期接口说明，不能用于本鲸刚性关节。whale_cutout 现在由 rig 声明强制进入固定骨长渲染器；身体不切横带，每肢为上段 / 下段 / 手掌或鞋，面部每帧独立求值。缺骨架不会回退到旧变形。查看 `通用模板/角色骨架.md`；运行 npm run rig:preview 可暂停、逐帧、直臂定格和切换喜怒哀乐。当前只做模板 / 通用角色改造与临时静帧回归，不再导出新样片。
++上节的单张 hands 层不适用于刚性关节。当时的 `whale_cutout` 使用固定骨长渲染器，不把身体切成横带。每肢为上段、下段与手掌或鞋，面部每帧独立求值，缺骨架不回退到旧变形。[骨架记录](角色骨架.md)保留原设计；现有预览命令不代表绑定素材仍可用。该次修订未授权继续导出样片。
+ 
+ 
+ ## 可寻址动态与可选视觉语言（本轮工程修订）
+diff --git a/通用模板/cast/source/bake_actions.mjs b/通用模板/cast/source/bake_actions.mjs
+index e96f61a75b2b63cdea81adcc79d18be7896effc5..3dd18a266143d1cbbc9412ad5af23d0039bf4d69 100644
+--- a/通用模板/cast/source/bake_actions.mjs
++++ b/通用模板/cast/source/bake_actions.mjs
+@@ -7,7 +7,7 @@
+ //   npm run actions -- --gif <目录>     → 另外把每个动作出一张 GIF 预览（×3 放大，带表情贴）+ manifest.json
+ //   之后 npm run atlas 重烘 cast_atlas.png。
+ //
+-// 规矩（AGENTS.md「画面红线」）：不新增生图、不换画风。这里没有任何外部图片：
++// 本脚本沿用现有像素画风，不调用生图工具，也不引入外部图片：
+ //   动作 = 对原格做形变（motion_core.mjs，只搬像素、不新增颜色）；
+ //   道具 / 表情贴 = 几何笔画 + 自动墨线（pixel_things.mjs），颜色只取 px.js 调色板。
+ // 动作名与道具清单取自 番外MV/人物设定.md 第 2 节（习性 / 道具 / MV 用法）。
+diff --git a/通用模板/tests/docs.test.mjs b/通用模板/tests/docs.test.mjs
+index 07da9974b8c37cd8062d19ab0372479f0e70b4fb..50009aa8275b4b27deb6306e807a45690637c861 100644
+--- a/通用模板/tests/docs.test.mjs
++++ b/通用模板/tests/docs.test.mjs
+@@ -16,12 +16,20 @@ const exists = (...p) => fs.existsSync(path.join(REPO, ...p));
+ 
+ /** 现行文档：根目录、模板、每部作品的说明、MV 样板的说明、给 AI 助手的 skill */
+ function currentDocs() {
+-  const docs = ['README.md', 'AGENTS.md', '通用模板/README.md', '媒体说明.md', '素材许可与来源.md'];
++  const docs = [
++    'README.md', 'AGENTS.md', '通用模板/README.md', '媒体说明.md', '素材许可与来源.md',
++    'docs/mv/制作入口.md', 'docs/prompts/本鲸_图片生成提示词与资产对应.md',
++    '通用模板/角色骨架.md', 'tools/capture_contract.md',
++  ];
+   for (const base of ['番外MV', '通用模板/样板']) {
+     for (const name of fs.readdirSync(path.join(REPO, base))) if (exists(base, name, 'README.md')) docs.push(`${base}/${name}/README.md`);
+   }
+-  const skills = '.claude/skills';
+-  for (const name of fs.readdirSync(path.join(REPO, skills))) if (exists(skills, name, 'SKILL.md')) docs.push(`${skills}/${name}/SKILL.md`);
++  for (const base of ['.agents/skills', '.claude/skills']) {
++    if (!exists(base)) continue;
++    for (const name of fs.readdirSync(path.join(REPO, base))) {
++      if (exists(base, name, 'SKILL.md')) docs.push(`${base}/${name}/SKILL.md`);
++    }
++  }
+   return docs.filter((d) => exists(d));
+ }
+ const DOCS = currentDocs();
+@@ -46,7 +54,10 @@ function scriptsFor(doc) {
+ }
+ 
+ test('现行文档找得全：根目录、模板、作品、skill', () => {
+-  for (const d of ['README.md', 'AGENTS.md', '通用模板/README.md', '.claude/skills/film-template/SKILL.md']) {
++  for (const d of [
++    'README.md', 'AGENTS.md', 'docs/mv/制作入口.md', '通用模板/README.md',
++    '.agents/skills/film-template/SKILL.md', '.claude/skills/film-template/SKILL.md',
++  ]) {
+     assert.ok(DOCS.includes(d), `应该查到 ${d}`);
+   }
+ });
+diff --git a/通用模板/角色骨架.md b/通用模板/角色骨架.md
+index 80f009f20161f451d0748896bc63dc2c7e214207..2dc57d7bdaf217f3d1f51142c0970d01c0b7c6d2 100644
+--- a/通用模板/角色骨架.md
++++ b/通用模板/角色骨架.md
+@@ -1,6 +1,8 @@
+ # 通用角色：固定骨长、走路与表情
+ 
+-## 当前入口
++> 历史实现。当前分支已移除刚性本鲸素材和注册，见[立绘注册](engine/tachie-assets.ts)及[对应测试](tests/tachie-layers.test.mjs)。下列路径与命令记录当时条件，不能据此认定预览可用或自行恢复旧资产。
++
++## 当时的入口
+ 
+ 运行 `npm run rig:preview`，打开 5173 端口。根页面进入骨骼定格台，而不是旧 paperdoll 样片页面。这里直接实例化通用模板的 Tachie，与影片使用同一个类和绘制函数；不编码、不导出视频。
+ 
