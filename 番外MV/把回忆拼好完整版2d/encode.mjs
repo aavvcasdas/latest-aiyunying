@@ -7,7 +7,7 @@ import chromium from '@sparticuz/chromium';
 
 const root = process.argv[2] || process.cwd();
 const outPath = process.argv[3] || path.join(root, '成片/把回忆拼好完整版2d.mp4');
-const FPS = 24, W = 960, H = 540;
+const FPS = 24, W = 1280, H = 720;
 const dir = path.join(root, 'tmp/frames');
 const files = fs.readdirSync(dir).filter(f => f.endsWith('.jpg')).sort();
 console.log(`帧数 ${files.length}`);

@@ -6,7 +6,7 @@ import puppeteer from 'puppeteer-core';
 import chromium from '@sparticuz/chromium';
 
 const root = process.argv[2] || process.cwd();
-const FPS = 24, W = 960, H = 540;
+const FPS = 24, W = 1280, H = 720;
 const dir = path.join(root, 'tmp/frames');
 fs.mkdirSync(dir, { recursive: true });
 
