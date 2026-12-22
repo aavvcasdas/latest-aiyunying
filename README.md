@@ -44,5 +44,5 @@ npm run readonly:check # 可选：核对 番外MV/ 冻结基线
 
 - 动作、道具、表情贴的既有能力：[人物动作替换.md](人物动作替换.md)
 - 模板结构与维护 API：[通用模板/README.md](通用模板/README.md)
-- 模板某次工程修订记录：[remade.md](remade.md)（历史档案）
+- 模板某次工程修订记录：[docs/remade.md](docs/remade.md)（历史档案）
 - 当前人设：[设定/README.md](设定/README.md)；历史九人汇总仅作来源：[番外MV/人物设定.md](番外MV/人物设定.md)
