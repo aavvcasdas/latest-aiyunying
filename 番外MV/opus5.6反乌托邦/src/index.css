@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #08070a;
+  --color-bone: #ece4d4;
+  --color-red: #d81e12;
+  --color-blue: #2b6dff;
+  --font-slogan: "MV Slogan", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+@font-face {
+  font-family: "MV Slogan";
+  src: url("./assets/slogan.woff2") format("woff2");
+}
+@font-face {
+  font-family: "MV Heavy";
+  src: url("./assets/heavy.woff2") format("woff2");
+}
+
+html,
+body {
+  background: #000;
+  font-family: "MV Heavy", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
