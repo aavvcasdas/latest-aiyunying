@@ -7,8 +7,8 @@
       "path": "通用模板/engine/assets/cast_atlas.png",
       "role": "canonical-atlas",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
-      "bytes": 1383656
+      "sha256": "636a5aaf2df035a76720a40d4e723a407023d6f0314192a130ded84926299285",
+      "bytes": 1358153
     },
     {
       "path": "通用模板/engine/assets/cast_atlas.json",
@@ -32,8 +32,8 @@
       "path": "人物/atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
-      "bytes": 1383656
+      "sha256": "636a5aaf2df035a76720a40d4e723a407023d6f0314192a130ded84926299285",
+      "bytes": 1358153
     },
     {
       "path": "人物/index.json",
@@ -45,15 +45,15 @@
       "path": "番外MV/譬如我/src/assets/atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
-      "bytes": 1383656
+      "sha256": "636a5aaf2df035a76720a40d4e723a407023d6f0314192a130ded84926299285",
+      "bytes": 1358153
     },
     {
       "path": "番外MV/超级棒棒糖_童年治愈3D/源码/public/mv/atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
-      "bytes": 1383656
+      "sha256": "636a5aaf2df035a76720a40d4e723a407023d6f0314192a130ded84926299285",
+      "bytes": 1358153
     },
     {
       "path": "番外MV/把回忆拼好_opus5.5max/源码/src/mv/assets/atlas.png",

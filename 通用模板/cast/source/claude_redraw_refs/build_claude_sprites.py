@@ -208,7 +208,8 @@ def build_pixels():
         "p_claude_dizzy": dizzy_quantize(dizzy),
         "p_claude_petri": portrait_quantize(petri),
     }
-    # 走路：4x2 表格切 8 格，统一尺度、脚底对齐（源图地面线一致）
+    # 走路：4x2 表格切 8 格，统一尺度；以头部质心 (x,y) 为锚点对齐（x 到画布中心、y 到八帧中位高度），
+    # 避免按裁剪框居中 + 脚底对齐时身体逐帧漂移；合成行走表身体逐帧同位，锚点对齐可原样保持。
     W, H = walk_sheet.size
     cells = []
     for r in range(2):
@@ -217,13 +218,25 @@ def build_pixels():
     maxbw = max(c.width for c in cells)
     maxbh = max(c.height for c in cells)
     s = min((92 - 2) / maxbw, (90 - 2) / maxbh)
-    for i, cell in enumerate(cells):
+    prep = []
+    for cell in cells:
         nw, nh = max(1, round(cell.width * s)), max(1, round(cell.height * s))
         radius = max(1.2, (cell.width / nw) / 3.0)
         small = cell.convert("RGBa").filter(ImageFilter.GaussianBlur(radius)) \
             .resize((nw, nh), Image.BOX).convert("RGBA")
+        ca = np.asarray(cell)[:, :, 3].astype(np.float32)
+        band = ca[:max(1, int(cell.height * 0.28)), :]
+        ys, xs = np.mgrid[0:band.shape[0], 0:band.shape[1]]
+        denom = band.sum()
+        ax = float((band * xs).sum() / denom) * (nw / cell.width) if denom > 0 else nw / 2
+        ay = float((band * ys).sum() / denom) * (nh / cell.height) if denom > 0 else nh * 0.14
+        prep.append((small, nw, nh, ax, ay))
+    target_y = float(np.median([p[4] for p in prep]))
+    for i, (small, nw, nh, ax, ay) in enumerate(prep):
+        dx = round(46 - ax)
+        dy = max(0, min(round(target_y - ay), 90 - nh))
         canvas = Image.new("RGBA", (92, 90), (0, 0, 0, 0))
-        canvas.alpha_composite(small, ((92 - nw) // 2, 90 - 1 - nh))
+        canvas.paste(small, (dx, dy), small)
         a = np.asarray(canvas)
         idx = np.full(a.shape[:2], T, dtype=np.uint8)
         m = a[..., 3] >= 80

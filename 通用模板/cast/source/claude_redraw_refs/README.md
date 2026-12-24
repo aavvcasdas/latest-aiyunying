@@ -13,7 +13,7 @@
 | `claude_front_blink_clean.png` | 正面闭眼（由正面母版编辑，只改眼） |
 | `claude_side_clean.png` | 侧面全身朝右（向日葵发饰、缎带、小书挂包厚度、圆头鞋侧面） |
 | `claude_side_blink_clean.png` | 侧面闭眼（由侧面母版编辑，只改眼） |
-| `claude_walk_sheet_clean.png` | 行走表 4×2 共 8 格（侧面朝右，腿步/臂摆交替） |
+| `claude_walk_sheet_clean.png` | 行走表 4×2 共 8 格（2026-12-24 重做：8 帧逐张单独生成后抠图对齐拼表，f1/f3 鞋色统一、f7 与 f3 同相位复用；处理脚本 `/tmp/bigfish_gen/walk1/process.py`，原帧存 `/tmp/bigfish_gen/walk1/claude_f0–f7.png`） |
 | `claude_dizzy_clean.png` | dizzy 头像母版（头肩像，挤眼 + 张嘴，由正面母版编辑） |
 | `claude_petri_clean.png` | 石化底稿（正面母版同像素去色派生：灰度 85% + 原色 15%、×0.92、固定种子细噪点；旧 petri 格即同姿态灰版） |
 
@@ -27,7 +27,7 @@
   front_blink `d19d9e553477efa97a130241c18461bc6e52502ebc00bdfa0144091cecfb46e6`、
   side `f66027abaebc13de82343bcb638e6b6fed1fbcebad73f502b7ebd94c0e761401`、
   side_blink `94c771dc621c6b85fd868abe94ff6cf673fcf7fc5b44e9e170573fbd5a780cc2`、
-  walk_sheet `b466eea6ad09bd2a87c6fe9f54a96530c556605d6aebb6586bc726ac35baf670`、
+  walk_sheet `db398940cbc15464b23f`、
   dizzy（改嘴后采用版）`d961496e6a44930e1aae3b4586a331862b1718ed8e13ed71fb8b06e7a607f239`、
   三视图参考 `a8186ee98ee0ac8544803ae32cc4addb21d9bfaa8ce772e24c561ce509bb5c5a`。
 - 生成工具为 Arena `generate_image`，模型 / 版本 / seed 工具未提供，记为 unknown。

@@ -31,7 +31,7 @@ SHA256（母版原图位于生成时的工作区临时目录，哈希供溯源�
 - wave `5612907f64ebb71b6290a6954088164c033846c145c68f4fd7e490b535f8984c`
 - point `9d0e55423217293fd4eec1d246f286d754df3611ba8fd5a2bd6d4ae21fc05073`
 - side `18002a33cd519c3db36d0757bfc52e46e96cd4bc5dce44fc044246e41abba442`
-- walk `bae567b91c7b47bb4ccbcdb044045be4ca8436ffdafe0ecdeea587ee354e026d`
+- walk_frames 8 帧直读（2026-12-24 重做：姿势按小克行走 GIF 逐帧复刻生成，构建器直读 `walk_frames/` 原尺寸帧、不再拼表；原图存 `/tmp/bigfish_gen/walkC/`）
 - `bigfish_3view_ref.png` `5d86abb4e4e257a96f1753d657d1f3b599abc7f4098566adaaa9b2315953a639`
 - `whale_q_tail_ref.png` `904e014b41bea4d971b28bdff9407c87a8bf85ae12f5aa8ca6ae050c83faa7e7`
 

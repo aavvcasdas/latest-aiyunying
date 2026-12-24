@@ -12,7 +12,7 @@
 | `gemini_front_blink_clean.png` | 正面闭眼（笑眼闭合，其余与正面一致） |
 | `gemini_side_clean.png` | 侧面全身朝右（单耳、金色眼、发包星饰、猫尾、厚底鞋轮廓） |
 | `gemini_side_blink_clean.png` | 侧面闭眼 |
-| `gemini_walk_sheet_clean.png` | 行走表 4×2 共 8 格（侧面朝右，腿步/臂摆交替） |
+| `walk_frames/gemini_walk_0–7.png` | 行走 8 帧逐帧原尺寸文件（2026-12-24 重做：按小克行走 GIF 姿势逐帧生成，构建器直读、不再拼表，见 `build_gemini_sprites.py`）；旧行走表 `gemini_walk_sheet_clean.png` 仅作回退 |
 
 - 原图均为纯绿 #00FF00 背景的单图/单表（正面另存 `人物/生成/gemini_绿幕_Q版.png`）。
 - 去底：绿幕全局键（G>105 且 G 比 R、B 高 25 以上即背景）+ 去绿溢色
@@ -22,7 +22,7 @@
   front_blink `c05886f24f14e12475dd82561a83b9e842758471cf6ce4329d5b56dfa5dfe040`、
   side `cd3cd64e0310444bf3025fa22a899cb9db87f71cc59d654181d8fbaf6a8e2ed6`、
   side_blink `d8995db549c664336f31af49053ec3ce70b013d6cc0cc3987b9bbc64f126e4f4`、
-  walk_sheet `aa0a6d6ab88abc6417efdf421333a7de840da701f722e3abd318f08597fd039c`、
+  walk_frames 8 帧直读（`walkC` 小克姿势参考生成）、
   三视图参考 `5706a5ae42497671be8ef36b079d1445ed9417ece56768704d7096a40b03933f7`。
 - 生成工具为 Arena `generate_image`，模型 / 版本 / seed 工具未提供，记为 unknown。
 

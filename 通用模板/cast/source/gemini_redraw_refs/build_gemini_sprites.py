@@ -181,22 +181,41 @@ def build_pixels():
         "gemini_side_1": fit_quantize(side_blink, 56, 84),
         "p_gemini": portrait_quantize(front),
     }
-    # 走路：4x2 表格切 8 格，统一尺度、脚底对齐（源图地面线一致）
-    W, H = walk_sheet.size
-    cells = []
-    for r in range(2):
-        for c in range(4):
-            cells.append(trim(walk_sheet.crop((c * W // 4, r * H // 2, (c + 1) * W // 4, (r + 1) * H // 2))))
-    maxbw = max(c.width for c in cells)
-    maxbh = max(c.height for c in cells)
-    s = min((86 - 2) / maxbw, (84 - 2) / maxbh)
-    for i, cell in enumerate(cells):
-        nw, nh = max(1, round(cell.width * s)), max(1, round(cell.height * s))
+    # 走路：4x2 表格切 8 格，统一尺度；以头部质心 (x,y) 为锚点对齐（x 到画布中心、y 到八帧中位高度），
+    # 避免按裁剪框居中 + 脚底对齐时身体逐帧漂移；合成行走表身体逐帧同位，锚点对齐可原样保持。
+    # 逐帧直读 walk_frames/（原尺寸，不拼表、不预缩放）；缺帧回退旧行走表
+    wf_dir = HERE / "walk_frames"
+    if all((wf_dir / f"gemini_walk_{i}.png").exists() for i in range(8)):
+        cells = [trim(Image.open(wf_dir / f"gemini_walk_{i}.png").convert("RGBA")) for i in range(8)]
+    else:
+        W, H = walk_sheet.size
+        cells = []
+        for r in range(2):
+            for c in range(4):
+                cells.append(trim(walk_sheet.crop((c * W // 4, r * H // 2, (c + 1) * W // 4, (r + 1) * H // 2))))
+    # 各帧生成尺寸不一：按裁剪高度归一到中位高度（原生图只重采样一次，避免拼表+预缩放两道模糊）
+    med_h = float(np.median([c.height for c in cells]))
+    norm_w = [c.width * med_h / c.height for c in cells]
+    s = min((86 - 2) / max(norm_w), (84 - 2) / med_h)
+    prep = []
+    for cell, cw_norm in zip(cells, norm_w):
+        nw, nh = max(1, round(cw_norm * s)), max(1, round(med_h * s))
         radius = max(1.2, (cell.width / nw) / 3.0)
         small = cell.convert("RGBa").filter(ImageFilter.GaussianBlur(radius)) \
             .resize((nw, nh), Image.BOX).convert("RGBA")
+        ca = np.asarray(cell)[:, :, 3].astype(np.float32)
+        band = ca[:max(1, int(cell.height * 0.28)), :]
+        ys, xs = np.mgrid[0:band.shape[0], 0:band.shape[1]]
+        denom = band.sum()
+        ax = float((band * xs).sum() / denom) * (nw / cell.width) if denom > 0 else nw / 2
+        ay = float((band * ys).sum() / denom) * (nh / cell.height) if denom > 0 else nh * 0.14
+        prep.append((small, nw, nh, ax, ay))
+    target_y = float(np.median([p[4] for p in prep]))
+    for i, (small, nw, nh, ax, ay) in enumerate(prep):
+        dx = round(43 - ax)
+        dy = max(0, min(round(target_y - ay), 84 - nh))
         canvas = Image.new("RGBA", (86, 84), (0, 0, 0, 0))
-        canvas.alpha_composite(small, ((86 - nw) // 2, 84 - 1 - nh))
+        canvas.paste(small, (dx, dy), small)
         a = np.asarray(canvas)
         idx = np.full(a.shape[:2], T, dtype=np.uint8)
         m = a[..., 3] >= 80
@@ -355,12 +374,16 @@ def build_sheet():
     }
     rows = frame_specs()
     # 走路行：4x2 表格的 8 张侧面母版格
-    walk_sheet = Image.open(HERE / "gemini_walk_sheet_clean.png").convert("RGBA")
-    W, H = walk_sheet.size
-    walk_cells = []
-    for r in range(2):
-        for c in range(4):
-            walk_cells.append(trim(walk_sheet.crop((c * W // 4, r * H // 2, (c + 1) * W // 4, (r + 1) * H // 2))))
+    wf_dir = HERE / "walk_frames"
+    if all((wf_dir / f"gemini_walk_{i}.png").exists() for i in range(8)):
+        walk_cells = [trim(Image.open(wf_dir / f"gemini_walk_{i}.png").convert("RGBA")) for i in range(8)]
+    else:
+        walk_sheet = Image.open(HERE / "gemini_walk_sheet_clean.png").convert("RGBA")
+        W, H = walk_sheet.size
+        walk_cells = []
+        for r in range(2):
+            for c in range(4):
+                walk_cells.append(trim(walk_sheet.crop((c * W // 4, r * H // 2, (c + 1) * W // 4, (r + 1) * H // 2))))
 
     CW, CH, COLS = 256, 288, 10
     nrows = len(rows) + 1
