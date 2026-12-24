@@ -119,42 +119,6 @@
       ]
     },
     {
-      "id": "kimi",
-      "name": "Kimi",
-      "persona": "设定/人物/Kimi.md",
-      "resourceType": "atlas",
-      "assets": [
-        {
-          "path": "人物/q版/kimi.png",
-          "kind": "action-sheet"
-        }
-      ]
-    },
-    {
-      "id": "qwen",
-      "name": "千问",
-      "persona": "设定/人物/千问.md",
-      "resourceType": "atlas",
-      "assets": [
-        {
-          "path": "人物/q版/qwen.png",
-          "kind": "action-sheet"
-        }
-      ]
-    },
-    {
-      "id": "zai",
-      "name": "狐狸",
-      "persona": "设定/人物/狐狸.md",
-      "resourceType": "atlas",
-      "assets": [
-        {
-          "path": "人物/q版/zai.png",
-          "kind": "action-sheet"
-        }
-      ]
-    },
-    {
       "id": "doubao",
       "name": "豆包",
       "persona": "设定/人物/豆包.md",
@@ -186,6 +150,19 @@
       "resourceType": "no-image",
       "assets": [],
       "note": "原创用户角色，无图不伪造真实用户形象；可按作品决定画外表达或说明素材缺口。"
+    },
+    {
+      "id": "bigfish",
+      "name": "大肥鱼",
+      "persona": "设定/人物/大肥鱼.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/bigfish.png",
+          "kind": "action-sheet"
+        }
+      ],
+      "note": "本鲸伪装成小克的另一个形态（MV 装作他时用此形象）；动作与本鲸相同 13 个+行走，尾巴为根部橘色渐变到深藏青分叉鲸鳍。见设定/人物/大肥鱼.md。"
     }
   ]
 }

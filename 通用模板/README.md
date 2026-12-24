@@ -371,9 +371,8 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不�
 | `claude` | Claude 大小姐 | `claude_front_0/1` `claude_side_0/1`；步态 `walk_claude_0–7` | `p_claude_neutral` `p_claude_dizzy` `p_claude_petri` |
 | `doubao` | 豆包 | `doubao_cage_0/1`；步态 `walk_doubao_big_0–7` | `p_doubao_neutral` `p_doubao_blink` |
 | `gemini` | Gemini | `gemini_front_0/1` `gemini_side_0/1`；步态 `walk_gemini_0–7` | `p_gemini` |
-| `kimi` | Kimi | `kimi_front_0/1` `kimi_side_0/1`；步态 `walk_kimi_0–7` | `p_kimi` |
-| `qwen` | 千问 | `qwen_front_0/1` `qwen_side_0/1`；步态 `walk_qwen_0–7` | `p_qwen` |
-| `zai` | 智谱 | `zai_front_0/1` `zai_side_0/1`；步态 `walk_zai_0–7` | `p_zai` |
+
+2026-12-24 封存：Kimi、千问、智谱三位旧造型已下架（不在上表、不在图集），见仓库根 `封存/旧人物2026-12-24/README.md`；本鲸/龙娘/小克/哈吉米已按用户新三视图重画，细节见各 `cast/source/*_redraw_refs/README.md`。
 
 上面是原有的造型格。图集来自项目自己的像素角色数据（`cast/source/`）；除 2026-11-24 用户明确授权、在既有坐标与调色板内重画本鲸外，没有新增生图，详见 `docs/quality_comparison/whale_redraw/whale_redraw_report.md`。
 
@@ -396,6 +395,7 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不�
 | `claude` | Claude 大小姐 | `idle`呼吸待机 `curtsy`提裙行礼 `read`低头看书 `tilt`歪头（疑问） `nod`点头 `shake`摇头 `petri`石化 `lookaround`左右张望 `sad`低落 `hop`开心跳 | `prop_teacup` `prop_book` `prop_hourglass` |
 | `doubao` | 豆包 | `idle`呼吸待机 `step`踩拍 `sway`摇摆舞 `hop`开心跳 `nod`点头 `bow`鞠躬 `tilt`歪头（疑问） `surprise`吃惊 `spin`转圈 | `prop_basket` `prop_redshoes` |
 | `gemini` | Gemini | `idle`呼吸待机 `lookaround`左右张望 `choose`两边想想再选 `hop`开心跳 `sway`摇摆舞 `spin`转圈 `nod`点头 `surprise`吃惊 `tilt`歪头（疑问） | `prop_catclock` `prop_brush` |
+| `bigfish` | 大肥鱼 | `idle`呼吸待机 `wave`挥手打招呼 `point`递出去（让位） `eat`干饭 `hop`开心跳 `nod`点头 `shake`摇头 `bow`鞠躬 `sway`摇摆舞 `surprise`吃惊 `sad`低落 `spin`转圈 `shiver`发抖 | — |
 | `kimi` | Kimi | `idle`呼吸待机 `think`想事情 `nod`点头 `bow`鞠躬 `lookaround`左右张望 `shake`摇头 `sad`低落 `hop`开心跳 | `prop_scroll` |
 | `qwen` | 千问 | `idle`呼吸待机 `spin`转圈 `bow`鞠躬 `sway`摇摆舞 `nod`点头 `tilt`歪头（疑问） `hop`开心跳 `shake`摇头 | `prop_fan` `prop_teacup` |
 | `zai` | 智谱 | `idle`呼吸待机 `doze`打盹 `alert`惊醒竖耳 `nod`点头 `shake`摇头 `tilt`歪头（疑问） `hop`开心跳 `lookaround`左右张望 | `prop_abacus` `prop_eyemask` |
@@ -556,5 +556,8 @@ track([[0, A], [0.5, B], [1, C]], u) // 多段运镜；每段起止机位要不�
 - `样板/mv/shots/expressive.ts`：独立曲面纸带、可寻址雨点、连续变光与长焦低机位示例；MV 新样板首镜采用此风格，其他镜头保留不同语言。不是全仓替换布景或强加统一滤镜。
 
 纯逻辑测试：`node --experimental-transform-types --disable-warning=ExperimentalWarning --test 通用模板/tests/expressive.test.mjs`。小尺寸合成 WebGL 测试：`node 通用模板/tests/browser-expressive.mjs`（不写视频或图片）。
+
+**预检通过 ≠ 好看。** 新风格仍须人为检查表演、构图、景深对焦、字幕遮挡、角色差分与整体审美；没有自动验收结论。
+Warning --test 通用模板/tests/expressive.test.mjs`。小尺寸合成 WebGL 测试：`node 通用模板/tests/browser-expressive.mjs`（不写视频或图片）。
 
 **预检通过 ≠ 好看。** 新风格仍须人为检查表演、构图、景深对焦、字幕遮挡、角色差分与整体审美；没有自动验收结论。

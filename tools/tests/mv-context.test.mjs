@@ -10,8 +10,8 @@ const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const snapshot = context();
 
 test('索引列出全体候选角色、人设页和真实素材文件', () => {
-  assert.equal(snapshot.characters.length, 11);
-  assert.equal(new Set(snapshot.characters.map((c) => c.id)).size, 11);
+  assert.equal(snapshot.characters.length, 9); // 2026-12-24 封存 kimi/qwen/zai 后 8 条，同日新增大肥鱼 bigfish 共 9 条索引（6 位图集角色 + 笨鱼等）
+  assert.equal(new Set(snapshot.characters.map((c) => c.id)).size, 9);
   assert.equal(snapshot.characters.find((c) => c.id === 'gemini').name, '哈吉米');
   for (const c of snapshot.characters) {
     assert.ok(fs.statSync(path.join(ROOT, c.persona)).isFile(), c.persona);

@@ -36,16 +36,20 @@ if (RGB.length > 254) throw new Error('调色板超过 254 色，RLE 编码会�
 
 const spr = (k) => { const s = getBakedSprite(k); if (!s) throw new Error(`精灵数据里没有「${k}」`); return s; };
 
-// ---------------- 八位角色：用到的原格与身体比例 ----------------
+// ---------------- 角色名册：用到的原格与身体比例 ----------------
+// 2026-12-24 封存：Kimi（kimi）、千问（qwen）、狐狸（zai）的旧造型停用，已移出名册与图集
+// （源像素仍保留在 sprites_data.js / walk_cycle_data.js 中封存，未删；恢复时把三位
+// 加回 CHARS / ROSTER / PROPS_OF 并把其格子加回 cast_atlas.json 再跑 actions/atlas，
+// 步骤见仓库根 `封存/旧人物2026-12-24/README.md`）。2026-12-24 新增大肥鱼（bigfish）：
+// 本鲸伪装成小克的另一个形态（MV 里装作他时用这个形象），与本鲸本体并存。
+// 当前在册六位：whale/gpt/claude/doubao/gemini/bigfish。
 const CHARS = {
   whale:  { name: '本鲸', front: 'whale_idle', blink: 'whale_blink', wave: 'whale_wave', point: 'whale_point', side: 'whale_side', ratio: { neck: 0.47, hip: 0.72 } },
   gpt:    { name: '龙娘', front: 'gpt_boss_idle', blink: 'gpt_boss_blink', rage: 'gpt_boss_rage', cast: ['gpt_boss_cast0', 'gpt_boss_cast1'], fly: ['gpt_fly_0', 'gpt_fly_1'], ratio: { neck: 0.36, hip: 0.6 } },
   claude: { name: '小克', front: 'claude_front_0', blink: 'claude_front_1', side: 'claude_side_0', petri: 'claude_petri', ratio: { neck: 0.45, hip: 0.7 } },
   doubao: { name: '豆包', front: 'doubao_cage_0', blink: 'doubao_cage_1', ratio: { neck: 0.33, hip: 0.62 } },
   gemini: { name: '猫', front: 'gemini_front_0', blink: 'gemini_front_1', side: 'gemini_side_0', ratio: { neck: 0.44, hip: 0.68 } },
-  kimi:   { name: 'Kimi', front: 'kimi_front_0', blink: 'kimi_front_1', side: 'kimi_side_0', ratio: { neck: 0.4, hip: 0.66 } },
-  qwen:   { name: '千问', front: 'qwen_front_0', blink: 'qwen_front_1', side: 'qwen_side_0', ratio: { neck: 0.4, hip: 0.66 } },
-  zai:    { name: '狐狸', front: 'zai_front_0', blink: 'zai_front_1', side: 'zai_side_0', ratio: { neck: 0.44, hip: 0.68 } },
+  bigfish: { name: '大肥鱼', front: 'bigfish_idle', blink: 'bigfish_blink', wave: 'bigfish_wave', point: 'bigfish_point', side: 'bigfish_side', ratio: { neck: 0.47, hip: 0.72 } },
 };
 
 // ---------------- 动作库 ----------------
@@ -179,15 +183,13 @@ const ROSTER = {
   claude: ['idle', 'curtsy', 'read', 'tilt', 'nod', 'shake', 'petri', 'lookaround', 'sad', 'hop'],
   doubao: ['idle', 'step', 'sway', 'hop', 'nod', 'bow', 'tilt', 'surprise', 'spin'],
   gemini: ['idle', 'lookaround', 'choose', 'hop', 'sway', 'spin', 'nod', 'surprise', 'tilt'],
-  kimi:   ['idle', 'think', 'nod', 'bow', 'lookaround', 'shake', 'sad', 'hop'],
-  qwen:   ['idle', 'spin', 'bow', 'sway', 'nod', 'tilt', 'hop', 'shake'],
-  zai:    ['idle', 'doze', 'alert', 'nod', 'shake', 'tilt', 'hop', 'lookaround'],
+  bigfish: ['idle', 'wave', 'point', 'eat', 'hop', 'nod', 'shake', 'bow', 'sway', 'surprise', 'sad', 'spin', 'shiver'],
 };
 // 每位的推荐道具（人物设定.md 第 2 节「道具」）
 const PROPS_OF = {
   whale: ['prop_bowl', 'prop_basket'], gpt: ['prop_hourglass'], claude: ['prop_teacup', 'prop_book', 'prop_hourglass'],
-  doubao: ['prop_basket', 'prop_redshoes'], gemini: ['prop_catclock', 'prop_brush'], kimi: ['prop_scroll'],
-  qwen: ['prop_fan', 'prop_teacup'], zai: ['prop_abacus', 'prop_eyemask'],
+  doubao: ['prop_basket', 'prop_redshoes'], gemini: ['prop_catclock', 'prop_brush'], bigfish: [],
+
 };
 
 // ---------------- 烘焙 ----------------

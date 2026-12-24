@@ -76,10 +76,10 @@ def main():
     assert atlas.size == (meta['w'], meta['h']), (atlas.size, meta)
 
     groups = {'q版': {}, '行走': {}, '头像': {}, '变体': {}, '道具': {}, '特效': {}}
-    # 角色顺序以动作表为准（当前 8 位；Grok 独立静态图不在此表中）
+    # 角色顺序以动作表为准（当前在册 6 位：含 2026-12-24 新增大肥鱼 bigfish；kimi/qwen/zai 已封存；Grok 独立静态图不在此表中）
     act_path = os.path.join(ROOT, '通用模板/engine/assets/cast_actions.json')
     cast = list(json.load(open(act_path, encoding='utf-8'))['actions']) if os.path.exists(act_path) \
-        else ['whale', 'gpt', 'claude', 'doubao', 'gemini', 'kimi', 'qwen', 'zai']
+        else ['whale', 'gpt', 'claude', 'doubao', 'gemini', 'bigfish']
     for name, rect in rects.items():
         if name.startswith('act_'):
             who = name.split('_')[1]

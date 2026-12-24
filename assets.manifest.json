@@ -7,53 +7,53 @@
       "path": "通用模板/engine/assets/cast_atlas.png",
       "role": "canonical-atlas",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
-      "bytes": 1730639
+      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
+      "bytes": 1383656
     },
     {
       "path": "通用模板/engine/assets/cast_atlas.json",
       "role": "canonical-rects",
-      "sha256": "61b84ecd35261000d34987dbce52b49660376aec757f4fc271643fae25714236",
-      "bytes": 30477
+      "sha256": "f653e25c55825b63b1420222c6a3ff184a99a9e02e2ac113db672f2ca5609f7e",
+      "bytes": 26159
     },
     {
       "path": "通用模板/engine/assets/cast_actions.json",
       "role": "canonical-actions",
-      "sha256": "251bbaba0400247fe731f99c477c888aa11098ccb7eca4d862a1ecddf2db36d4",
-      "bytes": 26752
+      "sha256": "8e8aa932d43603f7b4ce1b7277daef1b9f334598495eeffe74d716b0c67d1aad",
+      "bytes": 23087
     },
     {
       "path": "通用模板/engine/assets/tachie_anchors.json",
       "role": "canonical-rig-anchors",
-      "sha256": "f147286ba5610e7c99c097580f94335956fa25be3e75f6c29a3151c22c2020d9",
-      "bytes": 2427
+      "sha256": "36cde0e0e401369523021975d7cd792bd4038c22a74cddc68f73e174f9786824",
+      "bytes": 2077
     },
     {
       "path": "人物/atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
-      "bytes": 1730639
+      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
+      "bytes": 1383656
     },
     {
       "path": "人物/index.json",
       "role": "derived-index",
-      "sha256": "7818a8ff3856dd964b850fb8140bd72847aa241236ad18e941189a047f7737e5",
-      "bytes": 157361
+      "sha256": "f6a83d78813302fccac88e625050f7004ff8a3f6b10dbb61d2184cd2e9016de7",
+      "bytes": 133389
     },
     {
       "path": "番外MV/譬如我/src/assets/atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
-      "bytes": 1730639
+      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
+      "bytes": 1383656
     },
     {
       "path": "番外MV/超级棒棒糖_童年治愈3D/源码/public/mv/atlas.png",
       "role": "atlas-mirror",
       "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "16681c7b253e194556e97043e44b83069c05ed9ea1eb9eaf8ffaa4d832535793",
-      "bytes": 1730639
+      "sha256": "fecd3634bc9faa62b1afe7cb28cb4f3ca983b7630eec7839595fd73e6162abd5",
+      "bytes": 1383656
     },
     {
       "path": "番外MV/把回忆拼好_opus5.5max/源码/src/mv/assets/atlas.png",

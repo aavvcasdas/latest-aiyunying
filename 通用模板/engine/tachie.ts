@@ -23,7 +23,7 @@ import type { Actor } from './actors';
 import type { Frame } from './core';
 import { imageOf, preloadImage } from './props';
 
-export type TachieId = 'whale' | 'gpt' | 'claude' | 'gemini' | 'kimi' | 'doubao' | 'qwen' | 'zai';
+export type TachieId = 'whale' | 'gpt' | 'claude' | 'gemini' | 'doubao'; // 2026-12-24 封存 kimi/qwen/zai
 
 export interface TachieAnchor {
   name: string;
@@ -53,16 +53,13 @@ type AnchorJson = { layerStatus: 'single-layer' | 'layered'; anchors: Record<Tac
 const ANCHORS = (anchorsJson as AnchorJson).anchors;
 const LAYER_STATUS = (anchorsJson as AnchorJson).layerStatus;
 
-/** 八位角色的长大版。尺寸与骨架参数只读 assets/tachie_anchors.json，网页立绘与模板共用一份 */
+/** 在册五位角色的长大版（kimi/qwen/zai 已封存）。尺寸与骨架参数只读 assets/tachie_anchors.json，网页立绘与模板共用一份 */
 export const TACHIE: Record<TachieId, TachieMeta> = {
   whale: { id: 'whale', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.whale },
   gpt: { id: 'gpt', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.gpt },
   claude: { id: 'claude', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.claude },
   gemini: { id: 'gemini', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.gemini },
-  kimi: { id: 'kimi', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.kimi },
   doubao: { id: 'doubao', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.doubao },
-  qwen: { id: 'qwen', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.qwen },
-  zai: { id: 'zai', url: '', layerStatus: LAYER_STATUS, ...ANCHORS.zai },
 };
 
 /**

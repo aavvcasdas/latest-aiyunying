@@ -13,8 +13,8 @@ function context(){
 }
 const meta={w:912,h:1136,neck:480/1136,cx:.5,hx:.48};
 
-test('legacy eight remain single-layer (rigid whale_cutout removed)',()=>{
- assert.equal(Object.keys(TACHIE).length,8);
+test('legacy active five remain single-layer (rigid whale_cutout removed; kimi/qwen/zai 2026-12-24 封存)',()=>{
+ assert.equal(Object.keys(TACHIE).length,5);
  assert.equal(TACHIE.whale.layerStatus,'single-layer');
 });
 test('drawTachie draws each independent artwork ONCE at its spine attachment',()=>{

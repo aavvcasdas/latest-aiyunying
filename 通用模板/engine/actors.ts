@@ -1,4 +1,4 @@
-// 角色卡片：项目自带的八位轻像素角色（源数据在 通用模板/cast/source/sprites_data.js，烘焙成 assets/cast_atlas.png）
+// 角色卡片：项目自带在册的五位轻像素角色（kimi/qwen/zai 已于 2026-12-24 封存下架）（源数据在 通用模板/cast/source/sprites_data.js，烘焙成 assets/cast_atlas.png）
 // 作为「3D 世界里的 2D 纸片」。对应 claude-animated-shorts 的 cast.ts / cardshade.ts：
 //   · 始终面向相机的 billboard，不进世界墨线
 //   · 受场景光染色（card tint），不自发光
@@ -18,7 +18,7 @@ import actionsJson from './assets/cast_actions.json';
 import { FPS } from './timeline';
 import { rgb } from './kit';
 
-export type CharId = 'whale' | 'gpt' | 'claude' | 'doubao' | 'gemini' | 'kimi' | 'qwen' | 'zai';
+export type CharId = 'whale' | 'gpt' | 'claude' | 'doubao' | 'gemini' | 'bigfish'; // 2026-12-24 封存 kimi/qwen/zai；新增大肥鱼 bigfish（本鲸伪装小克形态，见 cast/source/bake_actions.mjs 名册注释）
 export type Wear = 'crown' | 'hood' | 'tophat' | 'bow' | 'tiara' | 'ears' | 'tail';
 type Rect = [number, number, number, number];
 interface Anchor { cx: number; top: number; hw: number }
@@ -190,12 +190,10 @@ const scaleFor = (key: string) => (key.startsWith('whale_big') ? 0.6 : key.start
 export const CAST_SETS: Record<CharId, { walk: string; front: [string, string] }> = {
   whale: { walk: 'walk_whale_', front: ['whale_idle', 'whale_blink'] },
   claude: { walk: 'walk_claude_', front: ['claude_front_0', 'claude_front_1'] },
-  kimi: { walk: 'walk_kimi_', front: ['kimi_front_0', 'kimi_front_1'] },
   gemini: { walk: 'walk_gemini_', front: ['gemini_front_0', 'gemini_front_1'] },
-  qwen: { walk: 'walk_qwen_', front: ['qwen_front_0', 'qwen_front_1'] },
-  zai: { walk: 'walk_zai_', front: ['zai_front_0', 'zai_front_1'] },
   doubao: { walk: 'walk_doubao_big_', front: ['doubao_cage_0', 'doubao_cage_1'] },
   gpt: { walk: 'gpt_fly_', front: ['gpt_boss_idle', 'gpt_boss_blink'] },
+  bigfish: { walk: 'walk_bigfish_', front: ['bigfish_idle', 'bigfish_blink'] },
 };
 const SETS = CAST_SETS;
 /** 每个角色的步态格数：模块加载时照着图集数一次 */

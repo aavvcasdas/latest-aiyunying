@@ -97,15 +97,15 @@ export const ROADMAP: { stage: string; when: string; items: string[] }[] = [
 ];
 
 export interface CastRow { id: CharId; name: string; portrait: string; before: string; now: string; why: string }
+// 2026-12-24 封存：kimi/qwen/zai 已下架（封存行恢复方法见 封存/旧人物2026-12-24/README.md）；
+// 同日新增 bigfish 大肥鱼（本鲸伪装成小克的形态，只出演「装作他」的场次）。
 export const CAST: CastRow[] = [
   { id: 'whale', name: '鲸鱼娘', portrait: 'p_whale_neutral', before: '勇者（跑图主角）', now: '主角 · 河流引路人 / 小人鱼', why: '主角位延续；鲸尾设定天然对上人鱼，水下戏只加一条鱼尾。' },
   { id: 'gpt', name: 'GPT 龙娘', portrait: 'p_gpt_rage', before: '恶龙（LV.99 Boss）', now: '大灰狼暗影 / 守财恶龙 / 塔尖龙影', why: '反派位延续；银发红瞳龙角做成剪影也一眼能认。' },
   { id: 'claude', name: 'Claude 大小姐', portrait: 'p_claude_neutral', before: '女王陛下', now: '白雪公主 / 睡美人', why: '皇室位延续；仓库设定「公主只由 Claude 出演」，全片只有她戴金冠。' },
   { id: 'doubao', name: '豆包', portrait: 'p_doubao_neutral', before: '公主', now: '小红帽 / 红舞鞋', why: '仓库《童话镇》设定明确：豆包是红披风小红帽、不是公主、没有皇冠。' },
   { id: 'gemini', name: 'Gemini', portrait: 'p_gemini', before: '王城使者', now: '爱丽丝 / 木偶剧场报幕', why: '好奇、引路的位置延续；蓝蝴蝶结作识别。' },
-  { id: 'kimi', name: 'Kimi', portrait: 'p_kimi', before: '书记官 · 圣月光', now: '灰姑娘 / 河水与长生树智者', why: '弯月发饰对午夜十二点；「月光 / 智者」气质延续。' },
-  { id: 'qwen', name: '千问', portrait: 'p_qwen', before: '风车村长老', now: '疯帽子', why: '年长的茶会主人；紫金披风配紫色高礼帽。' },
-  { id: 'zai', name: '智谱', portrait: 'p_zai', before: '王城禁卫', now: '彼得潘 / 杰克 / 侏儒怪', why: '按仓库设定不加叶帽和纸翅，靠飞行轨迹演彼得潘；竖琴只在「杰克」那一句出现。' },
+  { id: 'bigfish', name: '大肥鱼', portrait: 'p_bigfish', before: '伪装者（装作小克）', now: '大肥鱼（装作小克出演的场次）', why: '本鲸的另一个形态，MV 里需要装作他时用这个形象；橘色伪装下露出点深藏青鲸尾，没藏好。' },
 ];
 
 export const LEARNED: { rule: string; here: string }[] = [

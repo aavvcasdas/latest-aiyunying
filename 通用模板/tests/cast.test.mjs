@@ -60,9 +60,9 @@ const clone = (o) => JSON.parse(JSON.stringify(o));
 const fakeAtlas = () => ({ tex: new THREE.Texture(), w: ATLAS_META.w, h: ATLAS_META.h, rects: ATLAS_META.s, anchors: {}, url: 'test' });
 const CHARS = Object.keys(CAST_SETS);
 
-test('图集体检：仓库里的 PNG 与坐标表是同一版，682 格每一格都有像素，角色表引用的格子全都在', () => {
+test('图集体检：仓库里的 PNG 与坐标表是同一版，574 格每一格都有像素，角色表引用的格子全都在', () => {
   assert.deepEqual([PNG.w, PNG.h], [ATLAS_META.w, ATLAS_META.h]);
-  assert.equal(Object.keys(ATLAS_META.s).length, 682);
+  assert.equal(Object.keys(ATLAS_META.s).length, 574);
   assert.deepEqual(atlasProblems(ATLAS_META, PNG.w, PNG.h, PNG.alphaAt), []);
 });
 
@@ -173,7 +173,7 @@ test('全片预检：点到不存在的格子、坐标 / 透明度 / 机位是 N
     shot('B', (k) => { const w = k.actor('whale'); return ({ f }) => { w.set(f - fB >= 10 ? 'whale_jump' : 'whale_idle'); return still; }; }),
     // C：第一个角色的 x 有 5 帧算成了 NaN；第二个角色透明度是 NaN；第三个藏起来了（坐标再坏也无所谓）；机位有 3 帧是 NaN
     shot('C', (k) => {
-      const a = k.actor('whale'), b = k.actor('claude'), c = k.actor('kimi');
+      const a = k.actor('whale'), b = k.actor('claude'), c = k.actor('gemini'); // 2026-12-24 封存 kimi 后第三名角色改用在册的 gemini
       return ({ f, T }) => {
         const i = f - fC;
         a.front(T).at(i >= 4 && i < 9 ? NaN : 0, 0, 0);
@@ -192,7 +192,7 @@ test('全片预检：点到不存在的格子、坐标 / 透明度 / 机位是 N
   assert.match(all, new RegExp(`镜头 C：角色 claude（本镜第 2 个）的 alpha=NaN.*从第 ${fC + 2} 帧（[\\d.]+s）起，共 1 帧`));
   assert.match(all, new RegExp(`镜头 C：机位里有非有限数.*从第 ${fC} 帧（[\\d.]+s）起，共 3 帧`));
   assert.match(all, new RegExp(`镜头 D 第 ${fD} 帧（[\\d.]+s）：布景没搭起来`));
-  assert.doesNotMatch(all, /kimi/);                                                     // 藏起来的角色不报
+  assert.doesNotMatch(all, /gemini/);                                                     // 藏起来的角色不报
   assert.doesNotMatch(all, /镜头 A/);
   assert.equal(r.frames, tl.frames);
 });
@@ -229,12 +229,12 @@ test('全片预检：同一帧的画面取决于之前渲过哪些帧（状态�
     // C：第一个角色只在前 5 帧摆了姿势（引擎每帧只复位修饰量，不复位造型）；第二个角色的位置隔一帧才写一次；
     //    第三个角色一直藏着，身上的值再乱也不画，不该报
     shot('C', (k) => {
-      const a = k.actor('whale'), b = k.actor('claude'), c = k.actor('kimi');
+      const a = k.actor('whale'), b = k.actor('claude'), c = k.actor('gemini'); // 2026-12-24 封存 kimi 后第三名角色改用在册的 gemini
       return ({ f }) => {
         const i = f - fC;
         a.at(0, 0, 0); if (i < 5) a.set('whale_wave');
         b.set('claude_front_0'); if (i % 2 === 0) b.at(i, 0, 0);
-        if (i % 3 === 0) c.set('kimi_side_0').at(i, 0, 0);
+        if (i % 3 === 0) c.set('gemini_side_0').at(i, 0, 0);
         c.hide();
         return still;
       };
@@ -250,7 +250,7 @@ test('全片预检：同一帧的画面取决于之前渲过哪些帧（状态�
   assert.match(all, new RegExp(`镜头 C：角色 whale（本镜第 1 个）的造型取决于之前渲过哪些帧：第 ${fC + 5}–${lastFrame(tl, 2)} 帧`));
   assert.match(all, new RegExp(`镜头 C：角色 claude（本镜第 2 个）的位置取决于之前渲过哪些帧：第 ${fC + 1} 帧、第 ${fC + 3} 帧、第 ${fC + 5} 帧 等 \\d+ 段`));
   assert.match(all, new RegExp(`镜头 D：机位取决于之前渲过哪些帧：第 ${fD}–${lastFrame(tl, 3)} 帧.*共 ${lastFrame(tl, 3) - fD + 1} 帧`));
-  assert.doesNotMatch(all, /kimi|镜头 A|第 1 个物体/);                                  // 藏着的角色、每帧都写全的道具不报
+  assert.doesNotMatch(all, /gemini|镜头 A|第 1 个物体/);                                  // 藏着的角色、每帧都写全的道具不报
 });
 
 test('沙漏：翻的时候用 flip()、翻完用 set()（Day14 的写法）——set() 让沙漏立正，不留 flip() 最后一帧的倾角', () => {

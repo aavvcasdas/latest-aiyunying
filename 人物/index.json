@@ -2,8 +2,8 @@
  "source": {
   "png": "atlas.png",
   "w": 2048,
-  "h": 3126,
-  "frames": 682
+  "h": 3647,
+  "frames": 574
  },
  "sheets": {
   "q版/whale.png": {
@@ -6656,3297 +6656,1699 @@
     ]
    }
   },
-  "q版/kimi.png": {
+  "q版/bigfish.png": {
    "cell": [
-    73,
-    106
+    100,
+    110
    ],
    "cols": 8,
-   "rows": 8,
+   "rows": 12,
    "pad": 2,
    "margin": 2,
    "frames": [
     {
-     "name": "act_kimi_bow_0",
+     "name": "act_bigfish_bow_0",
      "row": 0,
      "col": 0,
      "sheet": [
       10,
       22,
-      57,
-      86
-     ],
-     "atlas": [
-      188,
-      2861,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_bow_1",
-     "row": 0,
-     "col": 1,
-     "sheet": [
-      85,
-      22,
-      57,
-      86
-     ],
-     "atlas": [
-      247,
-      2861,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_bow_2",
-     "row": 0,
-     "col": 2,
-     "sheet": [
-      160,
-      22,
-      57,
-      86
-     ],
-     "atlas": [
-      306,
-      2861,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_bow_3",
-     "row": 0,
-     "col": 3,
-     "sheet": [
-      235,
-      22,
-      57,
-      86
-     ],
-     "atlas": [
-      365,
-      2861,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_bow_4",
-     "row": 0,
-     "col": 4,
-     "sheet": [
-      310,
-      22,
-      57,
-      86
-     ],
-     "atlas": [
-      424,
-      2861,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_bow_5",
-     "row": 0,
-     "col": 5,
-     "sheet": [
-      385,
-      22,
-      57,
-      86
-     ],
-     "atlas": [
-      483,
-      2861,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_bow_6",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      460,
-      22,
-      57,
-      86
-     ],
-     "atlas": [
-      2,
-      2891,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_bow_7",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      535,
-      22,
-      57,
-      86
-     ],
-     "atlas": [
-      61,
-      2891,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_hop_0",
-     "row": 1,
-     "col": 0,
-     "sheet": [
-      8,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      202,
-      1320,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_hop_1",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      83,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      896,
-      1388,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_hop_2",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      158,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      959,
-      1388,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_hop_3",
-     "row": 1,
-     "col": 3,
-     "sheet": [
-      233,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      1022,
-      1388,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_hop_4",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      308,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      1085,
-      1388,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_hop_5",
-     "row": 1,
-     "col": 5,
-     "sheet": [
-      383,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      1148,
-      1388,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_hop_6",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      458,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      1211,
-      1388,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_hop_7",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      533,
-      116,
-      61,
-      100
-     ],
-     "atlas": [
-      1274,
-      1388,
-      61,
-      100
-     ]
-    },
-    {
-     "name": "act_kimi_idle_0",
-     "row": 2,
-     "col": 0,
-     "sheet": [
-      10,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      1398,
-      2835,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_idle_1",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      85,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      1457,
-      2835,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_idle_2",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      160,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      578,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_idle_3",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      235,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      637,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_idle_4",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      310,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      696,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_idle_5",
-     "row": 2,
-     "col": 5,
-     "sheet": [
-      385,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      755,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_idle_6",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      460,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      814,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_idle_7",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      535,
-      238,
-      57,
-      86
-     ],
-     "atlas": [
-      873,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_0",
-     "row": 3,
-     "col": 0,
-     "sheet": [
-      8,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      454,
-      2773,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_1",
-     "row": 3,
-     "col": 1,
-     "sheet": [
-      83,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      516,
-      2773,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_2",
-     "row": 3,
-     "col": 2,
-     "sheet": [
-      158,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      2,
-      2803,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_3",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      233,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      64,
-      2803,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_4",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      308,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      126,
-      2803,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_5",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      383,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      1538,
-      2834,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_6",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      458,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      1600,
-      2834,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_lookaround_7",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      533,
-      346,
-      60,
-      86
-     ],
-     "atlas": [
-      1662,
-      2834,
-      60,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_nod_0",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      10,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      932,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_nod_1",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      85,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      991,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_nod_2",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      160,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1050,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_nod_3",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      235,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1109,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_nod_4",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      310,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1168,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_nod_5",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      385,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1227,
-      2860,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_sad_0",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      459,
-      454,
-      59,
-      86
-     ],
-     "atlas": [
-      1724,
-      2834,
-      59,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_sad_1",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      534,
-      454,
-      59,
-      86
-     ],
-     "atlas": [
-      1785,
-      2834,
-      59,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_sad_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      9,
-      562,
-      59,
-      86
-     ],
-     "atlas": [
-      1846,
-      2834,
-      59,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_sad_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
       84,
-      562,
-      59,
-      86
+      90
      ],
      "atlas": [
-      1907,
-      2834,
-      59,
-      86
+      1682,
+      3495,
+      84,
+      90
      ]
     },
     {
-     "name": "act_kimi_sad_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      159,
-      562,
-      59,
-      86
-     ],
-     "atlas": [
-      1968,
-      2834,
-      59,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_sad_5",
-     "row": 5,
-     "col": 3,
-     "sheet": [
-      234,
-      562,
-      59,
-      86
-     ],
-     "atlas": [
-      1337,
-      2835,
-      59,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_0",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      307,
-      562,
-      63,
-      86
-     ],
-     "atlas": [
-      1958,
-      2746,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_1",
-     "row": 5,
-     "col": 5,
-     "sheet": [
-      382,
-      562,
-      63,
-      86
-     ],
-     "atlas": [
-      1142,
-      2772,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_2",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      457,
-      562,
-      63,
-      86
-     ],
-     "atlas": [
-      1207,
-      2772,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_3",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      532,
-      562,
-      63,
-      86
-     ],
-     "atlas": [
-      1272,
-      2772,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_4",
-     "row": 6,
-     "col": 0,
-     "sheet": [
-      7,
-      670,
-      63,
-      86
-     ],
-     "atlas": [
-      194,
-      2773,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_5",
-     "row": 6,
-     "col": 1,
-     "sheet": [
-      82,
-      670,
-      63,
-      86
-     ],
-     "atlas": [
-      259,
-      2773,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_6",
-     "row": 6,
-     "col": 2,
-     "sheet": [
-      157,
-      670,
-      63,
-      86
-     ],
-     "atlas": [
-      324,
-      2773,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_shake_7",
-     "row": 6,
-     "col": 3,
-     "sheet": [
-      232,
-      670,
-      63,
-      86
-     ],
-     "atlas": [
-      389,
-      2773,
-      63,
-      86
-     ]
-    },
-    {
-     "name": "act_kimi_think_0",
-     "row": 6,
-     "col": 4,
-     "sheet": [
-      305,
-      668,
-      67,
-      88
-     ],
-     "atlas": [
-      1518,
-      2303,
-      67,
-      88
-     ]
-    },
-    {
-     "name": "act_kimi_think_1",
-     "row": 6,
-     "col": 5,
-     "sheet": [
-      380,
-      668,
-      67,
-      88
-     ],
-     "atlas": [
-      1587,
-      2303,
-      67,
-      88
-     ]
-    },
-    {
-     "name": "act_kimi_think_2",
-     "row": 6,
-     "col": 6,
-     "sheet": [
-      455,
-      668,
-      67,
-      88
-     ],
-     "atlas": [
-      1656,
-      2303,
-      67,
-      88
-     ]
-    },
-    {
-     "name": "act_kimi_think_3",
-     "row": 6,
-     "col": 7,
-     "sheet": [
-      530,
-      668,
-      67,
-      88
-     ],
-     "atlas": [
-      1725,
-      2303,
-      67,
-      88
-     ]
-    },
-    {
-     "name": "act_kimi_think_4",
-     "row": 7,
-     "col": 0,
-     "sheet": [
-      5,
-      776,
-      67,
-      88
-     ],
-     "atlas": [
-      1794,
-      2303,
-      67,
-      88
-     ]
-    },
-    {
-     "name": "act_kimi_think_5",
-     "row": 7,
-     "col": 1,
-     "sheet": [
-      80,
-      776,
-      67,
-      88
-     ],
-     "atlas": [
-      1863,
-      2303,
-      67,
-      88
-     ]
-    },
-    {
-     "name": "act_kimi_think_6",
-     "row": 7,
-     "col": 2,
-     "sheet": [
-      155,
-      776,
-      67,
-      88
-     ],
-     "atlas": [
-      1932,
-      2303,
-      67,
-      88
-     ]
-    },
-    {
-     "name": "act_kimi_think_7",
-     "row": 7,
-     "col": 3,
-     "sheet": [
-      230,
-      776,
-      67,
-      88
-     ],
-     "atlas": [
-      834,
-      2329,
-      67,
-      88
-     ]
-    }
-   ],
-   "actions": {
-    "bow": [
-     "act_kimi_bow_0",
-     "act_kimi_bow_1",
-     "act_kimi_bow_2",
-     "act_kimi_bow_3",
-     "act_kimi_bow_4",
-     "act_kimi_bow_5",
-     "act_kimi_bow_6",
-     "act_kimi_bow_7"
-    ],
-    "hop": [
-     "act_kimi_hop_0",
-     "act_kimi_hop_1",
-     "act_kimi_hop_2",
-     "act_kimi_hop_3",
-     "act_kimi_hop_4",
-     "act_kimi_hop_5",
-     "act_kimi_hop_6",
-     "act_kimi_hop_7"
-    ],
-    "idle": [
-     "act_kimi_idle_0",
-     "act_kimi_idle_1",
-     "act_kimi_idle_2",
-     "act_kimi_idle_3",
-     "act_kimi_idle_4",
-     "act_kimi_idle_5",
-     "act_kimi_idle_6",
-     "act_kimi_idle_7"
-    ],
-    "lookaround": [
-     "act_kimi_lookaround_0",
-     "act_kimi_lookaround_1",
-     "act_kimi_lookaround_2",
-     "act_kimi_lookaround_3",
-     "act_kimi_lookaround_4",
-     "act_kimi_lookaround_5",
-     "act_kimi_lookaround_6",
-     "act_kimi_lookaround_7"
-    ],
-    "nod": [
-     "act_kimi_nod_0",
-     "act_kimi_nod_1",
-     "act_kimi_nod_2",
-     "act_kimi_nod_3",
-     "act_kimi_nod_4",
-     "act_kimi_nod_5"
-    ],
-    "sad": [
-     "act_kimi_sad_0",
-     "act_kimi_sad_1",
-     "act_kimi_sad_2",
-     "act_kimi_sad_3",
-     "act_kimi_sad_4",
-     "act_kimi_sad_5"
-    ],
-    "shake": [
-     "act_kimi_shake_0",
-     "act_kimi_shake_1",
-     "act_kimi_shake_2",
-     "act_kimi_shake_3",
-     "act_kimi_shake_4",
-     "act_kimi_shake_5",
-     "act_kimi_shake_6",
-     "act_kimi_shake_7"
-    ],
-    "think": [
-     "act_kimi_think_0",
-     "act_kimi_think_1",
-     "act_kimi_think_2",
-     "act_kimi_think_3",
-     "act_kimi_think_4",
-     "act_kimi_think_5",
-     "act_kimi_think_6",
-     "act_kimi_think_7"
-    ]
-   }
-  },
-  "q版/qwen.png": {
-   "cell": [
-    67,
-    106
-   ],
-   "cols": 8,
-   "rows": 8,
-   "pad": 2,
-   "margin": 2,
-   "frames": [
-    {
-     "name": "act_qwen_bow_0",
-     "row": 0,
-     "col": 0,
-     "sheet": [
-      10,
-      22,
-      51,
-      86
-     ],
-     "atlas": [
-      648,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_bow_1",
+     "name": "act_bigfish_bow_1",
      "row": 0,
      "col": 1,
      "sheet": [
-      79,
+      112,
       22,
-      51,
-      86
+      84,
+      90
      ],
      "atlas": [
-      701,
-      2948,
-      51,
-      86
+      1768,
+      3495,
+      84,
+      90
      ]
     },
     {
-     "name": "act_qwen_bow_2",
+     "name": "act_bigfish_bow_2",
      "row": 0,
      "col": 2,
-     "sheet": [
-      148,
-      22,
-      51,
-      86
-     ],
-     "atlas": [
-      754,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_bow_3",
-     "row": 0,
-     "col": 3,
-     "sheet": [
-      217,
-      22,
-      51,
-      86
-     ],
-     "atlas": [
-      807,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_bow_4",
-     "row": 0,
-     "col": 4,
-     "sheet": [
-      286,
-      22,
-      51,
-      86
-     ],
-     "atlas": [
-      860,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_bow_5",
-     "row": 0,
-     "col": 5,
-     "sheet": [
-      355,
-      22,
-      51,
-      86
-     ],
-     "atlas": [
-      913,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_bow_6",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      424,
-      22,
-      51,
-      86
-     ],
-     "atlas": [
-      966,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_bow_7",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      493,
-      22,
-      51,
-      86
-     ],
-     "atlas": [
-      1019,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_hop_0",
-     "row": 1,
-     "col": 0,
-     "sheet": [
-      8,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      1337,
-      1388,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_hop_1",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      77,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      1394,
-      1388,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_hop_2",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      146,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      1451,
-      1388,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_hop_3",
-     "row": 1,
-     "col": 3,
-     "sheet": [
-      215,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      2,
-      1398,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_hop_4",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      284,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      265,
-      1420,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_hop_5",
-     "row": 1,
-     "col": 5,
-     "sheet": [
-      353,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      322,
-      1420,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_hop_6",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      422,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      59,
-      1422,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_hop_7",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      491,
-      116,
-      55,
-      100
-     ],
-     "atlas": [
-      116,
-      1422,
-      55,
-      100
-     ]
-    },
-    {
-     "name": "act_qwen_idle_0",
-     "row": 2,
-     "col": 0,
-     "sheet": [
-      10,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      1929,
-      2922,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_idle_1",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      79,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      1982,
-      2922,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_idle_2",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      148,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      1286,
-      2923,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_idle_3",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      217,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      1339,
-      2923,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_idle_4",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      286,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      1392,
-      2923,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_idle_5",
-     "row": 2,
-     "col": 5,
-     "sheet": [
-      355,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      1445,
-      2923,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_idle_6",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      424,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      542,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_idle_7",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      493,
-      238,
-      51,
-      86
-     ],
-     "atlas": [
-      595,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_nod_0",
-     "row": 3,
-     "col": 0,
-     "sheet": [
-      10,
-      346,
-      51,
-      86
-     ],
-     "atlas": [
-      1072,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_nod_1",
-     "row": 3,
-     "col": 1,
-     "sheet": [
-      79,
-      346,
-      51,
-      86
-     ],
-     "atlas": [
-      1125,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_nod_2",
-     "row": 3,
-     "col": 2,
-     "sheet": [
-      148,
-      346,
-      51,
-      86
-     ],
-     "atlas": [
-      1178,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_nod_3",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      217,
-      346,
-      51,
-      86
-     ],
-     "atlas": [
-      1231,
-      2948,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_nod_4",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      286,
-      346,
-      51,
-      86
-     ],
-     "atlas": [
-      179,
-      2949,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_nod_5",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      355,
-      346,
-      51,
-      86
-     ],
-     "atlas": [
-      232,
-      2949,
-      51,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_shake_0",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      421,
-      346,
-      57,
-      86
-     ],
-     "atlas": [
-      120,
-      2891,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_shake_1",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      490,
-      346,
-      57,
-      86
-     ],
-     "atlas": [
-      1516,
-      2922,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_shake_2",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      7,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1575,
-      2922,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_shake_3",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      76,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1634,
-      2922,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_shake_4",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      145,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1693,
-      2922,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_shake_5",
-     "row": 4,
-     "col": 3,
      "sheet": [
       214,
-      454,
-      57,
-      86
+      22,
+      84,
+      90
      ],
      "atlas": [
-      1752,
-      2922,
-      57,
-      86
+      1854,
+      3495,
+      84,
+      90
      ]
     },
     {
-     "name": "act_qwen_shake_6",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      283,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1811,
-      2922,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_shake_7",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      352,
-      454,
-      57,
-      86
-     ],
-     "atlas": [
-      1870,
-      2922,
-      57,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_spin_0",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      425,
-      454,
-      49,
-      86
-     ],
-     "atlas": [
-      285,
-      2949,
-      49,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_spin_1",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      494,
-      454,
-      49,
-      86
-     ],
-     "atlas": [
-      336,
-      2949,
-      49,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_spin_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      11,
-      562,
-      49,
-      86
-     ],
-     "atlas": [
-      387,
-      2949,
-      49,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_spin_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      80,
-      562,
-      49,
-      86
-     ],
-     "atlas": [
-      438,
-      2949,
-      49,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_spin_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      149,
-      562,
-      49,
-      86
-     ],
-     "atlas": [
-      489,
-      2949,
-      49,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_spin_5",
-     "row": 5,
+     "name": "act_bigfish_bow_3",
+     "row": 0,
      "col": 3,
      "sheet": [
-      218,
-      562,
-      49,
-      86
+      316,
+      22,
+      84,
+      90
+     ],
+     "atlas": [
+      1940,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      418,
+      22,
+      84,
+      90
      ],
      "atlas": [
       2,
-      2979,
-      49,
-      86
+      3502,
+      84,
+      90
      ]
     },
     {
-     "name": "act_qwen_spin_6",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      287,
-      562,
-      49,
-      86
-     ],
-     "atlas": [
-      53,
-      2979,
-      49,
-      86
-     ]
-    },
-    {
-     "name": "act_qwen_spin_7",
-     "row": 5,
+     "name": "act_bigfish_bow_5",
+     "row": 0,
      "col": 5,
      "sheet": [
-      356,
-      562,
-      49,
-      86
+      520,
+      22,
+      84,
+      90
      ],
      "atlas": [
-      104,
-      2979,
-      49,
-      86
+      88,
+      3502,
+      84,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_0",
-     "row": 5,
+     "name": "act_bigfish_bow_6",
+     "row": 0,
      "col": 6,
      "sheet": [
-      419,
-      561,
-      61,
-      87
+      622,
+      22,
+      84,
+      90
+     ],
+     "atlas": [
+      776,
+      3502,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      724,
+      22,
+      84,
+      90
+     ],
+     "atlas": [
+      862,
+      3502,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      10,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      174,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      112,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      260,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      214,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      346,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      316,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      432,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      418,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      518,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      520,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      604,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      622,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      690,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      724,
+      134,
+      84,
+      90
+     ],
+     "atlas": [
+      1080,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      8,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1654,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      110,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1744,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      212,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1834,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      314,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1924,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      416,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1654,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      518,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1744,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      620,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1834,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      722,
+      232,
+      88,
+      104
+     ],
+     "atlas": [
+      1924,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      10,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      1716,
+      3403,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      112,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      1802,
+      3403,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      214,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      1888,
+      3403,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      316,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      2,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      418,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      88,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      520,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      822,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_6",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      622,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      908,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_7",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      724,
+      358,
+      84,
+      90
+     ],
+     "atlas": [
+      994,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      10,
+      470,
+      84,
+      90
+     ],
+     "atlas": [
+      1166,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      112,
+      470,
+      84,
+      90
+     ],
+     "atlas": [
+      1252,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      214,
+      470,
+      84,
+      90
+     ],
+     "atlas": [
+      1338,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      316,
+      470,
+      84,
+      90
      ],
      "atlas": [
       1424,
-      2419,
-      61,
-      87
+      3495,
+      84,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_1",
+     "name": "act_bigfish_nod_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      418,
+      470,
+      84,
+      90
+     ],
+     "atlas": [
+      1510,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      520,
+      470,
+      84,
+      90
+     ],
+     "atlas": [
+      1596,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_0",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      617,
+      470,
+      94,
+      90
+     ],
+     "atlas": [
+      1116,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_1",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      719,
+      470,
+      94,
+      90
+     ],
+     "atlas": [
+      1212,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      5,
+      582,
+      94,
+      90
+     ],
+     "atlas": [
+      1308,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      107,
+      582,
+      94,
+      90
+     ],
+     "atlas": [
+      1404,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      209,
+      582,
+      94,
+      90
+     ],
+     "atlas": [
+      1500,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      311,
+      582,
+      94,
+      90
+     ],
+     "atlas": [
+      2,
+      3318,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_0",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      417,
+      582,
+      86,
+      90
+     ],
+     "atlas": [
+      558,
+      3371,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_1",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      519,
+      582,
+      86,
+      90
+     ],
+     "atlas": [
+      646,
+      3371,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_2",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      621,
+      582,
+      86,
+      90
+     ],
+     "atlas": [
+      734,
+      3371,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_3",
      "row": 5,
      "col": 7,
      "sheet": [
-      488,
-      561,
-      61,
-      87
+      723,
+      582,
+      86,
+      90
      ],
      "atlas": [
-      214,
-      2420,
-      61,
-      87
+      1100,
+      3403,
+      86,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_2",
+     "name": "act_bigfish_sad_4",
      "row": 6,
      "col": 0,
      "sheet": [
-      5,
-      669,
-      61,
-      87
+      9,
+      694,
+      86,
+      90
      ],
      "atlas": [
-      277,
-      2420,
-      61,
-      87
+      1188,
+      3403,
+      86,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_3",
+     "name": "act_bigfish_sad_5",
      "row": 6,
      "col": 1,
      "sheet": [
-      74,
-      669,
-      61,
-      87
+      111,
+      694,
+      86,
+      90
      ],
      "atlas": [
-      340,
-      2420,
-      61,
-      87
+      1276,
+      3403,
+      86,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_4",
+     "name": "act_bigfish_shake_0",
      "row": 6,
      "col": 2,
      "sheet": [
-      143,
-      669,
-      61,
-      87
+      211,
+      694,
+      90,
+      90
      ],
      "atlas": [
-      403,
-      2420,
-      61,
-      87
+      98,
+      3318,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_5",
+     "name": "act_bigfish_shake_1",
      "row": 6,
      "col": 3,
      "sheet": [
-      212,
-      669,
-      61,
-      87
+      313,
+      694,
+      90,
+      90
      ],
      "atlas": [
-      466,
-      2420,
-      61,
-      87
+      824,
+      3318,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_6",
+     "name": "act_bigfish_shake_2",
      "row": 6,
      "col": 4,
      "sheet": [
-      281,
-      669,
-      61,
-      87
+      415,
+      694,
+      90,
+      90
      ],
      "atlas": [
-      529,
-      2420,
-      61,
-      87
+      916,
+      3318,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_sway_7",
+     "name": "act_bigfish_shake_3",
      "row": 6,
      "col": 5,
      "sheet": [
-      350,
-      669,
-      61,
-      87
+      517,
+      694,
+      90,
+      90
      ],
      "atlas": [
-      592,
-      2420,
-      61,
-      87
+      1008,
+      3318,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_tilt_0",
+     "name": "act_bigfish_shake_4",
      "row": 6,
      "col": 6,
      "sheet": [
-      419,
-      668,
-      61,
-      88
+      619,
+      694,
+      90,
+      90
      ],
      "atlas": [
-      903,
-      2329,
-      61,
-      88
+      190,
+      3371,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_tilt_1",
+     "name": "act_bigfish_shake_5",
      "row": 6,
      "col": 7,
      "sheet": [
-      488,
-      668,
-      61,
-      88
+      721,
+      694,
+      90,
+      90
      ],
      "atlas": [
-      966,
-      2329,
-      61,
-      88
+      282,
+      3371,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_tilt_2",
+     "name": "act_bigfish_shake_6",
      "row": 7,
      "col": 0,
      "sheet": [
-      5,
-      776,
-      61,
-      88
+      7,
+      806,
+      90,
+      90
      ],
      "atlas": [
-      1029,
-      2329,
-      61,
-      88
+      374,
+      3371,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_tilt_3",
+     "name": "act_bigfish_shake_7",
      "row": 7,
      "col": 1,
      "sheet": [
-      74,
-      776,
-      61,
-      88
+      109,
+      806,
+      90,
+      90
      ],
      "atlas": [
-      1092,
-      2329,
-      61,
-      88
+      466,
+      3371,
+      90,
+      90
      ]
     },
     {
-     "name": "act_qwen_tilt_4",
+     "name": "act_bigfish_shiver_0",
      "row": 7,
      "col": 2,
      "sheet": [
-      143,
-      776,
-      61,
-      88
+      213,
+      806,
+      86,
+      90
      ],
      "atlas": [
-      1155,
-      2329,
-      61,
-      88
+      1364,
+      3403,
+      86,
+      90
      ]
     },
     {
-     "name": "act_qwen_tilt_5",
+     "name": "act_bigfish_shiver_1",
      "row": 7,
      "col": 3,
      "sheet": [
-      212,
-      776,
-      61,
-      88
+      315,
+      806,
+      86,
+      90
      ],
      "atlas": [
-      1218,
-      2329,
-      61,
-      88
+      1452,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shiver_2",
+     "row": 7,
+     "col": 4,
+     "sheet": [
+      417,
+      806,
+      86,
+      90
+     ],
+     "atlas": [
+      1540,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shiver_3",
+     "row": 7,
+     "col": 5,
+     "sheet": [
+      519,
+      806,
+      86,
+      90
+     ],
+     "atlas": [
+      1628,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_0",
+     "row": 7,
+     "col": 6,
+     "sheet": [
+      623,
+      806,
+      82,
+      90
+     ],
+     "atlas": [
+      948,
+      3502,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_1",
+     "row": 7,
+     "col": 7,
+     "sheet": [
+      725,
+      806,
+      82,
+      90
+     ],
+     "atlas": [
+      174,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_2",
+     "row": 8,
+     "col": 0,
+     "sheet": [
+      11,
+      918,
+      82,
+      90
+     ],
+     "atlas": [
+      258,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_3",
+     "row": 8,
+     "col": 1,
+     "sheet": [
+      113,
+      918,
+      82,
+      90
+     ],
+     "atlas": [
+      342,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_4",
+     "row": 8,
+     "col": 2,
+     "sheet": [
+      215,
+      918,
+      82,
+      90
+     ],
+     "atlas": [
+      426,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_5",
+     "row": 8,
+     "col": 3,
+     "sheet": [
+      317,
+      918,
+      82,
+      90
+     ],
+     "atlas": [
+      510,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_6",
+     "row": 8,
+     "col": 4,
+     "sheet": [
+      419,
+      918,
+      82,
+      90
+     ],
+     "atlas": [
+      594,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_7",
+     "row": 8,
+     "col": 5,
+     "sheet": [
+      521,
+      918,
+      82,
+      90
+     ],
+     "atlas": [
+      678,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_0",
+     "row": 8,
+     "col": 6,
+     "sheet": [
+      621,
+      910,
+      86,
+      98
+     ],
+     "atlas": [
+      2,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_1",
+     "row": 8,
+     "col": 7,
+     "sheet": [
+      723,
+      910,
+      86,
+      98
+     ],
+     "atlas": [
+      90,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_2",
+     "row": 9,
+     "col": 0,
+     "sheet": [
+      9,
+      1022,
+      86,
+      98
+     ],
+     "atlas": [
+      178,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_3",
+     "row": 9,
+     "col": 1,
+     "sheet": [
+      111,
+      1022,
+      86,
+      98
+     ],
+     "atlas": [
+      852,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_4",
+     "row": 9,
+     "col": 2,
+     "sheet": [
+      213,
+      1022,
+      86,
+      98
+     ],
+     "atlas": [
+      940,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_5",
+     "row": 9,
+     "col": 3,
+     "sheet": [
+      315,
+      1022,
+      86,
+      98
+     ],
+     "atlas": [
+      1028,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_0",
+     "row": 9,
+     "col": 4,
+     "sheet": [
+      413,
+      1029,
+      94,
+      91
+     ],
+     "atlas": [
+      1116,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_1",
+     "row": 9,
+     "col": 5,
+     "sheet": [
+      515,
+      1029,
+      94,
+      91
+     ],
+     "atlas": [
+      1212,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_2",
+     "row": 9,
+     "col": 6,
+     "sheet": [
+      617,
+      1029,
+      94,
+      91
+     ],
+     "atlas": [
+      1308,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_3",
+     "row": 9,
+     "col": 7,
+     "sheet": [
+      719,
+      1029,
+      94,
+      91
+     ],
+     "atlas": [
+      1404,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_4",
+     "row": 10,
+     "col": 0,
+     "sheet": [
+      5,
+      1141,
+      94,
+      91
+     ],
+     "atlas": [
+      1500,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_5",
+     "row": 10,
+     "col": 1,
+     "sheet": [
+      107,
+      1141,
+      94,
+      91
+     ],
+     "atlas": [
+      266,
+      3278,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_6",
+     "row": 10,
+     "col": 2,
+     "sheet": [
+      209,
+      1141,
+      94,
+      91
+     ],
+     "atlas": [
+      362,
+      3278,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_7",
+     "row": 10,
+     "col": 3,
+     "sheet": [
+      311,
+      1141,
+      94,
+      91
+     ],
+     "atlas": [
+      458,
+      3278,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_0",
+     "row": 10,
+     "col": 4,
+     "sheet": [
+      416,
+      1141,
+      88,
+      91
+     ],
+     "atlas": [
+      554,
+      3278,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_1",
+     "row": 10,
+     "col": 5,
+     "sheet": [
+      518,
+      1141,
+      88,
+      91
+     ],
+     "atlas": [
+      644,
+      3278,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_2",
+     "row": 10,
+     "col": 6,
+     "sheet": [
+      620,
+      1141,
+      88,
+      91
+     ],
+     "atlas": [
+      734,
+      3278,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_3",
+     "row": 10,
+     "col": 7,
+     "sheet": [
+      722,
+      1141,
+      88,
+      91
+     ],
+     "atlas": [
+      1596,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_4",
+     "row": 11,
+     "col": 0,
+     "sheet": [
+      8,
+      1253,
+      88,
+      91
+     ],
+     "atlas": [
+      1686,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_5",
+     "row": 11,
+     "col": 1,
+     "sheet": [
+      110,
+      1253,
+      88,
+      91
+     ],
+     "atlas": [
+      1776,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_6",
+     "row": 11,
+     "col": 2,
+     "sheet": [
+      212,
+      1253,
+      88,
+      91
+     ],
+     "atlas": [
+      1866,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_7",
+     "row": 11,
+     "col": 3,
+     "sheet": [
+      314,
+      1253,
+      88,
+      91
+     ],
+     "atlas": [
+      1956,
+      3310,
+      88,
+      91
      ]
     }
    ],
    "actions": {
     "bow": [
-     "act_qwen_bow_0",
-     "act_qwen_bow_1",
-     "act_qwen_bow_2",
-     "act_qwen_bow_3",
-     "act_qwen_bow_4",
-     "act_qwen_bow_5",
-     "act_qwen_bow_6",
-     "act_qwen_bow_7"
+     "act_bigfish_bow_0",
+     "act_bigfish_bow_1",
+     "act_bigfish_bow_2",
+     "act_bigfish_bow_3",
+     "act_bigfish_bow_4",
+     "act_bigfish_bow_5",
+     "act_bigfish_bow_6",
+     "act_bigfish_bow_7"
+    ],
+    "eat": [
+     "act_bigfish_eat_0",
+     "act_bigfish_eat_1",
+     "act_bigfish_eat_2",
+     "act_bigfish_eat_3",
+     "act_bigfish_eat_4",
+     "act_bigfish_eat_5",
+     "act_bigfish_eat_6",
+     "act_bigfish_eat_7"
     ],
     "hop": [
-     "act_qwen_hop_0",
-     "act_qwen_hop_1",
-     "act_qwen_hop_2",
-     "act_qwen_hop_3",
-     "act_qwen_hop_4",
-     "act_qwen_hop_5",
-     "act_qwen_hop_6",
-     "act_qwen_hop_7"
+     "act_bigfish_hop_0",
+     "act_bigfish_hop_1",
+     "act_bigfish_hop_2",
+     "act_bigfish_hop_3",
+     "act_bigfish_hop_4",
+     "act_bigfish_hop_5",
+     "act_bigfish_hop_6",
+     "act_bigfish_hop_7"
     ],
     "idle": [
-     "act_qwen_idle_0",
-     "act_qwen_idle_1",
-     "act_qwen_idle_2",
-     "act_qwen_idle_3",
-     "act_qwen_idle_4",
-     "act_qwen_idle_5",
-     "act_qwen_idle_6",
-     "act_qwen_idle_7"
+     "act_bigfish_idle_0",
+     "act_bigfish_idle_1",
+     "act_bigfish_idle_2",
+     "act_bigfish_idle_3",
+     "act_bigfish_idle_4",
+     "act_bigfish_idle_5",
+     "act_bigfish_idle_6",
+     "act_bigfish_idle_7"
     ],
     "nod": [
-     "act_qwen_nod_0",
-     "act_qwen_nod_1",
-     "act_qwen_nod_2",
-     "act_qwen_nod_3",
-     "act_qwen_nod_4",
-     "act_qwen_nod_5"
+     "act_bigfish_nod_0",
+     "act_bigfish_nod_1",
+     "act_bigfish_nod_2",
+     "act_bigfish_nod_3",
+     "act_bigfish_nod_4",
+     "act_bigfish_nod_5"
+    ],
+    "point": [
+     "act_bigfish_point_0",
+     "act_bigfish_point_1",
+     "act_bigfish_point_2",
+     "act_bigfish_point_3",
+     "act_bigfish_point_4",
+     "act_bigfish_point_5"
+    ],
+    "sad": [
+     "act_bigfish_sad_0",
+     "act_bigfish_sad_1",
+     "act_bigfish_sad_2",
+     "act_bigfish_sad_3",
+     "act_bigfish_sad_4",
+     "act_bigfish_sad_5"
     ],
     "shake": [
-     "act_qwen_shake_0",
-     "act_qwen_shake_1",
-     "act_qwen_shake_2",
-     "act_qwen_shake_3",
-     "act_qwen_shake_4",
-     "act_qwen_shake_5",
-     "act_qwen_shake_6",
-     "act_qwen_shake_7"
+     "act_bigfish_shake_0",
+     "act_bigfish_shake_1",
+     "act_bigfish_shake_2",
+     "act_bigfish_shake_3",
+     "act_bigfish_shake_4",
+     "act_bigfish_shake_5",
+     "act_bigfish_shake_6",
+     "act_bigfish_shake_7"
+    ],
+    "shiver": [
+     "act_bigfish_shiver_0",
+     "act_bigfish_shiver_1",
+     "act_bigfish_shiver_2",
+     "act_bigfish_shiver_3"
     ],
     "spin": [
-     "act_qwen_spin_0",
-     "act_qwen_spin_1",
-     "act_qwen_spin_2",
-     "act_qwen_spin_3",
-     "act_qwen_spin_4",
-     "act_qwen_spin_5",
-     "act_qwen_spin_6",
-     "act_qwen_spin_7"
+     "act_bigfish_spin_0",
+     "act_bigfish_spin_1",
+     "act_bigfish_spin_2",
+     "act_bigfish_spin_3",
+     "act_bigfish_spin_4",
+     "act_bigfish_spin_5",
+     "act_bigfish_spin_6",
+     "act_bigfish_spin_7"
+    ],
+    "surprise": [
+     "act_bigfish_surprise_0",
+     "act_bigfish_surprise_1",
+     "act_bigfish_surprise_2",
+     "act_bigfish_surprise_3",
+     "act_bigfish_surprise_4",
+     "act_bigfish_surprise_5"
     ],
     "sway": [
-     "act_qwen_sway_0",
-     "act_qwen_sway_1",
-     "act_qwen_sway_2",
-     "act_qwen_sway_3",
-     "act_qwen_sway_4",
-     "act_qwen_sway_5",
-     "act_qwen_sway_6",
-     "act_qwen_sway_7"
+     "act_bigfish_sway_0",
+     "act_bigfish_sway_1",
+     "act_bigfish_sway_2",
+     "act_bigfish_sway_3",
+     "act_bigfish_sway_4",
+     "act_bigfish_sway_5",
+     "act_bigfish_sway_6",
+     "act_bigfish_sway_7"
     ],
-    "tilt": [
-     "act_qwen_tilt_0",
-     "act_qwen_tilt_1",
-     "act_qwen_tilt_2",
-     "act_qwen_tilt_3",
-     "act_qwen_tilt_4",
-     "act_qwen_tilt_5"
-    ]
-   }
-  },
-  "q版/zai.png": {
-   "cell": [
-    110,
-    106
-   ],
-   "cols": 8,
-   "rows": 8,
-   "pad": 2,
-   "margin": 2,
-   "frames": [
-    {
-     "name": "act_zai_alert_0",
-     "row": 0,
-     "col": 0,
-     "sheet": [
-      10,
-      14,
-      94,
-      94
-     ],
-     "atlas": [
-      731,
-      1586,
-      94,
-      94
-     ]
-    },
-    {
-     "name": "act_zai_alert_1",
-     "row": 0,
-     "col": 1,
-     "sheet": [
-      122,
-      14,
-      94,
-      94
-     ],
-     "atlas": [
-      827,
-      1586,
-      94,
-      94
-     ]
-    },
-    {
-     "name": "act_zai_alert_2",
-     "row": 0,
-     "col": 2,
-     "sheet": [
-      234,
-      14,
-      94,
-      94
-     ],
-     "atlas": [
-      923,
-      1586,
-      94,
-      94
-     ]
-    },
-    {
-     "name": "act_zai_alert_3",
-     "row": 0,
-     "col": 3,
-     "sheet": [
-      346,
-      14,
-      94,
-      94
-     ],
-     "atlas": [
-      1019,
-      1586,
-      94,
-      94
-     ]
-    },
-    {
-     "name": "act_zai_alert_4",
-     "row": 0,
-     "col": 4,
-     "sheet": [
-      458,
-      14,
-      94,
-      94
-     ],
-     "atlas": [
-      1115,
-      1586,
-      94,
-      94
-     ]
-    },
-    {
-     "name": "act_zai_alert_5",
-     "row": 0,
-     "col": 5,
-     "sheet": [
-      570,
-      14,
-      94,
-      94
-     ],
-     "atlas": [
-      1211,
-      1586,
-      94,
-      94
-     ]
-    },
-    {
-     "name": "act_zai_doze_0",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      680,
-      22,
-      98,
-      86
-     ],
-     "atlas": [
-      1165,
-      2508,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_doze_1",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      792,
-      22,
-      98,
-      86
-     ],
-     "atlas": [
-      1265,
-      2508,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_doze_2",
-     "row": 1,
-     "col": 0,
-     "sheet": [
-      8,
-      130,
-      98,
-      86
-     ],
-     "atlas": [
-      1365,
-      2508,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_doze_3",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      120,
-      130,
-      98,
-      86
-     ],
-     "atlas": [
-      214,
-      2509,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_doze_4",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      232,
-      130,
-      98,
-      86
-     ],
-     "atlas": [
-      314,
-      2509,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_doze_5",
-     "row": 1,
-     "col": 3,
-     "sheet": [
-      344,
-      130,
-      98,
-      86
-     ],
-     "atlas": [
-      414,
-      2509,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_doze_6",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      456,
-      130,
-      98,
-      86
-     ],
-     "atlas": [
-      514,
-      2509,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_doze_7",
-     "row": 1,
-     "col": 5,
-     "sheet": [
-      568,
-      130,
-      98,
-      86
-     ],
-     "atlas": [
-      2,
-      2539,
-      98,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_hop_0",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      680,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      1542,
-      1384,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_hop_1",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      792,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      1642,
-      1384,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_hop_2",
-     "row": 2,
-     "col": 0,
-     "sheet": [
-      8,
-      224,
-      98,
-      100
-     ],
-     "atlas": [
-      1742,
-      1384,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_hop_3",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      120,
-      224,
-      98,
-      100
-     ],
-     "atlas": [
-      396,
-      1388,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_hop_4",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      232,
-      224,
-      98,
-      100
-     ],
-     "atlas": [
-      496,
-      1388,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_hop_5",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      344,
-      224,
-      98,
-      100
-     ],
-     "atlas": [
-      596,
-      1388,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_hop_6",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      456,
-      224,
-      98,
-      100
-     ],
-     "atlas": [
-      696,
-      1388,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_hop_7",
-     "row": 2,
-     "col": 5,
-     "sheet": [
-      568,
-      224,
-      98,
-      100
-     ],
-     "atlas": [
-      796,
-      1388,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_zai_idle_0",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      682,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      1849,
-      2658,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_idle_1",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      794,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      1945,
-      2658,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_idle_2",
-     "row": 3,
-     "col": 0,
-     "sheet": [
-      10,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      1382,
-      2659,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_idle_3",
-     "row": 3,
-     "col": 1,
-     "sheet": [
-      122,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      1478,
-      2659,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_idle_4",
-     "row": 3,
-     "col": 2,
-     "sheet": [
-      234,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      582,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_idle_5",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      346,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      678,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_idle_6",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      458,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      774,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_idle_7",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      570,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      870,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_0",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      682,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      386,
-      2685,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_1",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      794,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      482,
-      2685,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_2",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      10,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      2,
-      2715,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_3",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      122,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      98,
-      2715,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_4",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      234,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      1574,
-      2746,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_5",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      346,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      1670,
-      2746,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_6",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      458,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      1766,
-      2746,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_lookaround_7",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      570,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      1862,
-      2746,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_nod_0",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      682,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      966,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_nod_1",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      794,
-      454,
-      94,
-      86
-     ],
-     "atlas": [
-      1062,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_nod_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      10,
-      562,
-      94,
-      86
-     ],
-     "atlas": [
-      1158,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_nod_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      122,
-      562,
-      94,
-      86
-     ],
-     "atlas": [
-      1254,
-      2684,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_nod_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      234,
-      562,
-      94,
-      86
-     ],
-     "atlas": [
-      194,
-      2685,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_nod_5",
-     "row": 5,
-     "col": 3,
-     "sheet": [
-      346,
-      562,
-      94,
-      86
-     ],
-     "atlas": [
-      290,
-      2685,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_0",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      455,
-      562,
-      100,
-      86
-     ],
-     "atlas": [
-      1699,
-      2482,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_1",
-     "row": 5,
-     "col": 5,
-     "sheet": [
-      567,
-      562,
-      100,
-      86
-     ],
-     "atlas": [
-      1801,
-      2482,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_2",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      679,
-      562,
-      100,
-      86
-     ],
-     "atlas": [
-      1903,
-      2482,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_3",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      791,
-      562,
-      100,
-      86
-     ],
-     "atlas": [
-      655,
-      2508,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_4",
-     "row": 6,
-     "col": 0,
-     "sheet": [
-      7,
-      670,
-      100,
-      86
-     ],
-     "atlas": [
-      757,
-      2508,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_5",
-     "row": 6,
-     "col": 1,
-     "sheet": [
-      119,
-      670,
-      100,
-      86
-     ],
-     "atlas": [
-      859,
-      2508,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_6",
-     "row": 6,
-     "col": 2,
-     "sheet": [
-      231,
-      670,
-      100,
-      86
-     ],
-     "atlas": [
-      961,
-      2508,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_shake_7",
-     "row": 6,
-     "col": 3,
-     "sheet": [
-      343,
-      670,
-      100,
-      86
-     ],
-     "atlas": [
-      1063,
-      2508,
-      100,
-      86
-     ]
-    },
-    {
-     "name": "act_zai_tilt_0",
-     "row": 6,
-     "col": 4,
-     "sheet": [
-      453,
-      668,
-      104,
-      88
-     ],
-     "atlas": [
-      622,
-      2240,
-      104,
-      88
-     ]
-    },
-    {
-     "name": "act_zai_tilt_1",
-     "row": 6,
-     "col": 5,
-     "sheet": [
-      565,
-      668,
-      104,
-      88
-     ],
-     "atlas": [
-      728,
-      2240,
-      104,
-      88
-     ]
-    },
-    {
-     "name": "act_zai_tilt_2",
-     "row": 6,
-     "col": 6,
-     "sheet": [
-      677,
-      668,
-      104,
-      88
-     ],
-     "atlas": [
-      258,
-      2241,
-      104,
-      88
-     ]
-    },
-    {
-     "name": "act_zai_tilt_3",
-     "row": 6,
-     "col": 7,
-     "sheet": [
-      789,
-      668,
-      104,
-      88
-     ],
-     "atlas": [
-      364,
-      2241,
-      104,
-      88
-     ]
-    },
-    {
-     "name": "act_zai_tilt_4",
-     "row": 7,
-     "col": 0,
-     "sheet": [
-      5,
-      776,
-      104,
-      88
-     ],
-     "atlas": [
-      2,
-      2271,
-      104,
-      88
-     ]
-    },
-    {
-     "name": "act_zai_tilt_5",
-     "row": 7,
-     "col": 1,
-     "sheet": [
-      117,
-      776,
-      104,
-      88
-     ],
-     "atlas": [
-      108,
-      2271,
-      104,
-      88
-     ]
-    }
-   ],
-   "actions": {
-    "alert": [
-     "act_zai_alert_0",
-     "act_zai_alert_1",
-     "act_zai_alert_2",
-     "act_zai_alert_3",
-     "act_zai_alert_4",
-     "act_zai_alert_5"
-    ],
-    "doze": [
-     "act_zai_doze_0",
-     "act_zai_doze_1",
-     "act_zai_doze_2",
-     "act_zai_doze_3",
-     "act_zai_doze_4",
-     "act_zai_doze_5",
-     "act_zai_doze_6",
-     "act_zai_doze_7"
-    ],
-    "hop": [
-     "act_zai_hop_0",
-     "act_zai_hop_1",
-     "act_zai_hop_2",
-     "act_zai_hop_3",
-     "act_zai_hop_4",
-     "act_zai_hop_5",
-     "act_zai_hop_6",
-     "act_zai_hop_7"
-    ],
-    "idle": [
-     "act_zai_idle_0",
-     "act_zai_idle_1",
-     "act_zai_idle_2",
-     "act_zai_idle_3",
-     "act_zai_idle_4",
-     "act_zai_idle_5",
-     "act_zai_idle_6",
-     "act_zai_idle_7"
-    ],
-    "lookaround": [
-     "act_zai_lookaround_0",
-     "act_zai_lookaround_1",
-     "act_zai_lookaround_2",
-     "act_zai_lookaround_3",
-     "act_zai_lookaround_4",
-     "act_zai_lookaround_5",
-     "act_zai_lookaround_6",
-     "act_zai_lookaround_7"
-    ],
-    "nod": [
-     "act_zai_nod_0",
-     "act_zai_nod_1",
-     "act_zai_nod_2",
-     "act_zai_nod_3",
-     "act_zai_nod_4",
-     "act_zai_nod_5"
-    ],
-    "shake": [
-     "act_zai_shake_0",
-     "act_zai_shake_1",
-     "act_zai_shake_2",
-     "act_zai_shake_3",
-     "act_zai_shake_4",
-     "act_zai_shake_5",
-     "act_zai_shake_6",
-     "act_zai_shake_7"
-    ],
-    "tilt": [
-     "act_zai_tilt_0",
-     "act_zai_tilt_1",
-     "act_zai_tilt_2",
-     "act_zai_tilt_3",
-     "act_zai_tilt_4",
-     "act_zai_tilt_5"
+    "wave": [
+     "act_bigfish_wave_0",
+     "act_bigfish_wave_1",
+     "act_bigfish_wave_2",
+     "act_bigfish_wave_3",
+     "act_bigfish_wave_4",
+     "act_bigfish_wave_5",
+     "act_bigfish_wave_6",
+     "act_bigfish_wave_7"
     ]
    }
   },
@@ -9956,7 +8358,7 @@
     96
    ],
    "cols": 8,
-   "rows": 7,
+   "rows": 5,
    "pad": 2,
    "margin": 2,
    "frames": [
@@ -10369,420 +8771,148 @@
      ]
     },
     {
-     "name": "walk_kimi_0",
+     "name": "walk_bigfish_0",
      "row": 3,
      "col": 0,
      "sheet": [
-      8,
-      308,
-      86,
-      84
+      6,
+      304,
+      90,
+      88
      ],
      "atlas": [
-      683,
-      512,
-      86,
-      84
+      918,
+      3128,
+      90,
+      88
      ]
     },
     {
-     "name": "walk_kimi_1",
+     "name": "walk_bigfish_1",
      "row": 3,
      "col": 1,
      "sheet": [
-      108,
-      308,
-      86,
-      84
+      106,
+      304,
+      90,
+      88
      ],
      "atlas": [
-      771,
-      512,
-      86,
-      84
+      1010,
+      3128,
+      90,
+      88
      ]
     },
     {
-     "name": "walk_kimi_2",
+     "name": "walk_bigfish_2",
      "row": 3,
      "col": 2,
      "sheet": [
-      208,
-      308,
-      86,
-      84
+      206,
+      304,
+      90,
+      88
      ],
      "atlas": [
-      859,
-      512,
-      86,
-      84
+      1102,
+      3128,
+      90,
+      88
      ]
     },
     {
-     "name": "walk_kimi_3",
+     "name": "walk_bigfish_3",
      "row": 3,
      "col": 3,
      "sheet": [
-      308,
-      308,
-      86,
-      84
+      306,
+      304,
+      90,
+      88
      ],
      "atlas": [
-      2,
-      598,
-      86,
-      84
+      1194,
+      3128,
+      90,
+      88
      ]
     },
     {
-     "name": "walk_kimi_4",
+     "name": "walk_bigfish_4",
      "row": 3,
      "col": 4,
      "sheet": [
-      408,
-      308,
-      86,
-      84
+      406,
+      304,
+      90,
+      88
      ],
      "atlas": [
+      1286,
+      3128,
       90,
-      598,
-      86,
-      84
+      88
      ]
     },
     {
-     "name": "walk_kimi_5",
+     "name": "walk_bigfish_5",
      "row": 3,
      "col": 5,
      "sheet": [
-      508,
-      308,
-      86,
-      84
+      506,
+      304,
+      90,
+      88
      ],
      "atlas": [
-      178,
-      598,
-      86,
-      84
+      1378,
+      3128,
+      90,
+      88
      ]
     },
     {
-     "name": "walk_kimi_6",
+     "name": "walk_bigfish_6",
      "row": 3,
      "col": 6,
      "sheet": [
-      608,
-      308,
-      86,
-      84
+      606,
+      304,
+      90,
+      88
      ],
      "atlas": [
-      266,
-      598,
-      86,
-      84
+      1470,
+      3128,
+      90,
+      88
      ]
     },
     {
-     "name": "walk_kimi_7",
+     "name": "walk_bigfish_7",
      "row": 3,
      "col": 7,
      "sheet": [
-      708,
-      308,
-      86,
-      84
-     ],
-     "atlas": [
-      354,
-      598,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_0",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      8,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
-      178,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_1",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      108,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
-      266,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_2",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      208,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
-      354,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_3",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      308,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
-      442,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_4",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      408,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
-      530,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_5",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      508,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
-      618,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_6",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      608,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
       706,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_qwen_7",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      708,
-      406,
-      86,
-      84
-     ],
-     "atlas": [
-      794,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_0",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      8,
-      504,
-      86,
-      84
-     ],
-     "atlas": [
-      882,
-      684,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_1",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      108,
-      504,
-      86,
-      84
-     ],
-     "atlas": [
-      2,
-      770,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_2",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      208,
-      504,
-      86,
-      84
-     ],
-     "atlas": [
+      304,
       90,
-      770,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_3",
-     "row": 5,
-     "col": 3,
-     "sheet": [
-      308,
-      504,
-      86,
-      84
+      88
      ],
      "atlas": [
-      178,
-      770,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_4",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      408,
-      504,
-      86,
-      84
-     ],
-     "atlas": [
-      266,
-      770,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_5",
-     "row": 5,
-     "col": 5,
-     "sheet": [
-      508,
-      504,
-      86,
-      84
-     ],
-     "atlas": [
-      354,
-      770,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_6",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      608,
-      504,
-      86,
-      84
-     ],
-     "atlas": [
-      442,
-      770,
-      86,
-      84
-     ]
-    },
-    {
-     "name": "walk_zai_7",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      708,
-      504,
-      86,
-      84
-     ],
-     "atlas": [
-      530,
-      770,
-      86,
-      84
+      1562,
+      3128,
+      90,
+      88
      ]
     },
     {
      "name": "walk_doubao_big_0",
-     "row": 6,
+     "row": 4,
      "col": 0,
      "sheet": [
       8,
-      602,
+      406,
       86,
       84
      ],
@@ -10795,11 +8925,11 @@
     },
     {
      "name": "walk_doubao_big_1",
-     "row": 6,
+     "row": 4,
      "col": 1,
      "sheet": [
       108,
-      602,
+      406,
       86,
       84
      ],
@@ -10812,11 +8942,11 @@
     },
     {
      "name": "walk_doubao_big_2",
-     "row": 6,
+     "row": 4,
      "col": 2,
      "sheet": [
       208,
-      602,
+      406,
       86,
       84
      ],
@@ -10829,11 +8959,11 @@
     },
     {
      "name": "walk_doubao_big_3",
-     "row": 6,
+     "row": 4,
      "col": 3,
      "sheet": [
       308,
-      602,
+      406,
       86,
       84
      ],
@@ -10846,11 +8976,11 @@
     },
     {
      "name": "walk_doubao_big_4",
-     "row": 6,
+     "row": 4,
      "col": 4,
      "sheet": [
       408,
-      602,
+      406,
       86,
       84
      ],
@@ -10863,11 +8993,11 @@
     },
     {
      "name": "walk_doubao_big_5",
-     "row": 6,
+     "row": 4,
      "col": 5,
      "sheet": [
       508,
-      602,
+      406,
       86,
       84
      ],
@@ -10880,11 +9010,11 @@
     },
     {
      "name": "walk_doubao_big_6",
-     "row": 6,
+     "row": 4,
      "col": 6,
      "sheet": [
       608,
-      602,
+      406,
       86,
       84
      ],
@@ -10897,11 +9027,11 @@
     },
     {
      "name": "walk_doubao_big_7",
-     "row": 6,
+     "row": 4,
      "col": 7,
      "sheet": [
       708,
-      602,
+      406,
       86,
       84
      ],
@@ -10925,11 +9055,28 @@
    "margin": 2,
    "frames": [
     {
-     "name": "p_claude_dizzy",
+     "name": "p_bigfish",
      "row": 0,
      "col": 0,
      "sheet": [
       5,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      852,
+      3128,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_claude_dizzy",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      77,
       8,
       64,
       64
@@ -10944,9 +9091,9 @@
     {
      "name": "p_claude_neutral",
      "row": 0,
-     "col": 1,
+     "col": 2,
      "sheet": [
-      77,
+      149,
       8,
       64,
       64
@@ -10961,9 +9108,9 @@
     {
      "name": "p_claude_petri",
      "row": 0,
-     "col": 2,
+     "col": 3,
      "sheet": [
-      149,
+      221,
       8,
       64,
       64
@@ -10978,9 +9125,9 @@
     {
      "name": "p_doubao_blink",
      "row": 0,
-     "col": 3,
+     "col": 4,
      "sheet": [
-      221,
+      293,
       8,
       64,
       64
@@ -10995,9 +9142,9 @@
     {
      "name": "p_doubao_neutral",
      "row": 0,
-     "col": 4,
+     "col": 5,
      "sheet": [
-      293,
+      365,
       8,
       64,
       64
@@ -11012,9 +9159,9 @@
     {
      "name": "p_gemini",
      "row": 0,
-     "col": 5,
+     "col": 6,
      "sheet": [
-      365,
+      437,
       8,
       64,
       64
@@ -11029,9 +9176,9 @@
     {
      "name": "p_gpt_haughty",
      "row": 0,
-     "col": 6,
+     "col": 7,
      "sheet": [
-      437,
+      509,
       8,
       64,
       64
@@ -11046,9 +9193,9 @@
     {
      "name": "p_gpt_neutral",
      "row": 0,
-     "col": 7,
+     "col": 8,
      "sheet": [
-      509,
+      581,
       8,
       64,
       64
@@ -11063,9 +9210,9 @@
     {
      "name": "p_gpt_rage",
      "row": 0,
-     "col": 8,
+     "col": 9,
      "sheet": [
-      581,
+      653,
       8,
       64,
       64
@@ -11078,45 +9225,11 @@
      ]
     },
     {
-     "name": "p_kimi",
-     "row": 0,
-     "col": 9,
-     "sheet": [
-      653,
-      8,
-      64,
-      64
-     ],
-     "atlas": [
-      68,
-      942,
-      64,
-      64
-     ]
-    },
-    {
-     "name": "p_qwen",
+     "name": "p_whale_neutral",
      "row": 1,
      "col": 0,
      "sheet": [
       5,
-      80,
-      64,
-      64
-     ],
-     "atlas": [
-      266,
-      942,
-      64,
-      64
-     ]
-    },
-    {
-     "name": "p_whale_neutral",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      77,
       80,
       64,
       64
@@ -11131,9 +9244,9 @@
     {
      "name": "p_whale_shout",
      "row": 1,
-     "col": 2,
+     "col": 1,
      "sheet": [
-      149,
+      77,
       80,
       64,
       64
@@ -11148,9 +9261,9 @@
     {
      "name": "p_whale_think",
      "row": 1,
-     "col": 3,
+     "col": 2,
      "sheet": [
-      221,
+      149,
       80,
       64,
       64
@@ -11158,23 +9271,6 @@
      "atlas": [
       486,
       856,
-      64,
-      64
-     ]
-    },
-    {
-     "name": "p_zai",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      293,
-      80,
-      64,
-      64
-     ],
-     "atlas": [
-      200,
-      942,
       64,
       64
      ]
@@ -11192,11 +9288,147 @@
    "margin": 2,
    "frames": [
     {
-     "name": "claude_front_0",
+     "name": "bigfish_big_blink",
      "row": 0,
      "col": 0,
      "sheet": [
-      31,
+      8,
+      36,
+      131,
+      148
+     ],
+     "atlas": [
+      454,
+      3128,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_big_idle",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      153,
+      36,
+      131,
+      148
+     ],
+     "atlas": [
+      321,
+      3128,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_big_point",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      298,
+      36,
+      130,
+      148
+     ],
+     "atlas": [
+      720,
+      3128,
+      130,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_big_wave",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      443,
+      36,
+      131,
+      148
+     ],
+     "atlas": [
+      587,
+      3128,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_blink",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      614,
+      96,
+      78,
+      88
+     ],
+     "atlas": [
+      82,
+      3128,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "bigfish_idle",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      759,
+      96,
+      78,
+      88
+     ],
+     "atlas": [
+      2,
+      3128,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "bigfish_point",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      905,
+      96,
+      77,
+      88
+     ],
+     "atlas": [
+      242,
+      3128,
+      77,
+      88
+     ]
+    },
+    {
+     "name": "bigfish_wave",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      1049,
+      96,
+      78,
+      88
+     ],
+     "atlas": [
+      162,
+      3128,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "claude_front_0",
+     "row": 0,
+     "col": 8,
+     "sheet": [
+      1191,
       94,
       85,
       90
@@ -11211,9 +9443,9 @@
     {
      "name": "claude_front_1",
      "row": 0,
-     "col": 1,
+     "col": 9,
      "sheet": [
-      175,
+      1335,
       94,
       86,
       90
@@ -11227,11 +9459,11 @@
     },
     {
      "name": "claude_side_0",
-     "row": 0,
-     "col": 2,
+     "row": 1,
+     "col": 0,
      "sheet": [
-      332,
-      94,
+      42,
+      278,
       62,
       90
      ],
@@ -11244,11 +9476,11 @@
     },
     {
      "name": "claude_side_1",
-     "row": 0,
-     "col": 3,
+     "row": 1,
+     "col": 1,
      "sheet": [
-      477,
-      94,
+      187,
+      278,
       62,
       90
      ],
@@ -11261,11 +9493,11 @@
     },
     {
      "name": "doubao_cage_0",
-     "row": 0,
-     "col": 4,
+     "row": 1,
+     "col": 2,
      "sheet": [
-      636,
-      100,
+      346,
+      284,
       35,
       84
      ],
@@ -11278,11 +9510,11 @@
     },
     {
      "name": "doubao_cage_1",
-     "row": 0,
-     "col": 5,
+     "row": 1,
+     "col": 3,
      "sheet": [
-      781,
-      100,
+      491,
+      284,
       35,
       84
      ],
@@ -11295,11 +9527,11 @@
     },
     {
      "name": "gemini_front_0",
-     "row": 0,
-     "col": 6,
+     "row": 1,
+     "col": 4,
      "sheet": [
-      899,
-      100,
+      609,
+      284,
       88,
       84
      ],
@@ -11312,11 +9544,11 @@
     },
     {
      "name": "gemini_front_1",
-     "row": 0,
-     "col": 7,
+     "row": 1,
+     "col": 5,
      "sheet": [
-      1044,
-      100,
+      754,
+      284,
       88,
       84
      ],
@@ -11329,11 +9561,11 @@
     },
     {
      "name": "gemini_side_0",
-     "row": 0,
-     "col": 8,
+     "row": 1,
+     "col": 6,
      "sheet": [
-      1203,
-      100,
+      913,
+      284,
       61,
       84
      ],
@@ -11346,11 +9578,11 @@
     },
     {
      "name": "gemini_side_1",
-     "row": 0,
-     "col": 9,
+     "row": 1,
+     "col": 7,
      "sheet": [
-      1350,
-      100,
+      1060,
+      284,
       56,
       84
      ],
@@ -11364,9 +9596,9 @@
     {
      "name": "gpt_boss_blink",
      "row": 1,
-     "col": 0,
+     "col": 8,
      "sheet": [
-      7,
+      1167,
       192,
       132,
       176
@@ -11381,9 +9613,9 @@
     {
      "name": "gpt_boss_cast0",
      "row": 1,
-     "col": 1,
+     "col": 9,
      "sheet": [
-      150,
+      1310,
       192,
       137,
       176
@@ -11397,11 +9629,11 @@
     },
     {
      "name": "gpt_boss_cast1",
-     "row": 1,
-     "col": 2,
+     "row": 2,
+     "col": 0,
      "sheet": [
-      300,
-      192,
+      10,
+      376,
       127,
       176
      ],
@@ -11414,11 +9646,11 @@
     },
     {
      "name": "gpt_boss_idle",
-     "row": 1,
-     "col": 3,
+     "row": 2,
+     "col": 1,
      "sheet": [
-      442,
-      192,
+      152,
+      376,
       132,
       176
      ],
@@ -11431,11 +9663,11 @@
     },
     {
      "name": "gpt_boss_rage",
-     "row": 1,
-     "col": 4,
+     "row": 2,
+     "col": 2,
      "sheet": [
-      587,
-      192,
+      297,
+      376,
       132,
       176
      ],
@@ -11448,11 +9680,11 @@
     },
     {
      "name": "gpt_fly_0",
-     "row": 1,
-     "col": 5,
+     "row": 2,
+     "col": 3,
      "sheet": [
-      764,
-      272,
+      474,
+      456,
       69,
       96
      ],
@@ -11465,11 +9697,11 @@
     },
     {
      "name": "gpt_fly_1",
-     "row": 1,
-     "col": 6,
+     "row": 2,
+     "col": 4,
      "sheet": [
-      911,
-      272,
+      621,
+      456,
       64,
       96
      ],
@@ -11478,142 +9710,6 @@
       180,
       64,
       96
-     ]
-    },
-    {
-     "name": "kimi_front_0",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      1063,
-      284,
-      51,
-      84
-     ],
-     "atlas": [
-      628,
-      422,
-      51,
-      84
-     ]
-    },
-    {
-     "name": "kimi_front_1",
-     "row": 1,
-     "col": 8,
-     "sheet": [
-      1208,
-      284,
-      51,
-      84
-     ],
-     "atlas": [
-      681,
-      422,
-      51,
-      84
-     ]
-    },
-    {
-     "name": "kimi_side_0",
-     "row": 1,
-     "col": 9,
-     "sheet": [
-      1351,
-      284,
-      54,
-      84
-     ],
-     "atlas": [
-      734,
-      422,
-      54,
-      84
-     ]
-    },
-    {
-     "name": "kimi_side_1",
-     "row": 2,
-     "col": 0,
-     "sheet": [
-      46,
-      468,
-      54,
-      84
-     ],
-     "atlas": [
-      790,
-      422,
-      54,
-      84
-     ]
-    },
-    {
-     "name": "qwen_front_0",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      196,
-      468,
-      45,
-      84
-     ],
-     "atlas": [
-      506,
-      512,
-      45,
-      84
-     ]
-    },
-    {
-     "name": "qwen_front_1",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      341,
-      468,
-      45,
-      84
-     ],
-     "atlas": [
-      553,
-      512,
-      45,
-      84
-     ]
-    },
-    {
-     "name": "qwen_side_0",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      489,
-      468,
-      39,
-      84
-     ],
-     "atlas": [
-      600,
-      512,
-      39,
-      84
-     ]
-    },
-    {
-     "name": "qwen_side_1",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      633,
-      468,
-      40,
-      84
-     ],
-     "atlas": [
-      641,
-      512,
-      40,
-      84
      ]
     },
     {
@@ -11750,74 +9846,6 @@
       330,
       78,
       88
-     ]
-    },
-    {
-     "name": "zai_front_0",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      464,
-      652,
-      88,
-      84
-     ],
-     "atlas": [
-      213,
-      512,
-      88,
-      84
-     ]
-    },
-    {
-     "name": "zai_front_1",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      609,
-      652,
-      88,
-      84
-     ],
-     "atlas": [
-      303,
-      512,
-      88,
-      84
-     ]
-    },
-    {
-     "name": "zai_side_0",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      769,
-      652,
-      59,
-      84
-     ],
-     "atlas": [
-      393,
-      512,
-      59,
-      84
-     ]
-    },
-    {
-     "name": "zai_side_1",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      918,
-      652,
-      50,
-      84
-     ],
-     "atlas": [
-      454,
-      512,
-      50,
-      84
      ]
     }
    ]
