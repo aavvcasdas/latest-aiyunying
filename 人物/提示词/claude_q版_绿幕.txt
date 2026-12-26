@@ -43,26 +43,13 @@ Claude 娘（Anthropic） · Q 版绿幕提示词（奶油白×橘×黑，向日
 
 【画风】日系插画质感 Q 版，线条干净；奶油白为主、橘与黑点缀；不要文字、水印、logo、不要多人、不要三视图拼图。
 
-=== 2026-12-25 行走提示词与方法存档（walk1 八帧逐张生成）===
+=== 原版人物提示词与三视图存档（2026-12-25 补齐）===
 
-现行 walk_claude_0-7 即本轮八帧（全队行走姿势的参考源头）；方法与修正记录见
-通用模板/cast/source/claude_redraw_refs/README.md 中 claude_walk_sheet_clean.png 一行，
-本节存复现模板（按 walk1 方法整理；当轮逐字原文未留档，以方法与成图为准）。
-
-方法：以 claude_side_clean.png（朝右侧面母版）为身份锚，8 帧逐张单独 img2img 生成
-（/tmp/bigfish_gen/walk1/claude_f0.png–claude_f7.png），process.py 去底后对齐拼 4×2 行走表；
-修正记录：f1/f3 鞋色统一（深色鞋手工改色）、f7 与 f3 同相位复用（原 f7 相位错）、
-f4 相位修正。builder 从行走表切帧、头带质心锚定（build_claude_sprites.py），画布 92×90。
-
-复现模板（逐帧替换相位句；相位定义全队共用，英文相位句原文见 bigfish 提示词文件）：
-Chibi pixel-art style full-body side-view walking girl on a plain solid bright magenta
-background, facing right. Copy this walking phase: <相位句>. Same girl as reference 1
-(long orange wavy hair falling below the knees, sunflower hair ornament with black-and-white
-striped ribbon and gold diamond pendant, half-lidded amber eyes, white-orange-black layered
-dress with gold star buttons and small brown book bag at the waist, white socks and round-toe
-shoes). Head, face, hair, outfit and proportions identical to reference 1. Flat vivid colors,
-clean outlines, full body in frame with margin on all sides, no text, no other characters.
-相位：帧0/4 contact 近腿前；帧2/6 contact 远腿前（手臂反摆）；帧1/3/5/7 passing
-（承重脚在胯下、另一腿屈膝摆过身下；帧7 与帧3 同相位）。
-
-状态：本行走为全队验收标准（头部位置恒定、无 bob），后续角色行走均按此逐帧复刻。
+- 原版人物提示词（生成原版 Q 版人物时用的整段提示词）：
+  存于本文件「提示词（整段复制，旧版存档）」节全文，骨架见同目录 00_通用规则.txt；
+  口径为照 ZipZipPipe 官方正面设定图逐项描述、纯文字生成（设定图源见本文件首节）。
+- 三视图（2026-12-24 重画依据，用户提供）：
+  `通用模板/cast/source/claude_redraw_refs/claude_3view_ref.png`（512×384，SHA256 `a8186ee98ee0ac8544803ae32cc4addb21d9bfaa8ce772e24c561ce509bb5c5a`）；
+  重画母版均以此为参考图生成或由其衍生母版编辑，方法与各母版哈希见
+  `通用模板/cast/source/claude_redraw_refs/README.md`。
+- 用户提示词（描述该三视图的原文）：存于本文件「用户原始提示词（整段存档）」节。
