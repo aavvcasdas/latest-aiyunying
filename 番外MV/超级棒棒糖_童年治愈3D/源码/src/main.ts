@@ -29,9 +29,22 @@ audio.preload = 'auto';
   window.__mv = { duration: SONG.duration, shots: SHOTS.length, ready: () => eng.ready, render: (t, _clean, w = 1280, h = Math.round((w * 9) / 16)) => eng.snapshot(t, w, h, 0.94) };
   window.__seek = (t) => { audio.currentTime = t; eng.render(t); };
   let playing = false;
-  const show = (t: number) => { seek.value = String(t); info.textContent = `${t.toFixed(2)} 秒 · ${SHOTS[eng.lastShot].id} ${SHOTS[eng.lastShot].title}`; };
-  btn.onclick = async () => { if (playing) { audio.pause(); playing = false; btn.textContent = '播放'; } else { await audio.play(); playing = true; btn.textContent = '暂停'; } };
-  seek.oninput = () => { const t = Number(seek.value); audio.currentTime = t; eng.render(t); show(t); };
+  // 音源缺失（public/mv 里还没放 wav）时 audio.play() 会直接 reject，播放键点了没反应、画面停在开场黑场。
+  // 兜底：播不了声音就用 performance 时钟推进画面，按钮与进度条照常工作。
+  let useAudio = false, curT = 0, virtBase = 0, virtStamp = 0;
+  const show = (t: number) => { curT = t; seek.value = String(t); info.textContent = `${t.toFixed(2)} 秒 · ${SHOTS[eng.lastShot].id} ${SHOTS[eng.lastShot].title}`; };
+  btn.onclick = async () => {
+    if (playing) {
+      if (useAudio) audio.pause(); else virtBase = curT;
+      playing = false; btn.textContent = '播放';
+    } else {
+      useAudio = false;
+      try { await audio.play(); useAudio = Number.isFinite(audio.duration) && audio.duration > 0; } catch { useAudio = false; }
+      if (!useAudio) { virtBase = curT; virtStamp = performance.now(); }
+      playing = true; btn.textContent = '暂停';
+    }
+  };
+  seek.oninput = () => { const t = Number(seek.value); try { audio.currentTime = t; } catch { /* 无音源时忽略 */ } virtBase = t; virtStamp = performance.now(); eng.render(t); show(t); };
   window.addEventListener('keydown', (e) => { if (e.code === 'Space') { e.preventDefault(); btn.click(); } });
   audio.onended = () => { playing = false; btn.textContent = '播放'; };
   const loop = () => { if (playing) { const t = audio.currentTime; eng.render(t); show(t); } requestAnimationFrame(loop); };
