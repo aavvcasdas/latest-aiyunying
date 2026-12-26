@@ -1,3 +1,12 @@
+/* 模板字体站酷快乐体：随预览台 CSS 一起声明，开页即加载（不再等合成挂载后 JS 才 FontFace 加载）——
+   没有系统 CJK 字体的机器（沙盒/海外/无头）上，界面文字不再是豆腐块，与画布上的字形同一套。 */
+@font-face {
+  font-family: "ZCOOL KuaiLe";
+  src: url("../../engine/assets/fonts/ZCOOLKuaiLe-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 :root { color-scheme: dark; --bg: #14101f; --panel: #1f1930; --line: #3a3154; --text: #efeaf7; --dim: #a79fbd; --gold: #ffd166; --hot: #ff8fa3; }
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; margin: 0; }
@@ -26,10 +35,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .ctrl button { padding: 3px 10px; border-radius: 6px; border: 1px solid var(--line); background: #2c2444; }
 .side { border-left: 1px solid var(--line); background: var(--panel); overflow: auto; min-height: 0; }
 .side h3 { position: sticky; top: 0; margin: 0; padding: 10px 14px; font-size: 13px; background: var(--panel); border-bottom: 1px solid var(--line); color: var(--dim); letter-spacing: 1px; }
-.shot { display: grid; grid-template-columns: 56px 1fr; gap: 2px 8px; width: 100%; text-align: left; padding: 8px 14px; border: 0; border-bottom: 1px solid #2a2340; background: transparent; }
+.shot { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; width: 100%; text-align: left; padding: 8px 14px; border: 0; border-bottom: 1px solid #2a2340; background: transparent; }
 .shot:hover { background: #2a2340; }
 .shot.on { background: #33294f; box-shadow: inset 3px 0 0 var(--gold); }
-.shot b { color: var(--gold); font-variant-numeric: tabular-nums; }
+.shot b { color: var(--gold); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .shot i { grid-column: 2; font-style: normal; color: var(--dim); font-size: 12px; }
 .shot em { grid-column: 2; font-style: normal; color: #cdbfff; font-size: 12px; }
 .err { margin: 40px auto; max-width: 720px; padding: 20px; border: 1px solid var(--hot); border-radius: 10px; color: var(--hot); white-space: pre-wrap; }
