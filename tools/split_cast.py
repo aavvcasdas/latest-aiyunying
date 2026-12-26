@@ -101,7 +101,7 @@ def main():
         if os.path.isdir(p_sub) and sub != 'q版':
             shutil.rmtree(p_sub)
         # q版 还含 Grok、笨鱼等独立静态图及来源文件，只覆盖下方重建的图集角色。
-        # 注意：whale/gpt/claude/gemini/本鲸扮小克 五表已按补丁高清帧重生成（格子坐标不变），重跑本脚本会把它们覆盖回旧图裁图；要恢复高清版面再跑 node tools/rebuild_qban_hd.mjs。
+        # 注意：whale/gpt/claude/gemini/本鲸扮小克 五表已改为素材包动作表(人物/<角色>/动作表.png)原样替换，是姿势表不是 act 序列格，index 对应条目已按姿势矩形重做。重跑本脚本会把五表覆盖回旧图集裁图并重建整个 index（含本段），不要随便跑。
         os.makedirs(p_sub, exist_ok=True)
     for f in ('atlas.png', 'index.json'):
         p_f = os.path.join(out, f)

@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// 把 人物/q版/<角色>.png 按补丁高清图集重新生成：版面尺寸与每格坐标（人物/index.json）不变，
-// 格子内容换成 hd-characters 的 drawFrame 高清帧；图集里没有的帧（如豆包）从母版图集裁旧格兜底。
-// Grok / 笨鱼是 q版 目录里的独立静态图，与图集无关，不动；split_cast.py 重跑会把五张表覆盖回旧裁图，
-// 要恢复高清版面再跑本工具：node tools/rebuild_qban_hd.mjs
+// 【已停用，勿直接跑】原本把 人物/q版/<角色>.png 按补丁高清帧同尺寸重画；五张表现已改为素材包动作表
+// （人物/<角色>/动作表.png）字节原样替换（姿势表布局、index 条目已按姿势矩形重做）。本工具只认旧
+// 人物/index.json 的 act_* 序列格，入口处有守卫会直接拒绝并退出，不会覆盖动作表。留作历史工具。
+// Grok / 笨鱼是 q版 目录里的独立静态图，与图集无关，不动。
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -72,6 +72,7 @@ const result = await page.evaluate(async (baseUrl) => {
   for (const rel of SHEETS) {
     const lay = index.sheets[rel];
     if (!lay) throw new Error('index 缺版面 ' + rel);
+    if (!lay.frames?.[0]?.name?.startsWith('act_')) throw new Error(rel + ' 已是素材包动作表(姿势格)，本工具只处理旧 act 序列格，拒绝覆盖');
     const oldImg = await loadImg('/人物/' + rel);
     const cv = document.createElement('canvas');
     cv.width = oldImg.naturalWidth; cv.height = oldImg.naturalHeight;

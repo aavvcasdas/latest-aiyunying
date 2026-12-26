@@ -8,4177 +8,777 @@
  "sheets": {
   "q版/whale.png": {
    "cell": [
-    100,
-    110
+    399,
+    512
    ],
-   "cols": 8,
-   "rows": 12,
-   "pad": 2,
-   "margin": 2,
+   "cols": 6,
+   "rows": 3,
+   "pad": 0,
+   "margin": 0,
+   "note": "素材包动作表原样替换：人物/whale_本鲸/动作表.png 字节拷贝，未缩放未压缩；姿势矩形与锚点同源见 人物/whale_本鲸/动作表.json。",
    "frames": [
     {
-     "name": "act_whale_bow_0",
+     "name": "whale_idle",
      "row": 0,
      "col": 0,
      "sheet": [
-      10,
-      22,
-      84,
-      90
+      61,
+      28,
+      306,
+      475
      ],
-     "atlas": [
-      1072,
-      2147,
-      84,
-      90
+     "anchor": [
+      148.02,
+      473
      ]
     },
     {
-     "name": "act_whale_bow_1",
+     "name": "whale_blink",
      "row": 0,
      "col": 1,
      "sheet": [
-      112,
-      22,
-      84,
-      90
+      460,
+      28,
+      306,
+      475
      ],
-     "atlas": [
-      1158,
-      2147,
-      84,
-      90
+     "anchor": [
+      148.02,
+      473
      ]
     },
     {
-     "name": "act_whale_bow_2",
+     "name": "whale_wave",
      "row": 0,
      "col": 2,
      "sheet": [
-      214,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      1244,
-      2147,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_bow_3",
-     "row": 0,
-     "col": 3,
-     "sheet": [
-      316,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      1330,
-      2147,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_bow_4",
-     "row": 0,
-     "col": 4,
-     "sheet": [
-      418,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      532,
-      2148,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_bow_5",
-     "row": 0,
-     "col": 5,
-     "sheet": [
-      520,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      618,
-      2148,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_bow_6",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      622,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      704,
-      2148,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_bow_7",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      724,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      790,
-      2148,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_0",
-     "row": 1,
-     "col": 0,
-     "sheet": [
-      10,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      274,
-      2057,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_1",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      112,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      360,
-      2057,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_2",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      214,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      446,
-      2057,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_3",
-     "row": 1,
-     "col": 3,
-     "sheet": [
-      316,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      178,
-      2085,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_4",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      418,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      2,
-      2087,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_5",
-     "row": 1,
-     "col": 5,
-     "sheet": [
-      520,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      88,
-      2087,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_6",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      622,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      1606,
-      2119,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_eat_7",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      724,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      1692,
-      2119,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_hop_0",
-     "row": 2,
-     "col": 0,
-     "sheet": [
-      8,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      296,
-      1212,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_hop_1",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      110,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      386,
-      1212,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_hop_2",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      212,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1898,
-      1246,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_hop_3",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      314,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      476,
-      1282,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_hop_4",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      416,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      566,
-      1282,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_hop_5",
-     "row": 2,
-     "col": 5,
-     "sheet": [
-      518,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      656,
-      1282,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_hop_6",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      620,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      746,
-      1282,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_hop_7",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      722,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      836,
-      1282,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_whale_idle_0",
-     "row": 3,
-     "col": 0,
-     "sheet": [
-      10,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      1118,
-      2055,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_idle_1",
-     "row": 3,
-     "col": 1,
-     "sheet": [
-      112,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      1204,
-      2055,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_idle_2",
-     "row": 3,
-     "col": 2,
-     "sheet": [
-      214,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      1290,
-      2055,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_idle_3",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      316,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      1376,
-      2055,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_idle_4",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      418,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      556,
-      2056,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_idle_5",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      520,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      642,
-      2056,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_idle_6",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      622,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      728,
-      2056,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_idle_7",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      724,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      814,
-      2056,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_nod_0",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      10,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1778,
-      2119,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_nod_1",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      112,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1864,
-      2119,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_nod_2",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      214,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1950,
-      2119,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_nod_3",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      316,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1462,
-      2146,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_nod_4",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      418,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      900,
-      2147,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_nod_5",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      520,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      986,
-      2147,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_point_0",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      617,
-      470,
-      94,
-      90
-     ],
-     "atlas": [
-      1520,
-      1962,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_point_1",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      719,
-      470,
-      94,
-      90
-     ],
-     "atlas": [
-      950,
-      1963,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_point_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      5,
-      582,
-      94,
-      90
-     ],
-     "atlas": [
-      1046,
-      1963,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_point_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      107,
-      582,
-      94,
-      90
-     ],
-     "atlas": [
-      1142,
-      1963,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_point_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      209,
-      582,
-      94,
-      90
-     ],
-     "atlas": [
-      1238,
-      1963,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_point_5",
-     "row": 5,
-     "col": 3,
-     "sheet": [
-      311,
-      582,
-      94,
-      90
-     ],
-     "atlas": [
-      1334,
-      1963,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_sad_0",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      417,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      1430,
-      1963,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_sad_1",
-     "row": 5,
-     "col": 5,
-     "sheet": [
-      519,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      2,
-      1995,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_sad_2",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      621,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      90,
-      1995,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_sad_3",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      723,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      1616,
-      2027,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_sad_4",
-     "row": 6,
-     "col": 0,
-     "sheet": [
-      9,
-      694,
-      86,
-      90
-     ],
-     "atlas": [
-      1704,
-      2027,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_sad_5",
-     "row": 6,
-     "col": 1,
-     "sheet": [
-      111,
-      694,
-      86,
-      90
-     ],
-     "atlas": [
-      1792,
-      2027,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shake_0",
-     "row": 6,
-     "col": 2,
-     "sheet": [
-      211,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      574,
-      1964,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shake_1",
-     "row": 6,
-     "col": 3,
-     "sheet": [
+      855,
+      30,
       313,
-      694,
-      90,
-      90
+      473
      ],
-     "atlas": [
-      666,
-      1964,
-      90,
-      90
+     "anchor": [
+      152.01,
+      471
      ]
     },
     {
-     "name": "act_whale_shake_2",
-     "row": 6,
-     "col": 4,
-     "sheet": [
-      415,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      758,
-      1964,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shake_3",
-     "row": 6,
-     "col": 5,
-     "sheet": [
-      517,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      850,
-      1964,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shake_4",
-     "row": 6,
-     "col": 6,
-     "sheet": [
-      619,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      280,
-      1965,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shake_5",
-     "row": 6,
-     "col": 7,
-     "sheet": [
-      721,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      372,
-      1965,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shake_6",
-     "row": 7,
-     "col": 0,
-     "sheet": [
-      7,
-      806,
-      90,
-      90
-     ],
-     "atlas": [
-      464,
-      1965,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shake_7",
-     "row": 7,
-     "col": 1,
-     "sheet": [
-      109,
-      806,
-      90,
-      90
-     ],
-     "atlas": [
-      182,
-      1993,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shiver_0",
-     "row": 7,
-     "col": 2,
-     "sheet": [
-      213,
-      806,
-      86,
-      90
-     ],
-     "atlas": [
-      1880,
-      2027,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_shiver_1",
-     "row": 7,
+     "name": "whale_offer",
+     "row": 0,
      "col": 3,
      "sheet": [
-      315,
-      806,
-      86,
-      90
+      1263,
+      28,
+      307,
+      475
      ],
-     "atlas": [
-      1518,
-      2054,
-      86,
-      90
+     "anchor": [
+      142.51,
+      473
      ]
     },
     {
-     "name": "act_whale_shiver_2",
-     "row": 7,
+     "name": "whale_eat",
+     "row": 0,
      "col": 4,
      "sheet": [
-      417,
-      806,
-      86,
-      90
+      1656,
+      25,
+      308,
+      478
      ],
-     "atlas": [
-      942,
-      2055,
-      86,
-      90
+     "anchor": [
+      149.02,
+      476
      ]
     },
     {
-     "name": "act_whale_shiver_3",
-     "row": 7,
+     "name": "whale_jump",
+     "row": 0,
      "col": 5,
      "sheet": [
-      519,
-      806,
-      86,
-      90
+      2048,
+      18,
+      329,
+      427
      ],
-     "atlas": [
-      1030,
-      2055,
-      86,
-      90
+     "anchor": [
+      156,
+      482.98
      ]
     },
     {
-     "name": "act_whale_spin_0",
-     "row": 7,
-     "col": 6,
-     "sheet": [
-      623,
-      806,
-      82,
-      90
-     ],
-     "atlas": [
-      264,
-      2149,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_spin_1",
-     "row": 7,
-     "col": 7,
-     "sheet": [
-      725,
-      806,
-      82,
-      90
-     ],
-     "atlas": [
-      348,
-      2149,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_spin_2",
-     "row": 8,
+     "name": "whale_shock",
+     "row": 1,
      "col": 0,
      "sheet": [
-      11,
-      918,
-      82,
-      90
+      61,
+      523,
+      309,
+      492
      ],
-     "atlas": [
-      432,
-      2149,
-      82,
-      90
+     "anchor": [
+      148,
+      490
      ]
     },
     {
-     "name": "act_whale_spin_3",
-     "row": 8,
+     "name": "whale_cry",
+     "row": 1,
      "col": 1,
      "sheet": [
-      113,
-      918,
-      82,
-      90
+      455,
+      558,
+      310,
+      457
      ],
-     "atlas": [
-      174,
-      2177,
-      82,
-      90
+     "anchor": [
+      152.51,
+      455
      ]
     },
     {
-     "name": "act_whale_spin_4",
-     "row": 8,
+     "name": "whale_walk0",
+     "row": 1,
      "col": 2,
      "sheet": [
-      215,
-      918,
-      82,
-      90
+      812,
+      550,
+      305,
+      465
      ],
-     "atlas": [
-      2,
-      2179,
-      82,
-      90
+     "anchor": [
+      195.49,
+      462.99
      ]
     },
     {
-     "name": "act_whale_spin_5",
-     "row": 8,
+     "name": "whale_walk1",
+     "row": 1,
      "col": 3,
      "sheet": [
+      1232,
+      549,
+      269,
+      466
+     ],
+     "anchor": [
+      174.48,
+      463.99
+     ]
+    },
+    {
+     "name": "whale_walk2",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      1605,
+      548,
+      312,
+      467
+     ],
+     "anchor": [
+      200.5,
+      464.99
+     ]
+    },
+    {
+     "name": "whale_walk3",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      2028,
+      549,
+      271,
+      466
+     ],
+     "anchor": [
+      176.49,
+      463.99
+     ]
+    },
+    {
+     "name": "whale_bow",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      36,
+      1065,
+      342,
+      462
+     ],
+     "anchor": [
+      173.01,
+      459.99
+     ]
+    },
+    {
+     "name": "whale_pout",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      472,
+      1032,
       317,
-      918,
-      82,
-      90
+      495
      ],
-     "atlas": [
-      86,
-      2179,
-      82,
-      90
+     "anchor": [
+      135.53,
+      492.99
      ]
     },
     {
-     "name": "act_whale_spin_6",
-     "row": 8,
-     "col": 4,
-     "sheet": [
-      419,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      1548,
-      2211,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_spin_7",
-     "row": 8,
-     "col": 5,
-     "sheet": [
-      521,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      1632,
-      2211,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_whale_surprise_0",
-     "row": 8,
-     "col": 6,
-     "sheet": [
-      621,
-      910,
-      86,
-      98
-     ],
-     "atlas": [
-      1649,
-      1486,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_whale_surprise_1",
-     "row": 8,
-     "col": 7,
-     "sheet": [
-      723,
-      910,
-      86,
-      98
-     ],
-     "atlas": [
-      1737,
-      1486,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_whale_surprise_2",
-     "row": 9,
-     "col": 0,
-     "sheet": [
-      9,
-      1022,
-      86,
-      98
-     ],
-     "atlas": [
-      379,
-      1490,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_whale_surprise_3",
-     "row": 9,
-     "col": 1,
-     "sheet": [
-      111,
-      1022,
-      86,
-      98
-     ],
-     "atlas": [
-      467,
-      1490,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_whale_surprise_4",
-     "row": 9,
+     "name": "whale_shiver",
+     "row": 2,
      "col": 2,
      "sheet": [
-      213,
-      1022,
-      86,
-      98
+      846,
+      1038,
+      328,
+      489
      ],
-     "atlas": [
-      555,
-      1490,
-      86,
-      98
+     "anchor": [
+      161.49,
+      486.99
      ]
     },
     {
-     "name": "act_whale_surprise_5",
-     "row": 9,
+     "name": "whale_back",
+     "row": 2,
      "col": 3,
      "sheet": [
-      315,
-      1022,
-      86,
-      98
+      1247,
+      1039,
+      319,
+      488
      ],
-     "atlas": [
-      643,
-      1490,
-      86,
-      98
+     "anchor": [
+      159,
+      485.99
      ]
     },
     {
-     "name": "act_whale_sway_0",
-     "row": 9,
+     "name": "whale_wave2",
+     "row": 2,
      "col": 4,
      "sheet": [
-      413,
-      1029,
-      94,
-      91
+      1629,
+      1054,
+      337,
+      473
      ],
-     "atlas": [
-      950,
-      1870,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_sway_1",
-     "row": 9,
-     "col": 5,
-     "sheet": [
-      515,
-      1029,
-      94,
-      91
-     ],
-     "atlas": [
-      1046,
-      1870,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_sway_2",
-     "row": 9,
-     "col": 6,
-     "sheet": [
-      617,
-      1029,
-      94,
-      91
-     ],
-     "atlas": [
-      1142,
-      1870,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_sway_3",
-     "row": 9,
-     "col": 7,
-     "sheet": [
-      719,
-      1029,
-      94,
-      91
-     ],
-     "atlas": [
-      1238,
-      1870,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_sway_4",
-     "row": 10,
-     "col": 0,
-     "sheet": [
-      5,
-      1141,
-      94,
-      91
-     ],
-     "atlas": [
-      1334,
-      1870,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_sway_5",
-     "row": 10,
-     "col": 1,
-     "sheet": [
-      107,
-      1141,
-      94,
-      91
-     ],
-     "atlas": [
-      286,
-      1872,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_sway_6",
-     "row": 10,
-     "col": 2,
-     "sheet": [
-      209,
-      1141,
-      94,
-      91
-     ],
-     "atlas": [
-      382,
-      1872,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_sway_7",
-     "row": 10,
-     "col": 3,
-     "sheet": [
-      311,
-      1141,
-      94,
-      91
-     ],
-     "atlas": [
-      478,
-      1872,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_0",
-     "row": 10,
-     "col": 4,
-     "sheet": [
-      416,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      1430,
-      1870,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_1",
-     "row": 10,
-     "col": 5,
-     "sheet": [
-      518,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      190,
-      1900,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_2",
-     "row": 10,
-     "col": 6,
-     "sheet": [
-      620,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      2,
-      1902,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_3",
-     "row": 10,
-     "col": 7,
-     "sheet": [
-      722,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      92,
-      1902,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_4",
-     "row": 11,
-     "col": 0,
-     "sheet": [
-      8,
-      1253,
-      88,
-      91
-     ],
-     "atlas": [
-      1617,
-      1934,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_5",
-     "row": 11,
-     "col": 1,
-     "sheet": [
-      110,
-      1253,
-      88,
-      91
-     ],
-     "atlas": [
-      1707,
-      1934,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_6",
-     "row": 11,
-     "col": 2,
-     "sheet": [
-      212,
-      1253,
-      88,
-      91
-     ],
-     "atlas": [
-      1797,
-      1934,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_whale_wave_7",
-     "row": 11,
-     "col": 3,
-     "sheet": [
-      314,
-      1253,
-      88,
-      91
-     ],
-     "atlas": [
-      1887,
-      1934,
-      88,
-      91
+     "anchor": [
+      176.03,
+      471
      ]
     }
-   ],
-   "actions": {
-    "bow": [
-     "act_whale_bow_0",
-     "act_whale_bow_1",
-     "act_whale_bow_2",
-     "act_whale_bow_3",
-     "act_whale_bow_4",
-     "act_whale_bow_5",
-     "act_whale_bow_6",
-     "act_whale_bow_7"
-    ],
-    "eat": [
-     "act_whale_eat_0",
-     "act_whale_eat_1",
-     "act_whale_eat_2",
-     "act_whale_eat_3",
-     "act_whale_eat_4",
-     "act_whale_eat_5",
-     "act_whale_eat_6",
-     "act_whale_eat_7"
-    ],
-    "hop": [
-     "act_whale_hop_0",
-     "act_whale_hop_1",
-     "act_whale_hop_2",
-     "act_whale_hop_3",
-     "act_whale_hop_4",
-     "act_whale_hop_5",
-     "act_whale_hop_6",
-     "act_whale_hop_7"
-    ],
-    "idle": [
-     "act_whale_idle_0",
-     "act_whale_idle_1",
-     "act_whale_idle_2",
-     "act_whale_idle_3",
-     "act_whale_idle_4",
-     "act_whale_idle_5",
-     "act_whale_idle_6",
-     "act_whale_idle_7"
-    ],
-    "nod": [
-     "act_whale_nod_0",
-     "act_whale_nod_1",
-     "act_whale_nod_2",
-     "act_whale_nod_3",
-     "act_whale_nod_4",
-     "act_whale_nod_5"
-    ],
-    "point": [
-     "act_whale_point_0",
-     "act_whale_point_1",
-     "act_whale_point_2",
-     "act_whale_point_3",
-     "act_whale_point_4",
-     "act_whale_point_5"
-    ],
-    "sad": [
-     "act_whale_sad_0",
-     "act_whale_sad_1",
-     "act_whale_sad_2",
-     "act_whale_sad_3",
-     "act_whale_sad_4",
-     "act_whale_sad_5"
-    ],
-    "shake": [
-     "act_whale_shake_0",
-     "act_whale_shake_1",
-     "act_whale_shake_2",
-     "act_whale_shake_3",
-     "act_whale_shake_4",
-     "act_whale_shake_5",
-     "act_whale_shake_6",
-     "act_whale_shake_7"
-    ],
-    "shiver": [
-     "act_whale_shiver_0",
-     "act_whale_shiver_1",
-     "act_whale_shiver_2",
-     "act_whale_shiver_3"
-    ],
-    "spin": [
-     "act_whale_spin_0",
-     "act_whale_spin_1",
-     "act_whale_spin_2",
-     "act_whale_spin_3",
-     "act_whale_spin_4",
-     "act_whale_spin_5",
-     "act_whale_spin_6",
-     "act_whale_spin_7"
-    ],
-    "surprise": [
-     "act_whale_surprise_0",
-     "act_whale_surprise_1",
-     "act_whale_surprise_2",
-     "act_whale_surprise_3",
-     "act_whale_surprise_4",
-     "act_whale_surprise_5"
-    ],
-    "sway": [
-     "act_whale_sway_0",
-     "act_whale_sway_1",
-     "act_whale_sway_2",
-     "act_whale_sway_3",
-     "act_whale_sway_4",
-     "act_whale_sway_5",
-     "act_whale_sway_6",
-     "act_whale_sway_7"
-    ],
-    "wave": [
-     "act_whale_wave_0",
-     "act_whale_wave_1",
-     "act_whale_wave_2",
-     "act_whale_wave_3",
-     "act_whale_wave_4",
-     "act_whale_wave_5",
-     "act_whale_wave_6",
-     "act_whale_wave_7"
-    ]
-   }
+   ]
   },
   "q版/gpt.png": {
    "cell": [
-    154,
-    192
+    432,
+    514
    ],
-   "cols": 8,
-   "rows": 8,
-   "pad": 2,
-   "margin": 2,
+   "cols": 6,
+   "rows": 3,
+   "pad": 0,
+   "margin": 0,
+   "note": "素材包动作表原样替换：人物/gpt_龙娘/动作表.png 字节拷贝，未缩放未压缩；姿势矩形与锚点同源见 人物/gpt_龙娘/动作表.json。",
    "frames": [
     {
-     "name": "act_gpt_bow_0",
+     "name": "gpt_idle",
      "row": 0,
      "col": 0,
      "sheet": [
-      10,
-      16,
-      138,
-      178
+      50,
+      47,
+      313,
+      458
      ],
-     "atlas": [
-      778,
-      1102,
-      138,
-      178
+     "anchor": [
+      156.99,
+      456.02
      ]
     },
     {
-     "name": "act_gpt_bow_1",
+     "name": "gpt_blink",
      "row": 0,
      "col": 1,
      "sheet": [
-      166,
-      16,
-      138,
-      178
+      481,
+      46,
+      315,
+      459
      ],
-     "atlas": [
-      918,
-      1102,
-      138,
-      178
+     "anchor": [
+      158.49,
+      457.02
      ]
     },
     {
-     "name": "act_gpt_bow_2",
+     "name": "gpt_cast",
      "row": 0,
      "col": 2,
      "sheet": [
-      322,
-      16,
-      138,
-      178
+      911,
+      45,
+      372,
+      460
      ],
-     "atlas": [
-      1058,
-      1102,
-      138,
-      178
+     "anchor": [
+      159.5,
+      458.02
      ]
     },
     {
-     "name": "act_gpt_bow_3",
+     "name": "gpt_rage",
      "row": 0,
      "col": 3,
      "sheet": [
-      478,
-      16,
-      138,
-      178
+      1314,
+      45,
+      379,
+      460
      ],
-     "atlas": [
-      1198,
-      1102,
-      138,
-      178
+     "anchor": [
+      189.01,
+      458.02
      ]
     },
     {
-     "name": "act_gpt_bow_4",
+     "name": "gpt_shock",
      "row": 0,
      "col": 4,
      "sheet": [
-      634,
-      16,
-      138,
-      178
+      1779,
+      9,
+      323,
+      496
      ],
-     "atlas": [
-      1338,
-      1102,
-      138,
-      178
+     "anchor": [
+      156.01,
+      494.02
      ]
     },
     {
-     "name": "act_gpt_bow_5",
+     "name": "gpt_think",
      "row": 0,
      "col": 5,
      "sheet": [
-      790,
-      16,
-      138,
-      178
+      2207,
+      42,
+      333,
+      463
      ],
-     "atlas": [
-      1478,
-      1102,
-      138,
-      178
+     "anchor": [
+      160.02,
+      461.02
      ]
     },
     {
-     "name": "act_gpt_bow_6",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      946,
-      16,
-      138,
-      178
-     ],
-     "atlas": [
-      1618,
-      1102,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_bow_7",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      1102,
-      16,
-      138,
-      178
-     ],
-     "atlas": [
-      1758,
-      1102,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_cast_0",
+     "name": "gpt_refuse",
      "row": 1,
      "col": 0,
      "sheet": [
-      6,
-      206,
-      145,
-      182
+      24,
+      555,
+      349,
+      464
      ],
-     "atlas": [
-      1854,
-      372,
-      145,
-      182
+     "anchor": [
+      183.5,
+      462.02
      ]
     },
     {
-     "name": "act_gpt_cast_1",
+     "name": "gpt_agree",
      "row": 1,
      "col": 1,
-     "sheet": [
-      162,
-      206,
-      145,
-      182
-     ],
-     "atlas": [
-      1014,
-      374,
-      145,
-      182
-     ]
-    },
-    {
-     "name": "act_gpt_cast_2",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      318,
-      206,
-      145,
-      182
-     ],
-     "atlas": [
-      1161,
-      374,
-      145,
-      182
-     ]
-    },
-    {
-     "name": "act_gpt_cast_3",
-     "row": 1,
-     "col": 3,
      "sheet": [
       474,
-      206,
-      145,
-      182
+      550,
+      330,
+      469
      ],
-     "atlas": [
-      1308,
+     "anchor": [
+      165,
+      467.02
+     ]
+    },
+    {
+     "name": "gpt_fly0",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      914,
+      606,
       374,
-      145,
-      182
+      407
+     ],
+     "anchor": [
+      157.06,
+      410.98
      ]
     },
     {
-     "name": "act_gpt_cast_4",
+     "name": "gpt_fly1",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      1346,
+      647,
+      373,
+      366
+     ],
+     "anchor": [
+      157.07,
+      369.98
+     ]
+    },
+    {
+     "name": "gpt_fly2",
      "row": 1,
      "col": 4,
      "sheet": [
-      630,
-      206,
-      145,
-      182
+      1778,
+      647,
+      373,
+      366
      ],
-     "atlas": [
-      1455,
-      374,
-      145,
-      182
+     "anchor": [
+      157.07,
+      369.98
      ]
     },
     {
-     "name": "act_gpt_cast_5",
+     "name": "gpt_fly3",
      "row": 1,
      "col": 5,
      "sheet": [
-      786,
-      206,
-      145,
-      182
+      2211,
+      647,
+      345,
+      366
      ],
-     "atlas": [
-      1602,
-      374,
-      145,
-      182
+     "anchor": [
+      156.08,
+      369.98
      ]
     },
     {
-     "name": "act_gpt_cast_6",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      942,
-      206,
-      145,
-      182
-     ],
-     "atlas": [
-      1749,
-      556,
-      145,
-      182
-     ]
-    },
-    {
-     "name": "act_gpt_cast_7",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      1098,
-      206,
-      145,
-      182
-     ],
-     "atlas": [
-      1896,
-      556,
-      145,
-      182
-     ]
-    },
-    {
-     "name": "act_gpt_float_0",
+     "name": "gpt_haughty",
      "row": 2,
-     "col": 0,
-     "sheet": [
-      10,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1866,
-      0,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_float_1",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      166,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1866,
-      186,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_float_2",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      322,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1014,
-      188,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_float_3",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      478,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1154,
-      188,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_float_4",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      634,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1294,
-      188,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_float_5",
-     "row": 2,
-     "col": 5,
-     "sheet": [
-      790,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1434,
-      188,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_float_6",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      946,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1574,
-      188,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_float_7",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      1102,
-      398,
-      138,
-      184
-     ],
-     "atlas": [
-      1714,
-      188,
-      138,
-      184
-     ]
-    },
-    {
-     "name": "act_gpt_hover_0",
-     "row": 3,
-     "col": 0,
-     "sheet": [
-      41,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      926,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_hover_1",
-     "row": 3,
-     "col": 1,
-     "sheet": [
-      197,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      1003,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_hover_2",
-     "row": 3,
-     "col": 2,
-     "sheet": [
-      353,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      1080,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_hover_3",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      509,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      1157,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_hover_4",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      665,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      1234,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_hover_5",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      821,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      1311,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_hover_6",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      977,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      1388,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_hover_7",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      1133,
-      672,
-      75,
-      104
-     ],
-     "atlas": [
-      1465,
-      1282,
-      75,
-      104
-     ]
-    },
-    {
-     "name": "act_gpt_nod_0",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      10,
-      792,
-      138,
-      178
-     ],
-     "atlas": [
-      1666,
-      922,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_nod_1",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      166,
-      792,
-      138,
-      178
-     ],
-     "atlas": [
-      1806,
-      922,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_nod_2",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      322,
-      792,
-      138,
-      178
-     ],
-     "atlas": [
-      2,
-      1008,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_nod_3",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      478,
-      792,
-      138,
-      178
-     ],
-     "atlas": [
-      142,
-      1008,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_nod_4",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      634,
-      792,
-      138,
-      178
-     ],
-     "atlas": [
-      498,
-      1102,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_nod_5",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      790,
-      792,
-      138,
-      178
-     ],
-     "atlas": [
-      638,
-      1102,
-      138,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_rage_0",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      944,
-      790,
-      142,
-      180
-     ],
-     "atlas": [
-      1314,
-      740,
-      142,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_rage_1",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      1100,
-      790,
-      142,
-      180
-     ],
-     "atlas": [
-      1458,
-      740,
-      142,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_rage_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      8,
-      984,
-      142,
-      180
-     ],
-     "atlas": [
-      1602,
-      740,
-      142,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_rage_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      164,
-      984,
-      142,
-      180
-     ],
-     "atlas": [
-      1746,
-      740,
-      142,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_rage_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      320,
-      984,
-      142,
-      180
-     ],
-     "atlas": [
-      1890,
-      740,
-      142,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_rage_5",
-     "row": 5,
-     "col": 3,
-     "sheet": [
-      476,
-      984,
-      142,
-      180
-     ],
-     "atlas": [
-      354,
-      922,
-      142,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_shake_0",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      631,
-      986,
-      144,
-      178
-     ],
-     "atlas": [
-      498,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_shake_1",
-     "row": 5,
-     "col": 5,
-     "sheet": [
-      787,
-      986,
-      144,
-      178
-     ],
-     "atlas": [
-      644,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_shake_2",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      943,
-      986,
-      144,
-      178
-     ],
-     "atlas": [
-      790,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_shake_3",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      1099,
-      986,
-      144,
-      178
-     ],
-     "atlas": [
-      936,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_shake_4",
-     "row": 6,
-     "col": 0,
-     "sheet": [
-      7,
-      1180,
-      144,
-      178
-     ],
-     "atlas": [
-      1082,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_shake_5",
-     "row": 6,
-     "col": 1,
-     "sheet": [
-      163,
-      1180,
-      144,
-      178
-     ],
-     "atlas": [
-      1228,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_shake_6",
-     "row": 6,
-     "col": 2,
-     "sheet": [
-      319,
-      1180,
-      144,
-      178
-     ],
-     "atlas": [
-      1374,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_shake_7",
-     "row": 6,
-     "col": 3,
-     "sheet": [
-      475,
-      1180,
-      144,
-      178
-     ],
-     "atlas": [
-      1520,
-      922,
-      144,
-      178
-     ]
-    },
-    {
-     "name": "act_gpt_surprise_0",
-     "row": 6,
-     "col": 4,
-     "sheet": [
-      633,
-      1172,
-      140,
-      186
-     ],
-     "atlas": [
-      1014,
-      0,
-      140,
-      186
-     ]
-    },
-    {
-     "name": "act_gpt_surprise_1",
-     "row": 6,
-     "col": 5,
-     "sheet": [
-      789,
-      1172,
-      140,
-      186
-     ],
-     "atlas": [
-      1156,
-      0,
-      140,
-      186
-     ]
-    },
-    {
-     "name": "act_gpt_surprise_2",
-     "row": 6,
-     "col": 6,
-     "sheet": [
-      945,
-      1172,
-      140,
-      186
-     ],
-     "atlas": [
-      1298,
-      0,
-      140,
-      186
-     ]
-    },
-    {
-     "name": "act_gpt_surprise_3",
-     "row": 6,
-     "col": 7,
-     "sheet": [
-      1101,
-      1172,
-      140,
-      186
-     ],
-     "atlas": [
-      1440,
-      0,
-      140,
-      186
-     ]
-    },
-    {
-     "name": "act_gpt_surprise_4",
-     "row": 7,
      "col": 0,
      "sheet": [
       9,
-      1366,
-      140,
-      186
+      1056,
+      350,
+      477
      ],
-     "atlas": [
-      1582,
-      0,
-      140,
-      186
+     "anchor": [
+      198.49,
+      474.99
      ]
     },
     {
-     "name": "act_gpt_surprise_5",
-     "row": 7,
+     "name": "gpt_cast2",
+     "row": 2,
      "col": 1,
      "sheet": [
-      165,
-      1366,
-      140,
-      186
+      445,
+      1054,
+      377,
+      479
      ],
-     "atlas": [
-      1724,
-      0,
-      140,
-      186
+     "anchor": [
+      194.49,
+      476.99
      ]
     },
     {
-     "name": "act_gpt_tilt_0",
-     "row": 7,
+     "name": "gpt_bow",
+     "row": 2,
      "col": 2,
      "sheet": [
-      317,
-      1372,
-      148,
-      180
+      898,
+      1099,
+      342,
+      434
      ],
-     "atlas": [
-      1014,
-      558,
-      148,
-      180
+     "anchor": [
+      173.01,
+      431.99
      ]
     },
     {
-     "name": "act_gpt_tilt_1",
-     "row": 7,
+     "name": "gpt_laugh",
+     "row": 2,
      "col": 3,
      "sheet": [
-      473,
-      1372,
-      148,
-      180
+      1324,
+      1055,
+      344,
+      478
      ],
-     "atlas": [
-      1164,
-      558,
-      148,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_tilt_2",
-     "row": 7,
-     "col": 4,
-     "sheet": [
-      629,
-      1372,
-      148,
-      180
-     ],
-     "atlas": [
-      1314,
-      558,
-      148,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_tilt_3",
-     "row": 7,
-     "col": 5,
-     "sheet": [
-      785,
-      1372,
-      148,
-      180
-     ],
-     "atlas": [
-      1464,
-      558,
-      148,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_tilt_4",
-     "row": 7,
-     "col": 6,
-     "sheet": [
-      941,
-      1372,
-      148,
-      180
-     ],
-     "atlas": [
-      1014,
-      740,
-      148,
-      180
-     ]
-    },
-    {
-     "name": "act_gpt_tilt_5",
-     "row": 7,
-     "col": 7,
-     "sheet": [
-      1097,
-      1372,
-      148,
-      180
-     ],
-     "atlas": [
-      1164,
-      740,
-      148,
-      180
+     "anchor": [
+      179.49,
+      475.99
      ]
     }
-   ],
-   "actions": {
-    "bow": [
-     "act_gpt_bow_0",
-     "act_gpt_bow_1",
-     "act_gpt_bow_2",
-     "act_gpt_bow_3",
-     "act_gpt_bow_4",
-     "act_gpt_bow_5",
-     "act_gpt_bow_6",
-     "act_gpt_bow_7"
-    ],
-    "cast": [
-     "act_gpt_cast_0",
-     "act_gpt_cast_1",
-     "act_gpt_cast_2",
-     "act_gpt_cast_3",
-     "act_gpt_cast_4",
-     "act_gpt_cast_5",
-     "act_gpt_cast_6",
-     "act_gpt_cast_7"
-    ],
-    "float": [
-     "act_gpt_float_0",
-     "act_gpt_float_1",
-     "act_gpt_float_2",
-     "act_gpt_float_3",
-     "act_gpt_float_4",
-     "act_gpt_float_5",
-     "act_gpt_float_6",
-     "act_gpt_float_7"
-    ],
-    "hover": [
-     "act_gpt_hover_0",
-     "act_gpt_hover_1",
-     "act_gpt_hover_2",
-     "act_gpt_hover_3",
-     "act_gpt_hover_4",
-     "act_gpt_hover_5",
-     "act_gpt_hover_6",
-     "act_gpt_hover_7"
-    ],
-    "nod": [
-     "act_gpt_nod_0",
-     "act_gpt_nod_1",
-     "act_gpt_nod_2",
-     "act_gpt_nod_3",
-     "act_gpt_nod_4",
-     "act_gpt_nod_5"
-    ],
-    "rage": [
-     "act_gpt_rage_0",
-     "act_gpt_rage_1",
-     "act_gpt_rage_2",
-     "act_gpt_rage_3",
-     "act_gpt_rage_4",
-     "act_gpt_rage_5"
-    ],
-    "shake": [
-     "act_gpt_shake_0",
-     "act_gpt_shake_1",
-     "act_gpt_shake_2",
-     "act_gpt_shake_3",
-     "act_gpt_shake_4",
-     "act_gpt_shake_5",
-     "act_gpt_shake_6",
-     "act_gpt_shake_7"
-    ],
-    "surprise": [
-     "act_gpt_surprise_0",
-     "act_gpt_surprise_1",
-     "act_gpt_surprise_2",
-     "act_gpt_surprise_3",
-     "act_gpt_surprise_4",
-     "act_gpt_surprise_5"
-    ],
-    "tilt": [
-     "act_gpt_tilt_0",
-     "act_gpt_tilt_1",
-     "act_gpt_tilt_2",
-     "act_gpt_tilt_3",
-     "act_gpt_tilt_4",
-     "act_gpt_tilt_5"
-    ]
-   }
+   ]
   },
   "q版/claude.png": {
    "cell": [
-    108,
-    112
+    419,
+    494
    ],
-   "cols": 8,
-   "rows": 9,
-   "pad": 2,
-   "margin": 2,
+   "cols": 6,
+   "rows": 3,
+   "pad": 0,
+   "margin": 0,
+   "note": "素材包动作表原样替换：人物/claude_小克/动作表.png 字节拷贝，未缩放未压缩；姿势矩形与锚点同源见 人物/claude_小克/动作表.json。",
    "frames": [
     {
-     "name": "act_claude_curtsy_0",
+     "name": "claude_idle",
      "row": 0,
      "col": 0,
      "sheet": [
+      52,
+      10,
+      314,
+      476
+     ],
+     "anchor": [
+      158.98,
+      474.02
+     ]
+    },
+    {
+     "name": "claude_blink",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      472,
       9,
-      22,
-      94,
-      92
+      313,
+      477
      ],
-     "atlas": [
-      101,
-      1620,
-      94,
-      92
+     "anchor": [
+      158,
+      475.02
      ]
     },
     {
-     "name": "act_claude_curtsy_1",
-     "row": 0,
-     "col": 1,
-     "sheet": [
-      119,
-      22,
-      94,
-      92
-     ],
-     "atlas": [
-      1847,
-      1652,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_curtsy_2",
+     "name": "claude_curtsy",
      "row": 0,
      "col": 2,
      "sheet": [
-      229,
-      22,
-      94,
-      92
+      883,
+      11,
+      344,
+      475
      ],
-     "atlas": [
-      1943,
-      1652,
-      94,
-      92
+     "anchor": [
+      165.99,
+      473.02
      ]
     },
     {
-     "name": "act_claude_curtsy_3",
+     "name": "claude_read",
      "row": 0,
      "col": 3,
      "sheet": [
-      339,
-      22,
-      94,
-      92
-     ],
-     "atlas": [
-      1586,
-      1680,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_curtsy_4",
-     "row": 0,
-     "col": 4,
-     "sheet": [
-      449,
-      22,
-      94,
-      92
-     ],
-     "atlas": [
-      660,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_curtsy_5",
-     "row": 0,
-     "col": 5,
-     "sheet": [
-      559,
-      22,
-      94,
-      92
-     ],
-     "atlas": [
-      756,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_curtsy_6",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      669,
-      22,
-      94,
-      92
-     ],
-     "atlas": [
-      852,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_curtsy_7",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      779,
-      22,
-      94,
-      92
-     ],
-     "atlas": [
-      948,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_hop_0",
-     "row": 1,
-     "col": 0,
-     "sheet": [
-      8,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      1946,
-      922,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_hop_1",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      118,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      1946,
-      1030,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_hop_2",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      228,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      282,
-      1104,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_hop_3",
-     "row": 1,
-     "col": 3,
-     "sheet": [
-      338,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      380,
-      1104,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_hop_4",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      448,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      1898,
-      1138,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_hop_5",
-     "row": 1,
-     "col": 5,
-     "sheet": [
-      558,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      2,
-      1188,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_hop_6",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      668,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      100,
-      1188,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_hop_7",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      778,
-      122,
-      96,
-      106
-     ],
-     "atlas": [
-      198,
-      1212,
-      96,
-      106
-     ]
-    },
-    {
-     "name": "act_claude_idle_0",
-     "row": 2,
-     "col": 0,
-     "sheet": [
+      1310,
       10,
-      250,
-      92,
-      92
+      313,
+      476
      ],
-     "atlas": [
-      1777,
-      1746,
-      92,
-      92
+     "anchor": [
+      157.52,
+      474.02
      ]
     },
     {
-     "name": "act_claude_idle_1",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      120,
-      250,
-      92,
-      92
-     ],
-     "atlas": [
-      1871,
-      1746,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_idle_2",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      230,
-      250,
-      92,
-      92
-     ],
-     "atlas": [
-      1524,
-      1774,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_idle_3",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      340,
-      250,
-      92,
-      92
-     ],
-     "atlas": [
-      583,
-      1776,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_idle_4",
-     "row": 2,
+     "name": "claude_think",
+     "row": 0,
      "col": 4,
      "sheet": [
-      450,
-      250,
-      92,
-      92
+      1719,
+      21,
+      315,
+      465
      ],
-     "atlas": [
-      677,
-      1776,
-      92,
-      92
+     "anchor": [
+      168.5,
+      463.02
      ]
     },
     {
-     "name": "act_claude_idle_5",
-     "row": 2,
+     "name": "claude_jump",
+     "row": 0,
      "col": 5,
      "sheet": [
-      560,
-      250,
-      92,
-      92
+      2124,
+      12,
+      368,
+      411
      ],
-     "atlas": [
-      771,
-      1776,
-      92,
-      92
+     "anchor": [
+      182.02,
+      471.98
      ]
     },
     {
-     "name": "act_claude_idle_6",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      670,
-      250,
-      92,
-      92
-     ],
-     "atlas": [
-      865,
-      1776,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_idle_7",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      780,
-      250,
-      92,
-      92
-     ],
-     "atlas": [
-      959,
-      1776,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_lookaround_0",
-     "row": 3,
+     "name": "claude_cry",
+     "row": 1,
      "col": 0,
      "sheet": [
-      10,
-      364,
-      92,
-      92
+      50,
+      512,
+      309,
+      468
      ],
-     "atlas": [
-      1712,
-      1840,
-      92,
-      92
+     "anchor": [
+      160.99,
+      466.02
      ]
     },
     {
-     "name": "act_claude_lookaround_1",
-     "row": 3,
+     "name": "claude_agree",
+     "row": 1,
      "col": 1,
      "sheet": [
-      120,
-      364,
-      92,
-      92
+      476,
+      508,
+      307,
+      472
      ],
-     "atlas": [
-      1806,
-      1840,
-      92,
-      92
+     "anchor": [
+      153.98,
+      470.02
      ]
     },
     {
-     "name": "act_claude_lookaround_2",
-     "row": 3,
+     "name": "claude_walk0",
+     "row": 1,
      "col": 2,
      "sheet": [
-      230,
-      364,
-      92,
-      92
+      847,
+      537,
+      320,
+      443
      ],
-     "atlas": [
-      1900,
-      1840,
-      92,
-      92
+     "anchor": [
+      202,
+      441.02
      ]
     },
     {
-     "name": "act_claude_lookaround_3",
-     "row": 3,
+     "name": "claude_walk1",
+     "row": 1,
      "col": 3,
      "sheet": [
-      340,
-      364,
-      92,
-      92
+      1269,
+      535,
+      289,
+      445
      ],
-     "atlas": [
-      1523,
-      1868,
-      92,
-      92
+     "anchor": [
+      198.99,
+      443.02
      ]
     },
     {
-     "name": "act_claude_lookaround_4",
-     "row": 3,
+     "name": "claude_walk2",
+     "row": 1,
      "col": 4,
      "sheet": [
-      450,
-      364,
-      92,
-      92
-     ],
-     "atlas": [
-      574,
-      1870,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_lookaround_5",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      560,
-      364,
-      92,
-      92
-     ],
-     "atlas": [
-      668,
-      1870,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_lookaround_6",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      670,
-      364,
-      92,
-      92
-     ],
-     "atlas": [
-      762,
-      1870,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_lookaround_7",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      780,
-      364,
-      92,
-      92
-     ],
-     "atlas": [
-      856,
-      1870,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_nod_0",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      10,
-      478,
-      92,
-      92
-     ],
-     "atlas": [
-      386,
-      1778,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_nod_1",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      120,
-      478,
-      92,
-      92
-     ],
-     "atlas": [
-      480,
-      1778,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_nod_2",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      230,
-      478,
-      92,
-      92
-     ],
-     "atlas": [
-      192,
-      1806,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_nod_3",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      340,
-      478,
-      92,
-      92
-     ],
-     "atlas": [
-      2,
-      1808,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_nod_4",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      450,
-      478,
-      92,
-      92
-     ],
-     "atlas": [
-      96,
-      1808,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_nod_5",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      560,
-      478,
-      92,
-      92
-     ],
-     "atlas": [
-      1618,
-      1840,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_petri_0",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      669,
-      478,
-      93,
-      92
-     ],
-     "atlas": [
-      393,
       1684,
-      93,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_petri_1",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      779,
-      478,
-      93,
-      92
+      537,
+      321,
+      443
      ],
-     "atlas": [
-      488,
-      1684,
-      93,
-      92
+     "anchor": [
+      202.98,
+      441.02
      ]
     },
     {
-     "name": "act_claude_petri_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      9,
-      592,
-      93,
-      92
-     ],
-     "atlas": [
-      197,
-      1712,
-      93,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_petri_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      119,
-      592,
-      93,
-      92
-     ],
-     "atlas": [
-      2,
-      1714,
-      93,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_petri_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      229,
-      592,
-      93,
-      92
-     ],
-     "atlas": [
-      97,
-      1714,
-      93,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_petri_5",
-     "row": 5,
-     "col": 3,
-     "sheet": [
-      339,
-      592,
-      93,
-      92
-     ],
-     "atlas": [
-      1682,
-      1746,
-      93,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_read_0",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      450,
-      592,
-      92,
-      92
-     ],
-     "atlas": [
-      1053,
-      1776,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_read_1",
-     "row": 5,
+     "name": "claude_walk3",
+     "row": 1,
      "col": 5,
      "sheet": [
-      560,
-      592,
-      92,
-      92
+      2107,
+      533,
+      290,
+      447
      ],
-     "atlas": [
-      1147,
-      1776,
-      92,
-      92
+     "anchor": [
+      199.01,
+      445.02
      ]
     },
     {
-     "name": "act_claude_read_2",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      670,
-      592,
-      92,
-      92
-     ],
-     "atlas": [
-      1241,
-      1776,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_read_3",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      780,
-      592,
-      92,
-      92
-     ],
-     "atlas": [
-      1335,
-      1776,
-      92,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_read_4",
-     "row": 6,
+     "name": "claude_look",
+     "row": 2,
      "col": 0,
      "sheet": [
-      10,
-      706,
-      92,
-      92
+      53,
+      1002,
+      334,
+      472
      ],
-     "atlas": [
-      1429,
-      1776,
-      92,
-      92
+     "anchor": [
+      157.99,
+      470.02
      ]
     },
     {
-     "name": "act_claude_read_5",
-     "row": 6,
+     "name": "claude_petri",
+     "row": 2,
      "col": 1,
      "sheet": [
-      120,
-      706,
-      92,
-      92
+      483,
+      999,
+      322,
+      475
      ],
-     "atlas": [
-      292,
-      1778,
-      92,
-      92
+     "anchor": [
+      147,
+      473.02
      ]
     },
     {
-     "name": "act_claude_sad_0",
-     "row": 6,
+     "name": "claude_dizzy",
+     "row": 2,
      "col": 2,
      "sheet": [
-      229,
-      706,
-      94,
-      92
+      913,
+      1002,
+      333,
+      472
      ],
-     "atlas": [
-      1044,
-      1682,
-      94,
-      92
+     "anchor": [
+      135.98,
+      470.02
      ]
     },
     {
-     "name": "act_claude_sad_1",
-     "row": 6,
+     "name": "claude_refuse",
+     "row": 2,
      "col": 3,
      "sheet": [
-      339,
-      706,
-      94,
-      92
+      1362,
+      1000,
+      306,
+      474
      ],
-     "atlas": [
-      1140,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_sad_2",
-     "row": 6,
-     "col": 4,
-     "sheet": [
-      449,
-      706,
-      94,
-      92
-     ],
-     "atlas": [
-      1236,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_sad_3",
-     "row": 6,
-     "col": 5,
-     "sheet": [
-      559,
-      706,
-      94,
-      92
-     ],
-     "atlas": [
-      1332,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_sad_4",
-     "row": 6,
-     "col": 6,
-     "sheet": [
-      669,
-      706,
-      94,
-      92
-     ],
-     "atlas": [
-      1428,
-      1682,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_sad_5",
-     "row": 6,
-     "col": 7,
-     "sheet": [
-      779,
-      706,
-      94,
-      92
-     ],
-     "atlas": [
-      297,
-      1684,
-      94,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_0",
-     "row": 7,
-     "col": 0,
-     "sheet": [
-      7,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      1649,
-      1586,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_1",
-     "row": 7,
-     "col": 1,
-     "sheet": [
-      117,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      1487,
-      1588,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_2",
-     "row": 7,
-     "col": 2,
-     "sheet": [
-      227,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      363,
-      1590,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_3",
-     "row": 7,
-     "col": 3,
-     "sheet": [
-      337,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      462,
-      1590,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_4",
-     "row": 7,
-     "col": 4,
-     "sheet": [
-      447,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      561,
-      1590,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_5",
-     "row": 7,
-     "col": 5,
-     "sheet": [
-      557,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      198,
-      1618,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_6",
-     "row": 7,
-     "col": 6,
-     "sheet": [
-      667,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      2,
-      1620,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_shake_7",
-     "row": 7,
-     "col": 7,
-     "sheet": [
-      777,
-      820,
-      97,
-      92
-     ],
-     "atlas": [
-      1748,
-      1652,
-      97,
-      92
-     ]
-    },
-    {
-     "name": "act_claude_tilt_0",
-     "row": 8,
-     "col": 0,
-     "sheet": [
-      5,
-      932,
-      102,
-      94
-     ],
-     "atlas": [
-      731,
-      1490,
-      102,
-      94
-     ]
-    },
-    {
-     "name": "act_claude_tilt_1",
-     "row": 8,
-     "col": 1,
-     "sheet": [
-      115,
-      932,
-      102,
-      94
-     ],
-     "atlas": [
-      835,
-      1490,
-      102,
-      94
-     ]
-    },
-    {
-     "name": "act_claude_tilt_2",
-     "row": 8,
-     "col": 2,
-     "sheet": [
-      225,
-      932,
-      102,
-      94
-     ],
-     "atlas": [
-      939,
-      1490,
-      102,
-      94
-     ]
-    },
-    {
-     "name": "act_claude_tilt_3",
-     "row": 8,
-     "col": 3,
-     "sheet": [
-      335,
-      932,
-      102,
-      94
-     ],
-     "atlas": [
-      1043,
-      1490,
-      102,
-      94
-     ]
-    },
-    {
-     "name": "act_claude_tilt_4",
-     "row": 8,
-     "col": 4,
-     "sheet": [
-      445,
-      932,
-      102,
-      94
-     ],
-     "atlas": [
-      1147,
-      1490,
-      102,
-      94
-     ]
-    },
-    {
-     "name": "act_claude_tilt_5",
-     "row": 8,
-     "col": 5,
-     "sheet": [
-      555,
-      932,
-      102,
-      94
-     ],
-     "atlas": [
-      1251,
-      1490,
-      102,
-      94
+     "anchor": [
+      106.5,
+      472.02
      ]
     }
-   ],
-   "actions": {
-    "curtsy": [
-     "act_claude_curtsy_0",
-     "act_claude_curtsy_1",
-     "act_claude_curtsy_2",
-     "act_claude_curtsy_3",
-     "act_claude_curtsy_4",
-     "act_claude_curtsy_5",
-     "act_claude_curtsy_6",
-     "act_claude_curtsy_7"
-    ],
-    "hop": [
-     "act_claude_hop_0",
-     "act_claude_hop_1",
-     "act_claude_hop_2",
-     "act_claude_hop_3",
-     "act_claude_hop_4",
-     "act_claude_hop_5",
-     "act_claude_hop_6",
-     "act_claude_hop_7"
-    ],
-    "idle": [
-     "act_claude_idle_0",
-     "act_claude_idle_1",
-     "act_claude_idle_2",
-     "act_claude_idle_3",
-     "act_claude_idle_4",
-     "act_claude_idle_5",
-     "act_claude_idle_6",
-     "act_claude_idle_7"
-    ],
-    "lookaround": [
-     "act_claude_lookaround_0",
-     "act_claude_lookaround_1",
-     "act_claude_lookaround_2",
-     "act_claude_lookaround_3",
-     "act_claude_lookaround_4",
-     "act_claude_lookaround_5",
-     "act_claude_lookaround_6",
-     "act_claude_lookaround_7"
-    ],
-    "nod": [
-     "act_claude_nod_0",
-     "act_claude_nod_1",
-     "act_claude_nod_2",
-     "act_claude_nod_3",
-     "act_claude_nod_4",
-     "act_claude_nod_5"
-    ],
-    "petri": [
-     "act_claude_petri_0",
-     "act_claude_petri_1",
-     "act_claude_petri_2",
-     "act_claude_petri_3",
-     "act_claude_petri_4",
-     "act_claude_petri_5"
-    ],
-    "read": [
-     "act_claude_read_0",
-     "act_claude_read_1",
-     "act_claude_read_2",
-     "act_claude_read_3",
-     "act_claude_read_4",
-     "act_claude_read_5"
-    ],
-    "sad": [
-     "act_claude_sad_0",
-     "act_claude_sad_1",
-     "act_claude_sad_2",
-     "act_claude_sad_3",
-     "act_claude_sad_4",
-     "act_claude_sad_5"
-    ],
-    "shake": [
-     "act_claude_shake_0",
-     "act_claude_shake_1",
-     "act_claude_shake_2",
-     "act_claude_shake_3",
-     "act_claude_shake_4",
-     "act_claude_shake_5",
-     "act_claude_shake_6",
-     "act_claude_shake_7"
-    ],
-    "tilt": [
-     "act_claude_tilt_0",
-     "act_claude_tilt_1",
-     "act_claude_tilt_2",
-     "act_claude_tilt_3",
-     "act_claude_tilt_4",
-     "act_claude_tilt_5"
-    ]
-   }
+   ]
   },
   "q版/doubao.png": {
    "cell": [
@@ -5402,2957 +2002,539 @@
   },
   "q版/gemini.png": {
    "cell": [
-    110,
-    106
+    389,
+    495
    ],
-   "cols": 10,
-   "rows": 7,
-   "pad": 2,
-   "margin": 2,
+   "cols": 6,
+   "rows": 3,
+   "pad": 0,
+   "margin": 0,
+   "note": "素材包动作表原样替换：人物/gemini_哈吉米/动作表.png 字节拷贝，未缩放未压缩；姿势矩形与锚点同源见 人物/gemini_哈吉米/动作表.json。",
    "frames": [
     {
-     "name": "act_gemini_choose_0",
+     "name": "gemini_idle",
      "row": 0,
      "col": 0,
      "sheet": [
-      5,
-      21,
-      104,
-      87
+      40,
+      15,
+      331,
+      471
      ],
-     "atlas": [
-      682,
-      2330,
-      104,
-      87
+     "anchor": [
+      160.49,
+      469.01
      ]
     },
     {
-     "name": "act_gemini_choose_1",
+     "name": "gemini_blink",
      "row": 0,
      "col": 1,
      "sheet": [
-      117,
-      21,
-      104,
-      87
+      429,
+      15,
+      331,
+      471
      ],
-     "atlas": [
-      1387,
-      2330,
-      104,
-      87
+     "anchor": [
+      160.49,
+      469.01
      ]
     },
     {
-     "name": "act_gemini_choose_2",
+     "name": "gemini_chooseL",
      "row": 0,
      "col": 2,
      "sheet": [
-      229,
-      21,
-      104,
-      87
+      818,
+      16,
+      327,
+      470
      ],
-     "atlas": [
-      214,
-      2331,
-      104,
-      87
+     "anchor": [
+      159.51,
+      468.01
      ]
     },
     {
-     "name": "act_gemini_choose_3",
+     "name": "gemini_chooseR",
      "row": 0,
      "col": 3,
      "sheet": [
-      341,
-      21,
-      104,
-      87
+      1202,
+      16,
+      327,
+      470
      ],
-     "atlas": [
-      320,
-      2331,
-      104,
-      87
+     "anchor": [
+      165.49,
+      468.01
      ]
     },
     {
-     "name": "act_gemini_choose_4",
+     "name": "gemini_jump",
      "row": 0,
      "col": 4,
      "sheet": [
-      453,
+      1591,
       21,
-      104,
-      87
+      342,
+      464
      ],
-     "atlas": [
-      2,
-      2361,
-      104,
-      87
+     "anchor": [
+      165.48,
+      462.52
      ]
     },
     {
-     "name": "act_gemini_choose_5",
+     "name": "gemini_shock",
      "row": 0,
      "col": 5,
      "sheet": [
-      565,
-      21,
-      104,
-      87
-     ],
-     "atlas": [
-      108,
-      2361,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_choose_6",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      677,
-      21,
-      104,
-      87
-     ],
-     "atlas": [
-      1493,
-      2393,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_choose_7",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      789,
-      21,
-      104,
-      87
-     ],
-     "atlas": [
-      1599,
-      2393,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_choose_8",
-     "row": 0,
-     "col": 8,
-     "sheet": [
-      901,
-      21,
-      104,
-      87
-     ],
-     "atlas": [
-      1705,
-      2393,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_choose_9",
-     "row": 0,
-     "col": 9,
-     "sheet": [
-      1013,
-      21,
-      104,
-      87
-     ],
-     "atlas": [
-      1811,
-      2393,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_hop_0",
-     "row": 1,
-     "col": 0,
-     "sheet": [
-      8,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      1542,
-      1282,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_hop_1",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      120,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      1642,
-      1282,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_hop_2",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      232,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      1742,
-      1282,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_hop_3",
-     "row": 1,
-     "col": 3,
-     "sheet": [
-      344,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      2,
-      1296,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_hop_4",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      456,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      296,
-      1318,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_hop_5",
-     "row": 1,
-     "col": 5,
-     "sheet": [
-      568,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      102,
-      1320,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_hop_6",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      680,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      1842,
-      1352,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_hop_7",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      792,
-      116,
-      98,
-      100
-     ],
-     "atlas": [
-      1942,
-      1352,
-      98,
-      100
-     ]
-    },
-    {
-     "name": "act_gemini_idle_0",
-     "row": 1,
-     "col": 8,
-     "sheet": [
-      906,
-      130,
-      94,
-      86
-     ],
-     "atlas": [
-      102,
-      2539,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_idle_1",
-     "row": 1,
-     "col": 9,
-     "sheet": [
-      1018,
-      130,
-      94,
-      86
-     ],
-     "atlas": [
-      1699,
-      2570,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_idle_2",
-     "row": 2,
-     "col": 0,
-     "sheet": [
-      10,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      1795,
-      2570,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_idle_3",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      122,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      1891,
-      2570,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_idle_4",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      234,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      1465,
-      2571,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_idle_5",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      346,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      1561,
-      2571,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_idle_6",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      458,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      614,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_idle_7",
-     "row": 2,
-     "col": 5,
-     "sheet": [
-      570,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      710,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_0",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      682,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      806,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_1",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      794,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      902,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_2",
-     "row": 2,
-     "col": 8,
-     "sheet": [
-      906,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      998,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_3",
-     "row": 2,
-     "col": 9,
-     "sheet": [
-      1018,
-      238,
-      94,
-      86
-     ],
-     "atlas": [
-      1094,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_4",
-     "row": 3,
-     "col": 0,
-     "sheet": [
-      10,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      1190,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_5",
-     "row": 3,
-     "col": 1,
-     "sheet": [
-      122,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      1286,
-      2596,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_6",
-     "row": 3,
-     "col": 2,
-     "sheet": [
-      234,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      198,
-      2597,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_lookaround_7",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      346,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      294,
-      2597,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_nod_0",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      458,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      390,
-      2597,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_nod_1",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      570,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      486,
-      2597,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_nod_2",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      682,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      2,
-      2627,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_nod_3",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      794,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      98,
-      2627,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_nod_4",
-     "row": 3,
-     "col": 8,
-     "sheet": [
-      906,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      1657,
-      2658,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_nod_5",
-     "row": 3,
-     "col": 9,
-     "sheet": [
-      1018,
-      346,
-      94,
-      86
-     ],
-     "atlas": [
-      1753,
-      2658,
-      94,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_0",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      11,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      1350,
-      2747,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_1",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      123,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      1444,
-      2747,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_2",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      235,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      578,
-      2772,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_3",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      347,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      672,
-      2772,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_4",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      459,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      766,
-      2772,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_5",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      571,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      860,
-      2772,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_6",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      683,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      954,
-      2772,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_spin_7",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      795,
-      454,
-      92,
-      86
-     ],
-     "atlas": [
-      1048,
-      2772,
-      92,
-      86
-     ]
-    },
-    {
-     "name": "act_gemini_surprise_0",
-     "row": 4,
-     "col": 8,
-     "sheet": [
-      905,
-      446,
-      96,
-      94
-     ],
-     "atlas": [
-      1355,
-      1490,
-      96,
-      94
-     ]
-    },
-    {
-     "name": "act_gemini_surprise_1",
-     "row": 4,
-     "col": 9,
-     "sheet": [
-      1017,
-      446,
-      96,
-      94
-     ],
-     "atlas": [
-      220,
-      1522,
-      96,
-      94
-     ]
-    },
-    {
-     "name": "act_gemini_surprise_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
+      1971,
       9,
-      554,
-      96,
-      94
+      355,
+      477
      ],
-     "atlas": [
-      2,
-      1524,
-      96,
-      94
+     "anchor": [
+      174.48,
+      475.01
      ]
     },
     {
-     "name": "act_gemini_surprise_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      121,
-      554,
-      96,
-      94
-     ],
-     "atlas": [
-      100,
-      1524,
-      96,
-      94
-     ]
-    },
-    {
-     "name": "act_gemini_surprise_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      233,
-      554,
-      96,
-      94
-     ],
-     "atlas": [
-      1825,
-      1556,
-      96,
-      94
-     ]
-    },
-    {
-     "name": "act_gemini_surprise_5",
-     "row": 5,
-     "col": 3,
-     "sheet": [
-      345,
-      554,
-      96,
-      94
-     ],
-     "atlas": [
-      1923,
-      1556,
-      96,
-      94
-     ]
-    },
-    {
-     "name": "act_gemini_sway_0",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      453,
-      561,
-      104,
-      87
-     ],
-     "atlas": [
-      1917,
-      2393,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_sway_1",
-     "row": 5,
-     "col": 5,
-     "sheet": [
-      565,
-      561,
-      104,
-      87
-     ],
-     "atlas": [
-      682,
-      2419,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_sway_2",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      677,
-      561,
-      104,
-      87
-     ],
-     "atlas": [
-      788,
-      2419,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_sway_3",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      789,
-      561,
-      104,
-      87
-     ],
-     "atlas": [
-      894,
-      2419,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_sway_4",
-     "row": 5,
-     "col": 8,
-     "sheet": [
-      901,
-      561,
-      104,
-      87
-     ],
-     "atlas": [
-      1000,
-      2419,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_sway_5",
-     "row": 5,
-     "col": 9,
-     "sheet": [
-      1013,
-      561,
-      104,
-      87
-     ],
-     "atlas": [
-      1106,
-      2419,
-      104,
-      87
-     ]
-    },
-    {
-     "name": "act_gemini_sway_6",
-     "row": 6,
+     "name": "gemini_think",
+     "row": 1,
      "col": 0,
      "sheet": [
-      5,
-      669,
-      104,
-      87
+      37,
+      524,
+      335,
+      457
      ],
-     "atlas": [
-      1212,
-      2419,
-      104,
-      87
+     "anchor": [
+      163,
+      455.01
      ]
     },
     {
-     "name": "act_gemini_sway_7",
-     "row": 6,
+     "name": "gemini_agree",
+     "row": 1,
      "col": 1,
      "sheet": [
-      117,
-      669,
-      104,
-      87
+      413,
+      519,
+      340,
+      462
      ],
-     "atlas": [
-      1318,
-      2419,
-      104,
-      87
+     "anchor": [
+      176.49,
+      460.01
      ]
     },
     {
-     "name": "act_gemini_tilt_0",
-     "row": 6,
+     "name": "gemini_walk0",
+     "row": 1,
      "col": 2,
      "sheet": [
-      229,
-      668,
-      104,
-      88
+      787,
+      535,
+      319,
+      446
      ],
-     "atlas": [
-      876,
-      2239,
-      104,
-      88
+     "anchor": [
+      191.02,
+      443.99
      ]
     },
     {
-     "name": "act_gemini_tilt_1",
-     "row": 6,
+     "name": "gemini_walk1",
+     "row": 1,
      "col": 3,
      "sheet": [
-      341,
-      668,
-      104,
-      88
+      1194,
+      538,
+      261,
+      443
      ],
-     "atlas": [
-      982,
-      2239,
-      104,
-      88
+     "anchor": [
+      173.01,
+      440.99
      ]
     },
     {
-     "name": "act_gemini_tilt_2",
-     "row": 6,
+     "name": "gemini_walk2",
+     "row": 1,
      "col": 4,
      "sheet": [
-      453,
-      668,
-      104,
-      88
+      1566,
+      538,
+      315,
+      443
      ],
-     "atlas": [
-      1088,
-      2239,
-      104,
-      88
+     "anchor": [
+      190,
+      440.99
      ]
     },
     {
-     "name": "act_gemini_tilt_3",
-     "row": 6,
+     "name": "gemini_walk3",
+     "row": 1,
      "col": 5,
      "sheet": [
-      565,
-      668,
-      104,
-      88
+      1974,
+      540,
+      263,
+      441
      ],
-     "atlas": [
-      1194,
-      2239,
-      104,
-      88
+     "anchor": [
+      171.02,
+      438.99
      ]
     },
     {
-     "name": "act_gemini_tilt_4",
-     "row": 6,
-     "col": 6,
+     "name": "gemini_look",
+     "row": 2,
+     "col": 0,
      "sheet": [
-      677,
-      668,
-      104,
-      88
+      50,
+      1002,
+      312,
+      474
      ],
-     "atlas": [
-      1300,
-      2239,
-      104,
-      88
+     "anchor": [
+      149.5,
+      471.99
      ]
     },
     {
-     "name": "act_gemini_tilt_5",
-     "row": 6,
-     "col": 7,
+     "name": "gemini_back",
+     "row": 2,
+     "col": 1,
      "sheet": [
-      789,
-      668,
-      104,
-      88
+      455,
+      1003,
+      269,
+      473
      ],
-     "atlas": [
-      516,
-      2240,
-      104,
-      88
+     "anchor": [
+      133.52,
+      470.99
+     ]
+    },
+    {
+     "name": "gemini_dance",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      798,
+      1004,
+      338,
+      472
+     ],
+     "anchor": [
+      179.99,
+      469.99
+     ]
+    },
+    {
+     "name": "gemini_idea",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      1192,
+      998,
+      319,
+      478
+     ],
+     "anchor": [
+      174.97,
+      475.99
+     ]
+    },
+    {
+     "name": "gemini_lookR",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      1594,
+      1002,
+      312,
+      474
+     ],
+     "anchor": [
+      162.5,
+      471.99
      ]
     }
-   ],
-   "actions": {
-    "choose": [
-     "act_gemini_choose_0",
-     "act_gemini_choose_1",
-     "act_gemini_choose_2",
-     "act_gemini_choose_3",
-     "act_gemini_choose_4",
-     "act_gemini_choose_5",
-     "act_gemini_choose_6",
-     "act_gemini_choose_7",
-     "act_gemini_choose_8",
-     "act_gemini_choose_9"
-    ],
-    "hop": [
-     "act_gemini_hop_0",
-     "act_gemini_hop_1",
-     "act_gemini_hop_2",
-     "act_gemini_hop_3",
-     "act_gemini_hop_4",
-     "act_gemini_hop_5",
-     "act_gemini_hop_6",
-     "act_gemini_hop_7"
-    ],
-    "idle": [
-     "act_gemini_idle_0",
-     "act_gemini_idle_1",
-     "act_gemini_idle_2",
-     "act_gemini_idle_3",
-     "act_gemini_idle_4",
-     "act_gemini_idle_5",
-     "act_gemini_idle_6",
-     "act_gemini_idle_7"
-    ],
-    "lookaround": [
-     "act_gemini_lookaround_0",
-     "act_gemini_lookaround_1",
-     "act_gemini_lookaround_2",
-     "act_gemini_lookaround_3",
-     "act_gemini_lookaround_4",
-     "act_gemini_lookaround_5",
-     "act_gemini_lookaround_6",
-     "act_gemini_lookaround_7"
-    ],
-    "nod": [
-     "act_gemini_nod_0",
-     "act_gemini_nod_1",
-     "act_gemini_nod_2",
-     "act_gemini_nod_3",
-     "act_gemini_nod_4",
-     "act_gemini_nod_5"
-    ],
-    "spin": [
-     "act_gemini_spin_0",
-     "act_gemini_spin_1",
-     "act_gemini_spin_2",
-     "act_gemini_spin_3",
-     "act_gemini_spin_4",
-     "act_gemini_spin_5",
-     "act_gemini_spin_6",
-     "act_gemini_spin_7"
-    ],
-    "surprise": [
-     "act_gemini_surprise_0",
-     "act_gemini_surprise_1",
-     "act_gemini_surprise_2",
-     "act_gemini_surprise_3",
-     "act_gemini_surprise_4",
-     "act_gemini_surprise_5"
-    ],
-    "sway": [
-     "act_gemini_sway_0",
-     "act_gemini_sway_1",
-     "act_gemini_sway_2",
-     "act_gemini_sway_3",
-     "act_gemini_sway_4",
-     "act_gemini_sway_5",
-     "act_gemini_sway_6",
-     "act_gemini_sway_7"
-    ],
-    "tilt": [
-     "act_gemini_tilt_0",
-     "act_gemini_tilt_1",
-     "act_gemini_tilt_2",
-     "act_gemini_tilt_3",
-     "act_gemini_tilt_4",
-     "act_gemini_tilt_5"
-    ]
-   }
+   ]
   },
   "q版/本鲸扮小克.png": {
    "cell": [
-    100,
-    110
+    399,
+    515
    ],
-   "cols": 8,
-   "rows": 12,
-   "pad": 2,
-   "margin": 2,
+   "cols": 6,
+   "rows": 3,
+   "pad": 0,
+   "margin": 0,
+   "note": "素材包动作表原样替换：人物/bigfish_本鲸扮小克/动作表.png 字节拷贝，未缩放未压缩；姿势矩形与锚点同源见 人物/bigfish_本鲸扮小克/动作表.json。",
    "frames": [
     {
-     "name": "act_bigfish_bow_0",
+     "name": "bigfish_idle",
      "row": 0,
      "col": 0,
      "sheet": [
-      10,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      1682,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_bow_1",
-     "row": 0,
-     "col": 1,
-     "sheet": [
-      112,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      1768,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_bow_2",
-     "row": 0,
-     "col": 2,
-     "sheet": [
-      214,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      1854,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_bow_3",
-     "row": 0,
-     "col": 3,
-     "sheet": [
-      316,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      1940,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_bow_4",
-     "row": 0,
-     "col": 4,
-     "sheet": [
-      418,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      2,
-      3502,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_bow_5",
-     "row": 0,
-     "col": 5,
-     "sheet": [
-      520,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      88,
-      3502,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_bow_6",
-     "row": 0,
-     "col": 6,
-     "sheet": [
-      622,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      776,
-      3502,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_bow_7",
-     "row": 0,
-     "col": 7,
-     "sheet": [
-      724,
-      22,
-      84,
-      90
-     ],
-     "atlas": [
-      862,
-      3502,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_0",
-     "row": 1,
-     "col": 0,
-     "sheet": [
-      10,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      174,
-      3463,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_1",
-     "row": 1,
-     "col": 1,
-     "sheet": [
-      112,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      260,
-      3463,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_2",
-     "row": 1,
-     "col": 2,
-     "sheet": [
-      214,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      346,
-      3463,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_3",
-     "row": 1,
-     "col": 3,
-     "sheet": [
-      316,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      432,
-      3463,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_4",
-     "row": 1,
-     "col": 4,
-     "sheet": [
-      418,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      518,
-      3463,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_5",
-     "row": 1,
-     "col": 5,
-     "sheet": [
-      520,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      604,
-      3463,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_6",
-     "row": 1,
-     "col": 6,
-     "sheet": [
-      622,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      690,
-      3463,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_eat_7",
-     "row": 1,
-     "col": 7,
-     "sheet": [
-      724,
-      134,
-      84,
-      90
-     ],
-     "atlas": [
-      1080,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_0",
-     "row": 2,
-     "col": 0,
-     "sheet": [
-      8,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1654,
-      3098,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_1",
-     "row": 2,
-     "col": 1,
-     "sheet": [
-      110,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1744,
-      3098,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_2",
-     "row": 2,
-     "col": 2,
-     "sheet": [
-      212,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1834,
-      3098,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_3",
-     "row": 2,
-     "col": 3,
-     "sheet": [
-      314,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1924,
-      3098,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_4",
-     "row": 2,
-     "col": 4,
-     "sheet": [
-      416,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1654,
-      3204,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_5",
-     "row": 2,
-     "col": 5,
-     "sheet": [
-      518,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1744,
-      3204,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_6",
-     "row": 2,
-     "col": 6,
-     "sheet": [
-      620,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1834,
-      3204,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_hop_7",
-     "row": 2,
-     "col": 7,
-     "sheet": [
-      722,
-      232,
-      88,
-      104
-     ],
-     "atlas": [
-      1924,
-      3204,
-      88,
-      104
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_0",
-     "row": 3,
-     "col": 0,
-     "sheet": [
-      10,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      1716,
-      3403,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_1",
-     "row": 3,
-     "col": 1,
-     "sheet": [
-      112,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      1802,
-      3403,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_2",
-     "row": 3,
-     "col": 2,
-     "sheet": [
-      214,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      1888,
-      3403,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_3",
-     "row": 3,
-     "col": 3,
-     "sheet": [
-      316,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      2,
-      3410,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_4",
-     "row": 3,
-     "col": 4,
-     "sheet": [
-      418,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      88,
-      3410,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_5",
-     "row": 3,
-     "col": 5,
-     "sheet": [
-      520,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      822,
-      3410,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_6",
-     "row": 3,
-     "col": 6,
-     "sheet": [
-      622,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      908,
-      3410,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_idle_7",
-     "row": 3,
-     "col": 7,
-     "sheet": [
-      724,
-      358,
-      84,
-      90
-     ],
-     "atlas": [
-      994,
-      3410,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_nod_0",
-     "row": 4,
-     "col": 0,
-     "sheet": [
-      10,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1166,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_nod_1",
-     "row": 4,
-     "col": 1,
-     "sheet": [
-      112,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1252,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_nod_2",
-     "row": 4,
-     "col": 2,
-     "sheet": [
-      214,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1338,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_nod_3",
-     "row": 4,
-     "col": 3,
-     "sheet": [
-      316,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1424,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_nod_4",
-     "row": 4,
-     "col": 4,
-     "sheet": [
-      418,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1510,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_nod_5",
-     "row": 4,
-     "col": 5,
-     "sheet": [
-      520,
-      470,
-      84,
-      90
-     ],
-     "atlas": [
-      1596,
-      3495,
-      84,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_point_0",
-     "row": 4,
-     "col": 6,
-     "sheet": [
-      617,
-      470,
-      94,
-      90
-     ],
-     "atlas": [
-      1116,
-      3311,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_point_1",
-     "row": 4,
-     "col": 7,
-     "sheet": [
-      719,
-      470,
-      94,
-      90
-     ],
-     "atlas": [
-      1212,
-      3311,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_point_2",
-     "row": 5,
-     "col": 0,
-     "sheet": [
-      5,
-      582,
-      94,
-      90
-     ],
-     "atlas": [
-      1308,
-      3311,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_point_3",
-     "row": 5,
-     "col": 1,
-     "sheet": [
-      107,
-      582,
-      94,
-      90
-     ],
-     "atlas": [
-      1404,
-      3311,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_point_4",
-     "row": 5,
-     "col": 2,
-     "sheet": [
-      209,
-      582,
-      94,
-      90
-     ],
-     "atlas": [
-      1500,
-      3311,
-      94,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_point_5",
-     "row": 5,
-     "col": 3,
-     "sheet": [
+      76,
+      21,
       311,
-      582,
-      94,
-      90
+      485
      ],
-     "atlas": [
-      2,
-      3318,
-      94,
-      90
+     "anchor": [
+      142.52,
+      482.99
      ]
     },
     {
-     "name": "act_bigfish_sad_0",
-     "row": 5,
-     "col": 4,
-     "sheet": [
-      417,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      558,
-      3371,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_sad_1",
-     "row": 5,
-     "col": 5,
-     "sheet": [
-      519,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      646,
-      3371,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_sad_2",
-     "row": 5,
-     "col": 6,
-     "sheet": [
-      621,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      734,
-      3371,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_sad_3",
-     "row": 5,
-     "col": 7,
-     "sheet": [
-      723,
-      582,
-      86,
-      90
-     ],
-     "atlas": [
-      1100,
-      3403,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_sad_4",
-     "row": 6,
-     "col": 0,
-     "sheet": [
-      9,
-      694,
-      86,
-      90
-     ],
-     "atlas": [
-      1188,
-      3403,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_sad_5",
-     "row": 6,
+     "name": "bigfish_blink",
+     "row": 0,
      "col": 1,
      "sheet": [
-      111,
-      694,
-      86,
-      90
+      476,
+      21,
+      310,
+      485
      ],
-     "atlas": [
-      1276,
-      3403,
-      86,
-      90
+     "anchor": [
+      141.52,
+      482.99
      ]
     },
     {
-     "name": "act_bigfish_shake_0",
-     "row": 6,
+     "name": "bigfish_wave",
+     "row": 0,
      "col": 2,
      "sheet": [
-      211,
-      694,
-      90,
-      90
+      858,
+      21,
+      320,
+      485
      ],
-     "atlas": [
-      98,
-      3318,
-      90,
-      90
+     "anchor": [
+      158.99,
+      482.99
      ]
     },
     {
-     "name": "act_bigfish_shake_1",
-     "row": 6,
+     "name": "bigfish_offer",
+     "row": 0,
      "col": 3,
      "sheet": [
+      1268,
+      21,
+      319,
+      485
+     ],
+     "anchor": [
+      147.98,
+      482.99
+     ]
+    },
+    {
+     "name": "bigfish_eat",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      1673,
+      23,
+      306,
+      483
+     ],
+     "anchor": [
+      141.98,
+      480.99
+     ]
+    },
+    {
+     "name": "bigfish_jump",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      2011,
+      14,
+      335,
+      430
+     ],
+     "anchor": [
+      202.51,
+      490.01
+     ]
+    },
+    {
+     "name": "bigfish_shock",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      76,
+      528,
       313,
-      694,
-      90,
-      90
+      493
      ],
-     "atlas": [
-      824,
-      3318,
-      90,
-      90
+     "anchor": [
+      143.02,
+      490.99
      ]
     },
     {
-     "name": "act_bigfish_shake_2",
-     "row": 6,
-     "col": 4,
-     "sheet": [
-      415,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      916,
-      3318,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shake_3",
-     "row": 6,
-     "col": 5,
-     "sheet": [
-      517,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      1008,
-      3318,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shake_4",
-     "row": 6,
-     "col": 6,
-     "sheet": [
-      619,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      190,
-      3371,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shake_5",
-     "row": 6,
-     "col": 7,
-     "sheet": [
-      721,
-      694,
-      90,
-      90
-     ],
-     "atlas": [
-      282,
-      3371,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shake_6",
-     "row": 7,
-     "col": 0,
-     "sheet": [
-      7,
-      806,
-      90,
-      90
-     ],
-     "atlas": [
-      374,
-      3371,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shake_7",
-     "row": 7,
+     "name": "bigfish_cry",
+     "row": 1,
      "col": 1,
      "sheet": [
-      109,
-      806,
-      90,
-      90
-     ],
-     "atlas": [
-      466,
-      3371,
-      90,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shiver_0",
-     "row": 7,
-     "col": 2,
-     "sheet": [
-      213,
-      806,
-      86,
-      90
-     ],
-     "atlas": [
-      1364,
-      3403,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shiver_1",
-     "row": 7,
-     "col": 3,
-     "sheet": [
-      315,
-      806,
-      86,
-      90
-     ],
-     "atlas": [
-      1452,
-      3403,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shiver_2",
-     "row": 7,
-     "col": 4,
-     "sheet": [
-      417,
-      806,
-      86,
-      90
-     ],
-     "atlas": [
-      1540,
-      3403,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_shiver_3",
-     "row": 7,
-     "col": 5,
-     "sheet": [
-      519,
-      806,
-      86,
-      90
-     ],
-     "atlas": [
-      1628,
-      3403,
-      86,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_0",
-     "row": 7,
-     "col": 6,
-     "sheet": [
-      623,
-      806,
-      82,
-      90
-     ],
-     "atlas": [
-      948,
-      3502,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_1",
-     "row": 7,
-     "col": 7,
-     "sheet": [
-      725,
-      806,
-      82,
-      90
-     ],
-     "atlas": [
-      174,
-      3555,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_2",
-     "row": 8,
-     "col": 0,
-     "sheet": [
-      11,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      258,
-      3555,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_3",
-     "row": 8,
-     "col": 1,
-     "sheet": [
-      113,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      342,
-      3555,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_4",
-     "row": 8,
-     "col": 2,
-     "sheet": [
-      215,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      426,
-      3555,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_5",
-     "row": 8,
-     "col": 3,
-     "sheet": [
-      317,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      510,
-      3555,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_6",
-     "row": 8,
-     "col": 4,
-     "sheet": [
-      419,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      594,
-      3555,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_spin_7",
-     "row": 8,
-     "col": 5,
-     "sheet": [
-      521,
-      918,
-      82,
-      90
-     ],
-     "atlas": [
-      678,
-      3555,
-      82,
-      90
-     ]
-    },
-    {
-     "name": "act_bigfish_surprise_0",
-     "row": 8,
-     "col": 6,
-     "sheet": [
-      621,
-      910,
-      86,
-      98
-     ],
-     "atlas": [
-      2,
-      3218,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_bigfish_surprise_1",
-     "row": 8,
-     "col": 7,
-     "sheet": [
-      723,
-      910,
-      86,
-      98
-     ],
-     "atlas": [
-      90,
-      3218,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_bigfish_surprise_2",
-     "row": 9,
-     "col": 0,
-     "sheet": [
-      9,
-      1022,
-      86,
-      98
-     ],
-     "atlas": [
-      178,
-      3218,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_bigfish_surprise_3",
-     "row": 9,
-     "col": 1,
-     "sheet": [
-      111,
-      1022,
-      86,
-      98
-     ],
-     "atlas": [
-      852,
-      3218,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_bigfish_surprise_4",
-     "row": 9,
-     "col": 2,
-     "sheet": [
-      213,
-      1022,
-      86,
-      98
-     ],
-     "atlas": [
-      940,
-      3218,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_bigfish_surprise_5",
-     "row": 9,
-     "col": 3,
-     "sheet": [
-      315,
-      1022,
-      86,
-      98
-     ],
-     "atlas": [
-      1028,
-      3218,
-      86,
-      98
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_0",
-     "row": 9,
-     "col": 4,
-     "sheet": [
-      413,
-      1029,
-      94,
-      91
-     ],
-     "atlas": [
-      1116,
-      3218,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_1",
-     "row": 9,
-     "col": 5,
-     "sheet": [
-      515,
-      1029,
-      94,
-      91
-     ],
-     "atlas": [
-      1212,
-      3218,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_2",
-     "row": 9,
-     "col": 6,
-     "sheet": [
-      617,
-      1029,
-      94,
-      91
-     ],
-     "atlas": [
-      1308,
-      3218,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_3",
-     "row": 9,
-     "col": 7,
-     "sheet": [
-      719,
-      1029,
-      94,
-      91
-     ],
-     "atlas": [
-      1404,
-      3218,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_4",
-     "row": 10,
-     "col": 0,
-     "sheet": [
-      5,
-      1141,
-      94,
-      91
-     ],
-     "atlas": [
-      1500,
-      3218,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_5",
-     "row": 10,
-     "col": 1,
-     "sheet": [
-      107,
-      1141,
-      94,
-      91
-     ],
-     "atlas": [
-      266,
-      3278,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_6",
-     "row": 10,
-     "col": 2,
-     "sheet": [
-      209,
-      1141,
-      94,
-      91
-     ],
-     "atlas": [
-      362,
-      3278,
-      94,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_sway_7",
-     "row": 10,
-     "col": 3,
-     "sheet": [
+      473,
+      544,
       311,
-      1141,
-      94,
-      91
+      477
      ],
-     "atlas": [
-      458,
-      3278,
-      94,
-      91
+     "anchor": [
+      144.98,
+      474.99
      ]
     },
     {
-     "name": "act_bigfish_wave_0",
-     "row": 10,
-     "col": 4,
-     "sheet": [
-      416,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      554,
-      3278,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_wave_1",
-     "row": 10,
-     "col": 5,
-     "sheet": [
-      518,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      644,
-      3278,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_wave_2",
-     "row": 10,
-     "col": 6,
-     "sheet": [
-      620,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      734,
-      3278,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_wave_3",
-     "row": 10,
-     "col": 7,
-     "sheet": [
-      722,
-      1141,
-      88,
-      91
-     ],
-     "atlas": [
-      1596,
-      3310,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_wave_4",
-     "row": 11,
-     "col": 0,
-     "sheet": [
-      8,
-      1253,
-      88,
-      91
-     ],
-     "atlas": [
-      1686,
-      3310,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_wave_5",
-     "row": 11,
-     "col": 1,
-     "sheet": [
-      110,
-      1253,
-      88,
-      91
-     ],
-     "atlas": [
-      1776,
-      3310,
-      88,
-      91
-     ]
-    },
-    {
-     "name": "act_bigfish_wave_6",
-     "row": 11,
+     "name": "bigfish_walk0",
+     "row": 1,
      "col": 2,
      "sheet": [
-      212,
-      1253,
-      88,
-      91
+      806,
+      545,
+      348,
+      476
      ],
-     "atlas": [
-      1866,
-      3310,
-      88,
-      91
+     "anchor": [
+      210.5,
+      474.01
      ]
     },
     {
-     "name": "act_bigfish_wave_7",
-     "row": 11,
+     "name": "bigfish_walk1",
+     "row": 1,
      "col": 3,
      "sheet": [
-      314,
-      1253,
-      88,
-      91
+      1230,
+      545,
+      281,
+      476
      ],
-     "atlas": [
-      1956,
-      3310,
-      88,
-      91
+     "anchor": [
+      186.48,
+      474.01
+     ]
+    },
+    {
+     "name": "bigfish_walk2",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      1621,
+      545,
+      334,
+      476
+     ],
+     "anchor": [
+      194.48,
+      474.01
+     ]
+    },
+    {
+     "name": "bigfish_walk3",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      2030,
+      545,
+      278,
+      476
+     ],
+     "anchor": [
+      184.47,
+      474.01
+     ]
+    },
+    {
+     "name": "bigfish_bow",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      62,
+      1071,
+      316,
+      465
+     ],
+     "anchor": [
+      156.52,
+      463.01
+     ]
+    },
+    {
+     "name": "bigfish_pout",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      453,
+      1043,
+      326,
+      493
+     ],
+     "anchor": [
+      165.5,
+      491.01
+     ]
+    },
+    {
+     "name": "bigfish_shiver",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      861,
+      1039,
+      315,
+      497
+     ],
+     "anchor": [
+      155.51,
+      495.01
+     ]
+    },
+    {
+     "name": "bigfish_back",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      1273,
+      1042,
+      289,
+      494
+     ],
+     "anchor": [
+      143.02,
+      492.01
+     ]
+    },
+    {
+     "name": "bigfish_wave2",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      1632,
+      1051,
+      344,
+      485
+     ],
+     "anchor": [
+      183.02,
+      482.99
      ]
     }
-   ],
-   "formOf": "whale",
-   "charId": "bigfish",
-   "actions": {
-    "bow": [
-     "act_bigfish_bow_0",
-     "act_bigfish_bow_1",
-     "act_bigfish_bow_2",
-     "act_bigfish_bow_3",
-     "act_bigfish_bow_4",
-     "act_bigfish_bow_5",
-     "act_bigfish_bow_6",
-     "act_bigfish_bow_7"
-    ],
-    "eat": [
-     "act_bigfish_eat_0",
-     "act_bigfish_eat_1",
-     "act_bigfish_eat_2",
-     "act_bigfish_eat_3",
-     "act_bigfish_eat_4",
-     "act_bigfish_eat_5",
-     "act_bigfish_eat_6",
-     "act_bigfish_eat_7"
-    ],
-    "hop": [
-     "act_bigfish_hop_0",
-     "act_bigfish_hop_1",
-     "act_bigfish_hop_2",
-     "act_bigfish_hop_3",
-     "act_bigfish_hop_4",
-     "act_bigfish_hop_5",
-     "act_bigfish_hop_6",
-     "act_bigfish_hop_7"
-    ],
-    "idle": [
-     "act_bigfish_idle_0",
-     "act_bigfish_idle_1",
-     "act_bigfish_idle_2",
-     "act_bigfish_idle_3",
-     "act_bigfish_idle_4",
-     "act_bigfish_idle_5",
-     "act_bigfish_idle_6",
-     "act_bigfish_idle_7"
-    ],
-    "nod": [
-     "act_bigfish_nod_0",
-     "act_bigfish_nod_1",
-     "act_bigfish_nod_2",
-     "act_bigfish_nod_3",
-     "act_bigfish_nod_4",
-     "act_bigfish_nod_5"
-    ],
-    "point": [
-     "act_bigfish_point_0",
-     "act_bigfish_point_1",
-     "act_bigfish_point_2",
-     "act_bigfish_point_3",
-     "act_bigfish_point_4",
-     "act_bigfish_point_5"
-    ],
-    "sad": [
-     "act_bigfish_sad_0",
-     "act_bigfish_sad_1",
-     "act_bigfish_sad_2",
-     "act_bigfish_sad_3",
-     "act_bigfish_sad_4",
-     "act_bigfish_sad_5"
-    ],
-    "shake": [
-     "act_bigfish_shake_0",
-     "act_bigfish_shake_1",
-     "act_bigfish_shake_2",
-     "act_bigfish_shake_3",
-     "act_bigfish_shake_4",
-     "act_bigfish_shake_5",
-     "act_bigfish_shake_6",
-     "act_bigfish_shake_7"
-    ],
-    "shiver": [
-     "act_bigfish_shiver_0",
-     "act_bigfish_shiver_1",
-     "act_bigfish_shiver_2",
-     "act_bigfish_shiver_3"
-    ],
-    "spin": [
-     "act_bigfish_spin_0",
-     "act_bigfish_spin_1",
-     "act_bigfish_spin_2",
-     "act_bigfish_spin_3",
-     "act_bigfish_spin_4",
-     "act_bigfish_spin_5",
-     "act_bigfish_spin_6",
-     "act_bigfish_spin_7"
-    ],
-    "surprise": [
-     "act_bigfish_surprise_0",
-     "act_bigfish_surprise_1",
-     "act_bigfish_surprise_2",
-     "act_bigfish_surprise_3",
-     "act_bigfish_surprise_4",
-     "act_bigfish_surprise_5"
-    ],
-    "sway": [
-     "act_bigfish_sway_0",
-     "act_bigfish_sway_1",
-     "act_bigfish_sway_2",
-     "act_bigfish_sway_3",
-     "act_bigfish_sway_4",
-     "act_bigfish_sway_5",
-     "act_bigfish_sway_6",
-     "act_bigfish_sway_7"
-    ],
-    "wave": [
-     "act_bigfish_wave_0",
-     "act_bigfish_wave_1",
-     "act_bigfish_wave_2",
-     "act_bigfish_wave_3",
-     "act_bigfish_wave_4",
-     "act_bigfish_wave_5",
-     "act_bigfish_wave_6",
-     "act_bigfish_wave_7"
-    ]
-   }
+   ]
   },
   "行走/walk.png": {
    "cell": [
