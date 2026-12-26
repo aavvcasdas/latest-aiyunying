@@ -17,6 +17,7 @@ import atlasJson from './assets/cast_atlas.json';
 import actionsJson from './assets/cast_actions.json';
 import { FPS } from './timeline';
 import { rgb } from './kit';
+import { hdFrameTexture } from './hd'; // 高清图集（补丁 hd-characters）：有帧走 drawFrame 离屏纹理，没有的走旧图集
 
 export type CharId = 'whale' | 'gpt' | 'claude' | 'doubao' | 'gemini' | 'bigfish'; // 2026-12-24 封存 kimi/qwen/zai；bigfish 是本鲸伪装小克的形态「本鲸扮小克」（归入本鲸名下、仅扮演小克时登场，内部 id 仍为 bigfish，见 cast/source/bake_actions.mjs 名册注释）
 export type Wear = 'crown' | 'hood' | 'tophat' | 'bow' | 'tiara' | 'ears' | 'tail';
@@ -332,6 +333,7 @@ export class Actor {
   private layers: { wear: Wear; mesh: THREE.Mesh; mat: THREE.ShaderMaterial }[] = [];
   private key = '';
   private _hdLock = false; // 高清帧期间锁定旧路径（wear 叠层 / transition 需要与旧图集同坐标）
+  private _hdOn = false; // 当前帧是否正走高清纹理
   private seed: number;
   private transitionState = '';
   private k = 1;
@@ -352,6 +354,8 @@ export class Actor {
   }
 
   wear(w: Wear): this {
+    this._hdLock = true; // 服饰叠层按旧图集 rect 坐标绘制，基底强制走旧路径对齐
+    this.layoutCard(this.key, this.atlas.rects[this.key]);
     const tex = overlayTex(this.atlas, w, this.key);
     const mat = pixelMat(tex, tex.image.width, tex.image.height, this.id === 'whale' ? WHALE_PIXEL_SMOOTHING : 0);
     const mesh = new THREE.Mesh(cardGeo, mat);
@@ -362,14 +366,30 @@ export class Actor {
     return this;
   }
 
+  /** 按当前 key 布置卡片：高清图集有这帧就整幅显示 drawFrame 离屏画布（rect=整画布，高度与旧格一致）；没有（如豆包）或被锁定时走旧图集 rect。 */
+  private layoutCard(key: string, r: Rect): void {
+    const hdTex = this._hdLock ? null : hdFrameTexture(key, this.k);
+    const u = this.mat.uniforms;
+    this._hdOn = !!hdTex;
+    if (hdTex) {
+      u.map.value = hdTex.tex;
+      (u.texSize.value as THREE.Vector2).set(hdTex.w, hdTex.h);
+      (u.rect.value as THREE.Vector4).set(0, 0, hdTex.w, hdTex.h);
+      const wpp = (r[3] * PX * this.k) / hdTex.h; // 每高清像素的世界尺寸：画布高恰为旧格显示高度
+      this.card.scale.set(hdTex.w * wpp, hdTex.h * wpp, 1);
+    } else {
+      u.map.value = this.atlas.tex;
+      (u.texSize.value as THREE.Vector2).set(this.atlas.w, this.atlas.h);
+      (u.rect.value as THREE.Vector4).set(r[0], r[1], r[2], r[3]);
+      this.card.scale.set(r[2] * PX * this.k, r[3] * PX * this.k, 1);
+    }
+    this.height = r[3] * PX * this.k * this.baseSize;
+  }
   set(key: string): this {
-    if (key === this.key) return this;
     const r = this.atlas.rects[key];
     if (!r) throw new Error(`[cast] 缺少角色精灵「${key}」——按项目规则禁止静默回退到替代造型`);
     this.key = key; this.k = scaleFor(key);
-    (this.mat.uniforms.rect.value as THREE.Vector4).set(r[0], r[1], r[2], r[3]);
-    this.card.scale.set(r[2] * PX * this.k, r[3] * PX * this.k, 1);
-    this.height = r[3] * PX * this.k * this.baseSize;
+    this.layoutCard(key, r);
     this.syncLayers();
     return this;
   }
@@ -521,7 +541,7 @@ export class Actor {
     ].join(';');
   }
 
-  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; const r = this.atlas.rects[this.key]; this.card.scale.set(r[2]*PX*this.k,r[3]*PX*this.k,1); this.height = r[3]*PX*this.k*this.baseSize; this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; }
+  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; this.layoutCard(this.key, this.atlas.rects[this.key]); this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; }
 
   private commitEmote() {
     if (!this._emote) { if (this.emoteCard) this.emoteCard.visible = false; return; }

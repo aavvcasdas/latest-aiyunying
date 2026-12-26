@@ -1,7 +1,7 @@
 // Fixed-link characters (meta.rig) MUST use rigid-character.ts; never fall back
 // to strip deformation. The historical eight single-layer portraits below keep
 // their legacy renderer.
-// 「长大后的样子」进成片：把立绘（`人物/立绘/art/tachie/*.png`）沿脊柱切成横带，逐条平移 / 旋转 / 缩放，
+// 「长大后的样子」进成片：把立绘（`assets/tachie/*.png`）沿脊柱切成横带，逐条平移 / 旋转 / 缩放，
 // 每帧画进一张离屏 Canvas，再当贴图挂在一条面向相机的纸片上——和 Q 版像素角色用同一套机位、光照、景深。
 //
 // 用法（镜头里）：
@@ -13,12 +13,12 @@
 // 也可以让小时候和长大的自己同框说话。切换处要给转场（闪白 / 推镜），不要硬切。
 //
 // 为什么是「每帧重画一张 Canvas」而不是几十个网格：立绘的形变本来就是 2D 画布上的横带积分，
-// `人物/立绘/src/mv/rig.ts` 里那份 drawTachie 是唯一出处，这里直接调它，两边长得一模一样，也不用维护第二套公式。
+// `tachie-mv/rig.ts` 里那份 drawTachie 是唯一出处，这里直接调它，两边长得一模一样，也不用维护第二套公式。
 import * as THREE from 'three';
 import { rigidPose, drawRigidCharacter, validateBind, EMOTIONS, type RigidBind, type RigidPose, type RigidImages, type Emotion, type Limb } from './rigid-character';
 import anchorsJson from './assets/tachie_anchors.json';
-import { drawTachie, type TachieLayer } from '../../人物/立绘/src/mv/rig';
-import { poseOf, poseOfBlend, ACTIONS } from '../../人物/立绘/src/mv/actions';
+import { drawTachie, type TachieLayer } from './tachie-mv/rig';
+import { poseOf, poseOfBlend, ACTIONS } from './tachie-mv/actions';
 import type { Actor } from './actors';
 import type { Frame } from './core';
 import { imageOf, preloadImage } from './props';
@@ -211,7 +211,7 @@ export class Tachie {
   }
 
   /**
-   * 换成某个动作的第 t 秒（动作名见 人物/立绘/src/mv/actions.ts 的 ACTIONS）。
+   * 换成某个动作的第 t 秒（动作名见 tachie-mv/actions.ts 的 ACTIONS）。
    * t 是动作局部时间，T 是全片时间只用来叠呼吸，beat 是拍位；三者都不读全局状态。
    */
   act(action: string, t: number, T = 0, beat = t * 2): this {

@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import './tpl-loader.mjs';
-const {drawTachie}=await import('../../人物/立绘/src/mv/rig.ts');
-const {basePose}=await import('../../人物/立绘/src/mv/actions.ts');
+const {drawTachie}=await import('../engine/tachie-mv/rig.ts');
+const {basePose}=await import('../engine/tachie-mv/actions.ts');
 const {TACHIE,preloadTachie,setTachieUrls}=await import('../engine/tachie.ts');
 
 function context(){

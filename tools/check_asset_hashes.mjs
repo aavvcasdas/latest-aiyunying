@@ -24,24 +24,21 @@ const SPEC = [
   { path: '番外MV/超级棒棒糖_童年治愈3D/源码/public/mv/atlas.png', role: 'atlas-mirror', source: MASTER },
   { path: '番外MV/把回忆拼好_opus5.5max/源码/src/mv/assets/atlas.png', role: 'repacked-atlas-variant', note: '1024×1922 repack for the opus engine' },
   { path: '通用模板/engine/assets/fonts/ZCOOLKuaiLe-Regular.ttf', role: 'canonical-font' },
-  { path: '人物/立绘/public/fonts/ZCOOLKuaiLe-Regular.ttf', role: 'font-mirror', source: '通用模板/engine/assets/fonts/ZCOOLKuaiLe-Regular.ttf' },
-  { path: '人物/立绘/public/audio/goujiqishi.mp3', role: 'audio-copy', source: '《勾指起誓》.mp3' },
   { path: '《勾指起誓》.mp3', role: 'canonical-audio' },
-  { path: '人物/立绘/art/tachie/metrics.json', role: 'standing-art-metrics' },
   { path: 'tools/render_defaults.json', role: 'render-quality-defaults' },
   { path: 'requirements.txt', role: 'python-bootstrap' },
   { path: '.github/workflows/ci.yml', role: 'ci-workflow' },
-  ...['whale', 'gpt', 'claude', 'doubao', 'gemini', 'kimi', 'qwen', 'zai'].flatMap((id) => [
-    { path: `人物/立绘/art/tachie/${id}.png`, role: 'canonical-tachie' },
-    { path: `人物/立绘/public/tachie/${id}.png`, role: 'tachie-mirror', source: `人物/立绘/art/tachie/${id}.png` },
-  ]),
+  // 立绘底图 2026-12-26 随 人物/立绘 站整体删除迁入引擎 assets（kimi/qwen/zai 已封存，不再登记）
+  ...['whale', 'gpt', 'claude', 'doubao', 'gemini'].map((id) => (
+    { path: `通用模板/engine/assets/tachie/${id}.png`, role: 'canonical-tachie' }
+  )),
 ];
 
 // Discover additive characters from the registry instead of fixing the whitelist
-// to eight historical ids. Paths use the same base as key-tachie.mjs.
+// to eight historical ids. Anchor base/layers paths are relative to engine/assets.
 const anchors=JSON.parse(fs.readFileSync(path.join(ROOT,'通用模板/engine/assets/tachie_anchors.json'),'utf8')).anchors;
 for(const a of Object.values(anchors)) for(const file of [a.base,...Object.values(a.layers??{})].filter(Boolean)) {
-  const relative=path.relative(ROOT,path.resolve(ROOT,'人物/立绘',file)).split(path.sep).join('/');
+  const relative=path.relative(ROOT,path.resolve(ROOT,'通用模板/engine/assets',file)).split(path.sep).join('/');
   if(relative.startsWith('../')) throw new Error('Asset path must stay inside repository: '+file);
   if(!SPEC.some(e=>e.path===relative)) SPEC.push({path:relative,role:'registered-tachie-layer'});
 }

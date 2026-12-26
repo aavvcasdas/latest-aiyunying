@@ -25,8 +25,8 @@
     {
       "path": "通用模板/engine/assets/tachie_anchors.json",
       "role": "canonical-rig-anchors",
-      "sha256": "36cde0e0e401369523021975d7cd792bd4038c22a74cddc68f73e174f9786824",
-      "bytes": 2077
+      "sha256": "41df9b57b0d623398d7f659d8e7d74f00e3711a60e8e031d825c75449b6ea47a",
+      "bytes": 1611
     },
     {
       "path": "人物/atlas.png",
@@ -69,30 +69,10 @@
       "bytes": 1514968
     },
     {
-      "path": "人物/立绘/public/fonts/ZCOOLKuaiLe-Regular.ttf",
-      "role": "font-mirror",
-      "source": "通用模板/engine/assets/fonts/ZCOOLKuaiLe-Regular.ttf",
-      "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
-      "bytes": 1514968
-    },
-    {
-      "path": "人物/立绘/public/audio/goujiqishi.mp3",
-      "role": "audio-copy",
-      "source": "《勾指起誓》.mp3",
-      "sha256": "0a998fcd98ecebcc875a406b57b7e9beb9f5617c55e9704ca4bdb850b1a240ab",
-      "bytes": 2940552
-    },
-    {
       "path": "《勾指起誓》.mp3",
       "role": "canonical-audio",
       "sha256": "0a998fcd98ecebcc875a406b57b7e9beb9f5617c55e9704ca4bdb850b1a240ab",
       "bytes": 2940552
-    },
-    {
-      "path": "人物/立绘/art/tachie/metrics.json",
-      "role": "standing-art-metrics",
-      "sha256": "c7a83fd6589bb2b9caaf0ab75612b9466b977881539463a992075a6ce5f3be5d",
-      "bytes": 3547
     },
     {
       "path": "tools/render_defaults.json",
@@ -113,108 +93,34 @@
       "bytes": 539
     },
     {
-      "path": "人物/立绘/art/tachie/whale.png",
+      "path": "通用模板/engine/assets/tachie/whale.png",
       "role": "canonical-tachie",
       "sha256": "58a561cab42a6e19ae17604c77e2d810b063b69b0d243791c875fde4d5d81119",
       "bytes": 918231
     },
     {
-      "path": "人物/立绘/public/tachie/whale.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/whale.png",
-      "sha256": "58a561cab42a6e19ae17604c77e2d810b063b69b0d243791c875fde4d5d81119",
-      "bytes": 918231
-    },
-    {
-      "path": "人物/立绘/art/tachie/gpt.png",
+      "path": "通用模板/engine/assets/tachie/gpt.png",
       "role": "canonical-tachie",
       "sha256": "3299a396258ec8970ca53dda7943b12e7d0a647ea13e2ef34772c8f5e926881b",
       "bytes": 1039068
     },
     {
-      "path": "人物/立绘/public/tachie/gpt.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/gpt.png",
-      "sha256": "3299a396258ec8970ca53dda7943b12e7d0a647ea13e2ef34772c8f5e926881b",
-      "bytes": 1039068
-    },
-    {
-      "path": "人物/立绘/art/tachie/claude.png",
+      "path": "通用模板/engine/assets/tachie/claude.png",
       "role": "canonical-tachie",
       "sha256": "197dd0bd81fd282e9dbf482b26e17715285db2d243b3cdc229b32932ee6d0ef9",
       "bytes": 1041887
     },
     {
-      "path": "人物/立绘/public/tachie/claude.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/claude.png",
-      "sha256": "197dd0bd81fd282e9dbf482b26e17715285db2d243b3cdc229b32932ee6d0ef9",
-      "bytes": 1041887
-    },
-    {
-      "path": "人物/立绘/art/tachie/doubao.png",
+      "path": "通用模板/engine/assets/tachie/doubao.png",
       "role": "canonical-tachie",
       "sha256": "cba9b85387626d87a6d3cf1161effa2a49152f460313d10cb5ec220e657fffd2",
       "bytes": 784377
     },
     {
-      "path": "人物/立绘/public/tachie/doubao.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/doubao.png",
-      "sha256": "cba9b85387626d87a6d3cf1161effa2a49152f460313d10cb5ec220e657fffd2",
-      "bytes": 784377
-    },
-    {
-      "path": "人物/立绘/art/tachie/gemini.png",
+      "path": "通用模板/engine/assets/tachie/gemini.png",
       "role": "canonical-tachie",
       "sha256": "957f19e76c89ea9fef016e773b94d2f6111125fb85e18ecbfd0373116156472b",
       "bytes": 838735
-    },
-    {
-      "path": "人物/立绘/public/tachie/gemini.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/gemini.png",
-      "sha256": "957f19e76c89ea9fef016e773b94d2f6111125fb85e18ecbfd0373116156472b",
-      "bytes": 838735
-    },
-    {
-      "path": "人物/立绘/art/tachie/kimi.png",
-      "role": "canonical-tachie",
-      "sha256": "38d3b40167b94012b3321ca26dc052341e48cdb2ec6a6794484ffe5a0f704023",
-      "bytes": 716502
-    },
-    {
-      "path": "人物/立绘/public/tachie/kimi.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/kimi.png",
-      "sha256": "38d3b40167b94012b3321ca26dc052341e48cdb2ec6a6794484ffe5a0f704023",
-      "bytes": 716502
-    },
-    {
-      "path": "人物/立绘/art/tachie/qwen.png",
-      "role": "canonical-tachie",
-      "sha256": "7d9c78c3eb3788868526000004812e0edfd05cc2e7cbe74aee40dd648bd5f5e4",
-      "bytes": 905374
-    },
-    {
-      "path": "人物/立绘/public/tachie/qwen.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/qwen.png",
-      "sha256": "7d9c78c3eb3788868526000004812e0edfd05cc2e7cbe74aee40dd648bd5f5e4",
-      "bytes": 905374
-    },
-    {
-      "path": "人物/立绘/art/tachie/zai.png",
-      "role": "canonical-tachie",
-      "sha256": "1863c8847c879801a724cb57804774ee14a4b2ab5d67209a8c12bf350ff1fd13",
-      "bytes": 738071
-    },
-    {
-      "path": "人物/立绘/public/tachie/zai.png",
-      "role": "tachie-mirror",
-      "source": "人物/立绘/art/tachie/zai.png",
-      "sha256": "1863c8847c879801a724cb57804774ee14a4b2ab5d67209a8c12bf350ff1fd13",
-      "bytes": 738071
     }
   ]
 }

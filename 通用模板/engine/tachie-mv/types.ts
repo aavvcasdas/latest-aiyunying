@@ -1,3 +1,4 @@
+// 2026-12-26 自 人物/立绘/src/mv/ 迁入引擎（原立绘站整体删除，本模块为 tachie.ts 的依赖，逐字保留。
 export type CastId = "whale" | "gpt" | "claude" | "gemini" | "kimi" | "doubao" | "qwen" | "zai";
 export type Framing = "full" | "knee" | "bust";
 

@@ -82,7 +82,7 @@ export function hdFrameTexture(frameName: string, k: number): { tex: THREE.Textu
   tex.premultiplyAlpha = false;
   tex.needsUpdate = true;
   const entry = { tex, w: W, h: H };
-  if (cache.size > 160) cache.clear();
+  if (cache.size > 160) { for (const e of cache.values()) e.tex.dispose(); cache.clear(); }
   cache.set(cacheKey, entry);
   return entry;
 }

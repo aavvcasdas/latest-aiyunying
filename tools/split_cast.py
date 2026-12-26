@@ -14,7 +14,7 @@
     道具/props.png           prop_* 15 帧
     特效/fx.png              fx_* 21 帧
     index.json             每张图里的行列坐标 + 原图坐标
-    立绘/                   七头身（art/raw 原图、art/tachie 抠图、rig 引擎），脚本不覆盖
+    （七头身立绘底图在 通用模板/engine/assets/tachie/，rig 引擎在 engine/tachie.ts，脚本不覆盖）
 
 默认是 check-only：只读母版与坐标表，不删也不写任何文件（日常用 `npm run assets:check`）。
 确实要重建派生图时显式加 --write；写之前请确认 assets.manifest.json 会跟着更新。
@@ -173,10 +173,10 @@ def main():
 
     json.dump(index, open(os.path.join(out, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-    # ③ 长大立绘：已经在 人物/立绘/ 里（art/raw 原图 + art/tachie 抠图），这里只报数
-    raw = os.path.join(out, '立绘/art/raw')
+    # ③ 长大立绘底图：2026-12-26 起在 通用模板/engine/assets/tachie/（只报数，kimi/qwen/zai 封存无图）
+    raw = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), '通用模板/engine/assets/tachie')
     n = sum(1 for who in cast if os.path.exists(os.path.join(raw, f'{who}.png')))
-    print(f'立绘/art/raw {n} 张' + ('' if n == len(cast) else '（有角色缺原图）'))
+    print(f'engine/assets/tachie {n} 张')
 
     total = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(out) for f in fs)
     print(f'人物/ 合计 {total / 1048576:.1f} MB，{sum(len(fs) for _, _, fs in os.walk(out))} 个文件')

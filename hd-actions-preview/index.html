@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清新人物 · 全部动作预览</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; background: linear-gradient(180deg, #fdf6ec, #f3ecff 60%, #e8f3ff); color: #43375a; }
+  header { padding: 28px 20px 8px; text-align: center; }
+  header h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 2px; }
+  header p { margin: 0; color: #8a7ca8; font-size: 14px; }
+  section { max-width: 1220px; margin: 0 auto; padding: 18px 16px 6px; }
+  section h2 { font-size: 20px; margin: 10px 4px 12px; }
+  section h2 .en { color: #a594c4; font-size: 14px; margin-left: 8px; letter-spacing: 1px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 14px; }
+  .card { background: rgba(255,255,255,.82); border: 1px solid #ead9ff; border-radius: 16px; padding: 10px 10px 8px; box-shadow: 0 4px 14px rgba(120,90,180,.08); }
+  .card canvas { display: block; width: 100%; height: auto; border-radius: 10px; background: radial-gradient(120% 90% at 50% 0%, #fffdf8, #f7eefc); }
+  .card .t { font-size: 14px; font-weight: 600; margin-top: 8px; text-align: center; }
+  .card .s { font-size: 11px; color: #9b8bb5; text-align: center; margin-top: 2px; }
+  footer { text-align: center; color: #a594c4; font-size: 12px; padding: 22px 0 30px; }
+  #err { display: none; max-width: 640px; margin: 30px auto; background: #fff1f1; border: 1px solid #ffc9c9; color: #b23b3b; border-radius: 12px; padding: 14px 18px; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>高清新人物 · 全部动作</h1>
+  <p>补丁图集 characters-hd.webp（460 帧）× 5 位角色：本鲸 / 本鲸扮小克 / 龙娘 / 小克 / 哈吉米 —— 每格按动作表 fps 循环播放（非循环动作用到最后一帧停住）</p>
+</header>
+<div id="err"></div>
+<main id="main"></main>
+<footer>数据源：通用模板/engine/hd-characters/（hd-characters.json + actions.json + characters-hd.webp），由补丁模块 drawFrame 直接绘制</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
