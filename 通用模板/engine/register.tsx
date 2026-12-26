@@ -6,6 +6,7 @@
 import React from 'react';
 import { Composition, registerRoot } from 'remotion';
 import { loadAtlas } from './actors';
+import { loadHd } from './hd'; // 高清图集预载（失败自动回退旧图集）
 import { castPreflight, type CastReport } from './engine';
 import { makeFilm, type FilmProps } from './Film';
 import { loadFontCoverage } from './fonts';

@@ -1,0 +1,12 @@
+{
+ "id": "all-actions-sample",
+ "kind": "day",
+ "title": "全人物动作样片",
+ "script": "台词.txt",
+ "speaker": "whale",
+ "output": "成片/全人物动作样片",
+ "video": {
+  "bitrate": "2000k",
+  "preset": "medium"
+ }
+}
