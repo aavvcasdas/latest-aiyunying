@@ -44,3 +44,19 @@ Gemini 娘 · Q 版绿幕提示词（蓝紫渐变×星空四角星，猫耳）
 设定图源（旧版）：lmy414/ai-chan-sheets 的 `设定图/10_Gemini娘/便于查看/横版完整设定图_01_三视图_查看用.jpg`（正面板），CC BY-NC-SA 4.0。
 许可：形象原作 ZipZipPipe《大AI和小AI们》；均 CC BY-NC-SA 4.0（署名—非商业—相同方式共享）。
 2026-12-24 新三视图为用户本轮提供，许可状态同本鲸重画行：见 `素材许可与来源.md`。
+
+=== 2026-12-25 行走直读版（第五轮）提示词与方法存档 ===
+
+现行 walk_gemini_0-7 为第五轮逐帧直读版（覆盖上方重画节的行走表旧法）：
+身份锚 gemini_side_clean.png + 小克姿势参考 claude_pose_{i}.png，8 帧并行生成
+（原图 /tmp/bigfish_gen/walkG/gemini_f0.png–gemini_f7.png，接触表 gemini_contact_direct.png），
+去底裁剪（walkC/processC.py 的 key/trim）后以原尺寸存 gemini_redraw_refs/walk_frames/gemini_walk_{i}.png，
+build_gemini_sprites.py 直读装配（画布 86×84；归一化为按裁剪高度中位拉齐 + 头带质心锚定）。
+提示词用与大肥鱼第五轮相同的骨架（复现模板与英文相位句原文见
+人物/提示词/bigfish_q版_绿幕.txt，只换角色外观句）：蓝紫渐变长卷发、猫耳、环状呆毛、
+双发包藏青缎带与四角星饰、异色瞳、藏青白服装与星坠长缎带、蓬松蓝紫渐变猫尾。
+
+已知状态（2026-12-25 复核图集 walk_gemini_0-7）：尺寸均匀，但相位 f6 应为 contact 大步却为
+passing 并步、f7 应为 passing 却为大步，接缝 f7→f0 撞步（与大肥鱼旧版同类问题）；
+builder 归一化仍为按裁剪高度拉齐（与大肥鱼修复前同法）。修复路径已备：按小克姿势逐帧重生成
++ 改头宽归一（方法见 bigfish 文件），待用户确认后执行。
