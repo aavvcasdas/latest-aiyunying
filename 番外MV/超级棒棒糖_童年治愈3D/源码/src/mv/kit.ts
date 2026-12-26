@@ -136,6 +136,10 @@ function uvRect(uv: THREE.BufferAttribute, key: string) {
   const u0 = (x + e) / ATLAS_W, u1 = (x + w - e) / ATLAS_W, v0 = 1 - (y + h - e) / ATLAS_H, v1 = 1 - (y + e) / ATLAS_H;
   uv.setXY(0, u0, v1); uv.setXY(1, u1, v1); uv.setXY(2, u0, v0); uv.setXY(3, u1, v0); uv.needsUpdate = true; return r;
 }
+/** 高清帧整图 UV（CanvasTexture 自带 flipY，整幅显示即正向） */
+function fullUv(uv: THREE.BufferAttribute) {
+  uv.setXY(0, 0, 1); uv.setXY(1, 1, 1); uv.setXY(2, 0, 0); uv.setXY(3, 1, 0); uv.needsUpdate = true;
+}
 export type Who = 'whale' | 'gpt' | 'claude' | 'doubao' | 'gemini' | 'kimi' | 'qwen' | 'zai';
 export const WHO: Who[] = ['whale', 'gpt', 'claude', 'doubao', 'gemini', 'kimi', 'qwen', 'zai'];
 
