@@ -29,7 +29,17 @@
 </header>
 <div id="err"></div>
 <main id="main"></main>
-<footer>数据源：通用模板/engine/hd-characters/（hd-characters.json + actions.json + characters-hd.webp），由补丁模块 drawFrame 直接绘制</footer>
+<footer>数据源：本目录内的 hd-characters.json + actions.json + characters-hd.webp（补丁图集副本），由补丁模块 drawFrame 直接绘制</footer>
+<script>
+// 模块脚本加载失败时页面会是空架子，这里兜底给一行能看见的原因（10 秒后仍没就绪才显示）
+setTimeout(() => {
+  if (!window.__hdPreviewReady) {
+    const el = document.getElementById('err');
+    el.style.display = 'block';
+    el.textContent = '预览脚本没跑起来（多半是路径/网络问题），刷新一次试试；仍不行请打开浏览器控制台把报错发我。';
+  }
+}, 10000);
+</script>
 <script type="module" src="./app.js"></script>
 </body>
 </html>

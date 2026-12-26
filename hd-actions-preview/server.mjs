@@ -15,7 +15,8 @@ const MIME = {
 };
 const server = http.createServer((req, res) => {
   const urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
-  const rel = urlPath === '/' ? '/hd-actions-preview/' : urlPath;
+  if (urlPath === '/') { res.writeHead(302, { location: '/hd-actions-preview/' }); res.end(); return; }
+  const rel = urlPath;
   let file = path.join(root, rel);
   if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
   if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {

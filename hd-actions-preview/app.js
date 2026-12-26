@@ -1,8 +1,8 @@
 // 高清新人物的动作预览：直接用补丁模块 createHdCharacters().drawFrame 逐帧绘制，
 // 不经任何引擎转译——看到的就是补丁图集里的原始动作。
-import { createHdCharacters } from '../通用模板/engine/hd-characters/hd-characters.mjs';
+import { createHdCharacters } from './hd-characters.mjs';
 
-const PATCH = '../通用模板/engine/hd-characters/';
+const PATCH = './';
 const CHARS = [
   { id: 'whale', name: '本鲸' },
   { id: 'bigfish', name: '本鲸扮小克' },
@@ -75,6 +75,7 @@ async function main() {
     }
     requestAnimationFrame(loop);
   };
+  window.__hdPreviewReady = true;
   requestAnimationFrame(loop);
 }
 
