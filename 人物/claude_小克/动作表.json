@@ -1,0 +1,312 @@
+{
+  "character": "claude",
+  "name": "小克",
+  "image": "动作表.png",
+  "imageSize": [
+    2514,
+    1482
+  ],
+  "grid": {
+    "columns": 6,
+    "rows": 3,
+    "cellSize": [
+      419,
+      494
+    ]
+  },
+  "anchorInCell": [
+    211,
+    484
+  ],
+  "standHeight": 88,
+  "poses": [
+    {
+      "name": "idle",
+      "label": "待机",
+      "file": "立绘/01_idle_待机.png",
+      "row": 0,
+      "column": 0,
+      "rect": [
+        52,
+        10,
+        314,
+        476
+      ],
+      "anchor": [
+        158.98,
+        474.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "blink",
+      "label": "闭眼",
+      "file": "立绘/02_blink_闭眼.png",
+      "row": 0,
+      "column": 1,
+      "rect": [
+        472,
+        9,
+        313,
+        477
+      ],
+      "anchor": [
+        158,
+        475.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "curtsy",
+      "label": "提裙行礼",
+      "file": "立绘/03_curtsy_提裙行礼.png",
+      "row": 0,
+      "column": 2,
+      "rect": [
+        883,
+        11,
+        344,
+        475
+      ],
+      "anchor": [
+        165.99,
+        473.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "read",
+      "label": "看书",
+      "file": "立绘/04_read_看书.png",
+      "row": 0,
+      "column": 3,
+      "rect": [
+        1310,
+        10,
+        313,
+        476
+      ],
+      "anchor": [
+        157.52,
+        474.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "think",
+      "label": "疑惑",
+      "file": "立绘/05_think_疑惑.png",
+      "row": 0,
+      "column": 4,
+      "rect": [
+        1719,
+        21,
+        315,
+        465
+      ],
+      "anchor": [
+        168.5,
+        463.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "jump",
+      "label": "跳起",
+      "file": "立绘/06_jump_跳起.png",
+      "row": 0,
+      "column": 5,
+      "rect": [
+        2124,
+        12,
+        368,
+        411
+      ],
+      "anchor": [
+        182.02,
+        471.98
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "cry",
+      "label": "难过",
+      "file": "立绘/07_cry_难过.png",
+      "row": 1,
+      "column": 0,
+      "rect": [
+        50,
+        512,
+        309,
+        468
+      ],
+      "anchor": [
+        160.99,
+        466.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "agree",
+      "label": "点头答应",
+      "file": "立绘/08_agree_点头答应.png",
+      "row": 1,
+      "column": 1,
+      "rect": [
+        476,
+        508,
+        307,
+        472
+      ],
+      "anchor": [
+        153.98,
+        470.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "walk0",
+      "label": "走路 1",
+      "file": "立绘/09_walk0_走路1.png",
+      "row": 1,
+      "column": 2,
+      "rect": [
+        847,
+        537,
+        320,
+        443
+      ],
+      "anchor": [
+        202,
+        441.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "walk1",
+      "label": "走路 2",
+      "file": "立绘/10_walk1_走路2.png",
+      "row": 1,
+      "column": 3,
+      "rect": [
+        1269,
+        535,
+        289,
+        445
+      ],
+      "anchor": [
+        198.99,
+        443.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "walk2",
+      "label": "走路 3",
+      "file": "立绘/11_walk2_走路3.png",
+      "row": 1,
+      "column": 4,
+      "rect": [
+        1684,
+        537,
+        321,
+        443
+      ],
+      "anchor": [
+        202.98,
+        441.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "walk3",
+      "label": "走路 4",
+      "file": "立绘/12_walk3_走路4.png",
+      "row": 1,
+      "column": 5,
+      "rect": [
+        2107,
+        533,
+        290,
+        447
+      ],
+      "anchor": [
+        199.01,
+        445.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "look",
+      "label": "张望",
+      "file": "立绘/13_look_张望.png",
+      "row": 2,
+      "column": 0,
+      "rect": [
+        53,
+        1002,
+        334,
+        472
+      ],
+      "anchor": [
+        157.99,
+        470.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "petri",
+      "label": "石化",
+      "file": "立绘/14_petri_石化.png",
+      "row": 2,
+      "column": 1,
+      "rect": [
+        483,
+        999,
+        322,
+        475
+      ],
+      "anchor": [
+        147,
+        473.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "dizzy",
+      "label": "晕眩",
+      "file": "立绘/15_dizzy_晕眩.png",
+      "row": 2,
+      "column": 2,
+      "rect": [
+        913,
+        1002,
+        333,
+        472
+      ],
+      "anchor": [
+        135.98,
+        470.02
+      ],
+      "unitsPerPixel": 0.18644
+    },
+    {
+      "name": "refuse",
+      "label": "拒绝",
+      "file": "立绘/16_refuse_拒绝.png",
+      "row": 2,
+      "column": 3,
+      "rect": [
+        1362,
+        1000,
+        306,
+        474
+      ],
+      "anchor": [
+        106.5,
+        472.02
+      ],
+      "unitsPerPixel": 0.18644
+    }
+  ]
+}

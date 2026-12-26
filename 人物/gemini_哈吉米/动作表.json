@@ -1,0 +1,330 @@
+{
+  "character": "gemini",
+  "name": "哈吉米",
+  "image": "动作表.png",
+  "imageSize": [
+    2334,
+    1485
+  ],
+  "grid": {
+    "columns": 6,
+    "rows": 3,
+    "cellSize": [
+      389,
+      495
+    ]
+  },
+  "anchorInCell": [
+    200,
+    484
+  ],
+  "standHeight": 82,
+  "poses": [
+    {
+      "name": "idle",
+      "label": "待机",
+      "file": "立绘/01_idle_待机.png",
+      "row": 0,
+      "column": 0,
+      "rect": [
+        40,
+        15,
+        331,
+        471
+      ],
+      "anchor": [
+        160.49,
+        469.01
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "blink",
+      "label": "闭眼",
+      "file": "立绘/02_blink_闭眼.png",
+      "row": 0,
+      "column": 1,
+      "rect": [
+        429,
+        15,
+        331,
+        471
+      ],
+      "anchor": [
+        160.49,
+        469.01
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "chooseL",
+      "label": "选左边",
+      "file": "立绘/03_chooseL_选左边.png",
+      "row": 0,
+      "column": 2,
+      "rect": [
+        818,
+        16,
+        327,
+        470
+      ],
+      "anchor": [
+        159.51,
+        468.01
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "chooseR",
+      "label": "选右边",
+      "file": "立绘/04_chooseR_选右边.png",
+      "row": 0,
+      "column": 3,
+      "rect": [
+        1202,
+        16,
+        327,
+        470
+      ],
+      "anchor": [
+        165.49,
+        468.01
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "jump",
+      "label": "跳起",
+      "file": "立绘/05_jump_跳起.png",
+      "row": 0,
+      "column": 4,
+      "rect": [
+        1591,
+        21,
+        342,
+        464
+      ],
+      "anchor": [
+        165.48,
+        462.52
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "shock",
+      "label": "吃惊",
+      "file": "立绘/06_shock_吃惊.png",
+      "row": 0,
+      "column": 5,
+      "rect": [
+        1971,
+        9,
+        355,
+        477
+      ],
+      "anchor": [
+        174.48,
+        475.01
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "think",
+      "label": "疑惑",
+      "file": "立绘/07_think_疑惑.png",
+      "row": 1,
+      "column": 0,
+      "rect": [
+        37,
+        524,
+        335,
+        457
+      ],
+      "anchor": [
+        163,
+        455.01
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "agree",
+      "label": "点头答应",
+      "file": "立绘/08_agree_点头答应.png",
+      "row": 1,
+      "column": 1,
+      "rect": [
+        413,
+        519,
+        340,
+        462
+      ],
+      "anchor": [
+        176.49,
+        460.01
+      ],
+      "unitsPerPixel": 0.17559
+    },
+    {
+      "name": "walk0",
+      "label": "走路 1",
+      "file": "立绘/09_walk0_走路1.png",
+      "row": 1,
+      "column": 2,
+      "rect": [
+        787,
+        535,
+        319,
+        446
+      ],
+      "anchor": [
+        191.02,
+        443.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "walk1",
+      "label": "走路 2",
+      "file": "立绘/10_walk1_走路2.png",
+      "row": 1,
+      "column": 3,
+      "rect": [
+        1194,
+        538,
+        261,
+        443
+      ],
+      "anchor": [
+        173.01,
+        440.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "walk2",
+      "label": "走路 3",
+      "file": "立绘/11_walk2_走路3.png",
+      "row": 1,
+      "column": 4,
+      "rect": [
+        1566,
+        538,
+        315,
+        443
+      ],
+      "anchor": [
+        190,
+        440.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "walk3",
+      "label": "走路 4",
+      "file": "立绘/12_walk3_走路4.png",
+      "row": 1,
+      "column": 5,
+      "rect": [
+        1974,
+        540,
+        263,
+        441
+      ],
+      "anchor": [
+        171.02,
+        438.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "look",
+      "label": "张望",
+      "file": "立绘/13_look_张望.png",
+      "row": 2,
+      "column": 0,
+      "rect": [
+        50,
+        1002,
+        312,
+        474
+      ],
+      "anchor": [
+        149.5,
+        471.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "back",
+      "label": "背面",
+      "file": "立绘/14_back_背面.png",
+      "row": 2,
+      "column": 1,
+      "rect": [
+        455,
+        1003,
+        269,
+        473
+      ],
+      "anchor": [
+        133.52,
+        470.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "dance",
+      "label": "跳舞",
+      "file": "立绘/15_dance_跳舞.png",
+      "row": 2,
+      "column": 2,
+      "rect": [
+        798,
+        1004,
+        338,
+        472
+      ],
+      "anchor": [
+        179.99,
+        469.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "idea",
+      "label": "有主意了",
+      "file": "立绘/16_idea_有主意了.png",
+      "row": 2,
+      "column": 3,
+      "rect": [
+        1192,
+        998,
+        319,
+        478
+      ],
+      "anchor": [
+        174.97,
+        475.99
+      ],
+      "unitsPerPixel": 0.17385
+    },
+    {
+      "name": "lookR",
+      "label": "张望（右）",
+      "file": "立绘/17_lookR_张望（右）.png",
+      "row": 2,
+      "column": 4,
+      "rect": [
+        1594,
+        1002,
+        312,
+        474
+      ],
+      "anchor": [
+        162.5,
+        471.99
+      ],
+      "unitsPerPixel": 0.17385
+    }
+  ]
+}

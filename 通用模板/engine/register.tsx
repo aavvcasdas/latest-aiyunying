@@ -68,7 +68,7 @@ export function registerProject(p: ProjectDef) {
           let report: CastReport;
           try {
             // 预检也要等镜头里要用的图片（project.preloads），否则一走到用图的镜头就报「图片没有预载」
-            const [, A] = await Promise.all([Promise.all((p.preloads ?? []).map((f) => f())), loadAtlas()]);
+            const [, A] = await Promise.all([Promise.all((p.preloads ?? []).map((f) => f())), loadAtlas(), loadHd()]);
             report = castPreflight(p.shots, p.plan(props.starts, props.ends), A);
           }
           catch (e) { report = { shots: 0, frames: 0, sprites: {}, problems: [e instanceof Error ? e.message : String(e)], orderChecked: 0, drawn: [] }; }

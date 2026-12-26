@@ -20,7 +20,7 @@ registerHooks({
     return next(specifier, context);
   },
   load(url, context, next) {
-    if (/\.(png|jpe?g|ttf|woff2?)$/.test(url)) return { format: 'module', source: `export default ${JSON.stringify(url)};`, shortCircuit: true };
+    if (/\.(png|jpe?g|webp|ttf|woff2?)$/.test(url)) return { format: 'module', source: `export default ${JSON.stringify(url)};`, shortCircuit: true };
     if (url.endsWith('.json') && context.importAttributes?.type !== 'json') {
       return { format: 'module', source: `export default ${fs.readFileSync(fileURLToPath(url), 'utf8')};`, shortCircuit: true };
     }

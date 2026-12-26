@@ -331,6 +331,7 @@ export class Actor {
   private shadow: THREE.Mesh;
   private layers: { wear: Wear; mesh: THREE.Mesh; mat: THREE.ShaderMaterial }[] = [];
   private key = '';
+  private _hdLock = false; // 高清帧期间锁定旧路径（wear 叠层 / transition 需要与旧图集同坐标）
   private seed: number;
   private transitionState = '';
   private k = 1;
@@ -377,6 +378,7 @@ export class Actor {
   transition(from: string, to: string, progress: number): this {
     if (!Number.isFinite(progress)) throw new Error('[cast] invalid transition progress');
     if (this.layers.length) throw new Error('[cast] wear layers require authored transitions');
+    const wasLock = this._hdLock; this._hdLock = true; // transition 双格混合只认旧图集坐标
     const a = this.atlas.rects[from], b = this.atlas.rects[to];
     if (!a || !b) throw new Error('[cast] missing transition sprite');
     const p = Math.max(0, Math.min(1, progress));
@@ -389,6 +391,7 @@ export class Actor {
     (u.transitionSize.value as THREE.Vector2).set(bw/w,bh/h);
     u.transition.value = p; this.card.scale.set(w*PX,h*PX,1);
     this.height = h*PX*this.baseSize; this.transitionState = `${from},${to},${p}`;
+    this._hdLock = wasLock;
     return this;
   }
   private syncLayers() {

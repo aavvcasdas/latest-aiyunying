@@ -1,0 +1,330 @@
+{
+  "character": "bigfish",
+  "name": "本鲸扮小克",
+  "image": "动作表.png",
+  "imageSize": [
+    2394,
+    1545
+  ],
+  "grid": {
+    "columns": 6,
+    "rows": 3,
+    "cellSize": [
+      399,
+      515
+    ]
+  },
+  "anchorInCell": [
+    219,
+    504
+  ],
+  "standHeight": 86,
+  "poses": [
+    {
+      "name": "idle",
+      "label": "待机",
+      "file": "立绘/01_idle_待机.png",
+      "row": 0,
+      "column": 0,
+      "rect": [
+        76,
+        21,
+        311,
+        485
+      ],
+      "anchor": [
+        142.52,
+        482.99
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "blink",
+      "label": "闭眼",
+      "file": "立绘/02_blink_闭眼.png",
+      "row": 0,
+      "column": 1,
+      "rect": [
+        476,
+        21,
+        310,
+        485
+      ],
+      "anchor": [
+        141.52,
+        482.99
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "wave",
+      "label": "挥手",
+      "file": "立绘/03_wave_挥手.png",
+      "row": 0,
+      "column": 2,
+      "rect": [
+        858,
+        21,
+        320,
+        485
+      ],
+      "anchor": [
+        158.99,
+        482.99
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "offer",
+      "label": "递出去",
+      "file": "立绘/04_offer_递出去.png",
+      "row": 0,
+      "column": 3,
+      "rect": [
+        1268,
+        21,
+        319,
+        485
+      ],
+      "anchor": [
+        147.98,
+        482.99
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "eat",
+      "label": "干饭",
+      "file": "立绘/05_eat_干饭.png",
+      "row": 0,
+      "column": 4,
+      "rect": [
+        1673,
+        23,
+        306,
+        483
+      ],
+      "anchor": [
+        141.98,
+        480.99
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "jump",
+      "label": "跳起",
+      "file": "立绘/06_jump_跳起.png",
+      "row": 0,
+      "column": 5,
+      "rect": [
+        2011,
+        14,
+        335,
+        430
+      ],
+      "anchor": [
+        202.51,
+        490.01
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "shock",
+      "label": "吃惊",
+      "file": "立绘/07_shock_吃惊.png",
+      "row": 1,
+      "column": 0,
+      "rect": [
+        76,
+        528,
+        313,
+        493
+      ],
+      "anchor": [
+        143.02,
+        490.99
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "cry",
+      "label": "难过",
+      "file": "立绘/08_cry_难过.png",
+      "row": 1,
+      "column": 1,
+      "rect": [
+        473,
+        544,
+        311,
+        477
+      ],
+      "anchor": [
+        144.98,
+        474.99
+      ],
+      "unitsPerPixel": 0.17879
+    },
+    {
+      "name": "walk0",
+      "label": "走路 1",
+      "file": "立绘/09_walk0_走路1.png",
+      "row": 1,
+      "column": 2,
+      "rect": [
+        806,
+        545,
+        348,
+        476
+      ],
+      "anchor": [
+        210.5,
+        474.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "walk1",
+      "label": "走路 2",
+      "file": "立绘/10_walk1_走路2.png",
+      "row": 1,
+      "column": 3,
+      "rect": [
+        1230,
+        545,
+        281,
+        476
+      ],
+      "anchor": [
+        186.48,
+        474.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "walk2",
+      "label": "走路 3",
+      "file": "立绘/11_walk2_走路3.png",
+      "row": 1,
+      "column": 4,
+      "rect": [
+        1621,
+        545,
+        334,
+        476
+      ],
+      "anchor": [
+        194.48,
+        474.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "walk3",
+      "label": "走路 4",
+      "file": "立绘/12_walk3_走路4.png",
+      "row": 1,
+      "column": 5,
+      "rect": [
+        2030,
+        545,
+        278,
+        476
+      ],
+      "anchor": [
+        184.47,
+        474.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "bow",
+      "label": "鞠躬",
+      "file": "立绘/13_bow_鞠躬.png",
+      "row": 2,
+      "column": 0,
+      "rect": [
+        62,
+        1071,
+        316,
+        465
+      ],
+      "anchor": [
+        156.52,
+        463.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "pout",
+      "label": "嘴硬",
+      "file": "立绘/14_pout_嘴硬.png",
+      "row": 2,
+      "column": 1,
+      "rect": [
+        453,
+        1043,
+        326,
+        493
+      ],
+      "anchor": [
+        165.5,
+        491.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "shiver",
+      "label": "发抖",
+      "file": "立绘/15_shiver_发抖.png",
+      "row": 2,
+      "column": 2,
+      "rect": [
+        861,
+        1039,
+        315,
+        497
+      ],
+      "anchor": [
+        155.51,
+        495.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "back",
+      "label": "背面",
+      "file": "立绘/16_back_背面.png",
+      "row": 2,
+      "column": 3,
+      "rect": [
+        1273,
+        1042,
+        289,
+        494
+      ],
+      "anchor": [
+        143.02,
+        492.01
+      ],
+      "unitsPerPixel": 0.17615
+    },
+    {
+      "name": "wave2",
+      "label": "挥手（摆）",
+      "file": "立绘/17_wave2_挥手（摆）.png",
+      "row": 2,
+      "column": 4,
+      "rect": [
+        1632,
+        1051,
+        344,
+        485
+      ],
+      "anchor": [
+        183.02,
+        482.99
+      ],
+      "unitsPerPixel": 0.17879
+    }
+  ]
+}
