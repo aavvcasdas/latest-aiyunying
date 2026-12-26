@@ -1,8 +1,12 @@
 #!/usr/bin/env node
-// 【已停用，勿直接跑】原本把 人物/q版/<角色>.png 按补丁高清帧同尺寸重画；五张表现已改为素材包动作表
-// （人物/<角色>/动作表.png）字节原样替换（姿势表布局、index 条目已按姿势矩形重做）。本工具只认旧
-// 人物/index.json 的 act_* 序列格，入口处有守卫会直接拒绝并退出，不会覆盖动作表。留作历史工具。
-// Grok / 笨鱼是 q版 目录里的独立静态图，与图集无关，不动。
+// 把 人物/q版/<角色>.png 按补丁高清图集【原生分辨率】重新生成：
+// 每帧用与引擎相同的 unit（(1/oldFrameScale)/upp）经 drawFrame 烘焙，不缩进旧格、不降采样；
+// 版面按全表帧的脚底锚点极值放大成等格网格（同列帧脚底对齐），人物/index.json 同步更新
+// cell/pad/margin 与每帧 sheet 矩形，帧名、行列、atlas 矩形、actions 保持不变。
+// 五表共 386 格必须全部存在于补丁图集，缺帧直接报错（不许静默用旧图兜底或漏帧）。
+// doubao 不在补丁内，保持原样；Grok / 笨鱼是独立静态图，不动。
+// split_cast.py 重跑会把五表覆盖回旧图集裁图并重建整个 index，慎跑。
+// 用法：node tools/rebuild_qban_hd.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -43,10 +47,10 @@ const result = await page.evaluate(async (baseUrl) => {
   const index = await (await fetch(enc('/人物/index.json'))).json();
   const loadImg = async (p) => { const im = new Image(); im.src = enc(p); await im.decode(); return im; };
   const hdImg = await loadImg('/通用模板/engine/hd-characters/characters-hd.webp');
-  const atlasImg = await loadImg('/人物/atlas.png');
   const hd = createHdCharacters(DATA, hdImg);
 
-  // 与 engine/hd.ts 相同的取框数学：把一帧画到临时画布（原生分辨率，含旋转/缩放烘焙）
+  // 与 engine/hd.ts 相同的取框数学：把一帧画到临时画布（原生分辨率，含旋转/缩放烘焙），
+  // 同时返回脚底锚点在该画布里的像素坐标 (ax, ay)，版面按锚点对齐排格。
   function frameCanvas(frameName) {
     const fr = DATA.frames[frameName];
     const cell = DATA.cells[fr[0]];
@@ -62,36 +66,39 @@ const result = await page.evaluate(async (baseUrl) => {
     const cv = document.createElement('canvas');
     cv.width = Math.max(1, Math.ceil(ex * 2 + 2 * pad));
     cv.height = Math.max(1, Math.ceil(ey * 2 + 2 * pad));
-    hd.drawFrame(cv.getContext('2d'), frameName, -cx + ex + pad, -cy + ey + pad, unit);
-    return cv;
+    const ax = -cx + ex + pad, ay = -cy + ey + pad;
+    hd.drawFrame(cv.getContext('2d'), frameName, ax, ay, unit);
+    return { cv, ax, ay };
   }
 
   const SHEETS = ['q版/whale.png', 'q版/gpt.png', 'q版/claude.png', 'q版/gemini.png', 'q版/本鲸扮小克.png'];
-  const out = {};
-  const stats = {};
+  const PAD = 12, MARGIN = 12;
+  const out = {}, stats = {};
   for (const rel of SHEETS) {
     const lay = index.sheets[rel];
     if (!lay) throw new Error('index 缺版面 ' + rel);
-    if (!lay.frames?.[0]?.name?.startsWith('act_')) throw new Error(rel + ' 已是素材包动作表(姿势格)，本工具只处理旧 act 序列格，拒绝覆盖');
-    const oldImg = await loadImg('/人物/' + rel);
+    if (!lay.frames?.[0]?.name?.startsWith('act_')) throw new Error(rel + ' 的帧不是 act_* 序列（先从 git 恢复 act 版 index 或重跑 split_cast），拒绝重建');
+    const items = lay.frames.map((f) => {
+      if (!hd.has(f.name)) throw new Error(`补丁图集缺帧 ${f.name}（${rel}），拒绝漏帧生成`);
+      const { cv, ax, ay } = frameCanvas(f.name);
+      return { name: f.name, row: f.row, col: f.col, cv, ax, ay };
+    });
+    const left = Math.max(...items.map((i) => i.ax)), right = Math.max(...items.map((i) => i.cv.width - i.ax));
+    const top = Math.max(...items.map((i) => i.ay)), bottom = Math.max(...items.map((i) => i.cv.height - i.ay));
+    const cellW = Math.ceil(left + right), cellH = Math.ceil(top + bottom);
     const cv = document.createElement('canvas');
-    cv.width = oldImg.naturalWidth; cv.height = oldImg.naturalHeight;
+    cv.width = 2 * MARGIN + lay.cols * cellW + (lay.cols - 1) * PAD;
+    cv.height = 2 * MARGIN + lay.rows * cellH + (lay.rows - 1) * PAD;
     const ctx = cv.getContext('2d');
     ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
-    let nHd = 0, nLegacy = 0;
-    for (const f of lay.frames) {
-      const [sx, sy, w, h] = f.sheet;
-      if (hd.has(f.name)) {
-        ctx.drawImage(frameCanvas(f.name), sx, sy, w, h);
-        nHd++;
-      } else {
-        const [ax, ay, aw, ah] = f.atlas;
-        ctx.drawImage(atlasImg, ax, ay, aw, ah, sx, sy, w, h);
-        nLegacy++;
-      }
-    }
-    out[rel] = cv.toDataURL('image/png');
-    stats[rel] = { total: lay.frames.length, hd: nHd, legacy: nLegacy, w: cv.width, h: cv.height };
+    const frames = items.map((i) => {
+      const dx = Math.round(MARGIN + i.col * (cellW + PAD) + left - i.ax);
+      const dy = Math.round(MARGIN + i.row * (cellH + PAD) + top - i.ay);
+      ctx.drawImage(i.cv, dx, dy);
+      return { name: i.name, sheet: [dx, dy, i.cv.width, i.cv.height] };
+    });
+    out[rel] = { png: cv.toDataURL('image/png'), cell: [cellW, cellH], pad: PAD, margin: MARGIN, frames };
+    stats[rel] = { total: items.length, w: cv.width, h: cv.height };
   }
   return { out, stats };
 }, base);
@@ -99,10 +106,19 @@ const result = await page.evaluate(async (baseUrl) => {
 await browser.close();
 server.close();
 
-for (const [rel, dataUrl] of Object.entries(result.out)) {
+const indexPath = path.join(ROOT, '人物/index.json');
+const index = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+for (const rel of Object.keys(result.out)) {
+  const o = result.out[rel];
   const file = path.join(ROOT, '人物', rel);
-  fs.writeFileSync(file, Buffer.from(dataUrl.split(',')[1], 'base64'));
+  fs.writeFileSync(file, Buffer.from(o.png.split(',')[1], 'base64'));
+  const lay = index.sheets[rel];
+  lay.cell = o.cell; lay.pad = o.pad; lay.margin = o.margin;
+  delete lay.note;
+  const rects = Object.fromEntries(o.frames.map((f) => [f.name, f.sheet]));
+  for (const f of lay.frames) f.sheet = rects[f.name];
   const st = result.stats[rel];
-  console.log(`${rel} ${st.w}×${st.h} · ${st.total} 格（高清 ${st.hd} / 旧图兜底 ${st.legacy}）→ ${fs.statSync(file).size} bytes`);
+  console.log(`${rel} ${st.w}×${st.h} · ${st.total} 格 · cell ${o.cell} → ${fs.statSync(file).size} bytes`);
 }
-console.log('QBAN_HD_OK（doubao.png 无高清帧，未动；grok/笨鱼静态图未动）');
+fs.writeFileSync(indexPath, JSON.stringify(index, null, 1));
+console.log('QBAN_NATIVE_OK（386 格全部来自补丁图集原生帧；doubao.png 无高清帧，未动；grok/笨鱼静态图未动）');
