@@ -76,7 +76,7 @@ def main():
     assert atlas.size == (meta['w'], meta['h']), (atlas.size, meta)
 
     groups = {'q版': {}, '行走': {}, '头像': {}, '变体': {}, '道具': {}, '特效': {}}
-    # 角色顺序以动作表为准（当前在册 6 位：含 2026-12-24 新增大肥鱼 bigfish；kimi/qwen/zai 已封存；Grok 独立静态图不在此表中）
+    # 角色顺序以动作表为准（6 组：whale/gpt/claude/doubao/gemini + 本鲸伪装形态 bigfish「本鲸扮小克」；kimi/qwen/zai 已封存；Grok 独立静态图不在此表中）
     act_path = os.path.join(ROOT, '通用模板/engine/assets/cast_actions.json')
     cast = list(json.load(open(act_path, encoding='utf-8'))['actions']) if os.path.exists(act_path) \
         else ['whale', 'gpt', 'claude', 'doubao', 'gemini', 'bigfish']
@@ -111,6 +111,7 @@ def main():
     index = {'source': {'png': 'atlas.png', 'w': meta['w'], 'h': meta['h'], 'frames': len(rects)}, 'sheets': {}}
 
     # ① Q 版：一角色一张，等格网格（列数 = 该角色最多动作帧数）
+    FORM_SHEET = {'bigfish': ('whale', '本鲸扮小克')}  # 本鲸伪装形态：Q 版表归入本鲸名下并命名「本鲸扮小克」，不单列；格名 act_bigfish_* 不变
     for who in cast:
         frames = groups['q版'].get(who, {})
         if not frames:
@@ -127,8 +128,15 @@ def main():
                 ordered[name] = frames[name]
         cols = max(len(v) for v in by_action.values())
         sheet, lay = grid_sheet(ordered, atlas, cw, ch, cols)
-        rel = f'q版/{who}.png'
+        parent, label = FORM_SHEET.get(who, (None, who))
+        rel = f'q版/{label}.png'
         sheet.save(os.path.join(out, rel))
+        if parent:  # 形态表：登记归入本体名下，并删旧的独立表文件
+            lay['formOf'] = parent
+            lay['charId'] = who
+            stale = os.path.join(out, f'q版/{who}.png')
+            if os.path.exists(stale):
+                os.remove(stale)
         lay['actions'] = {act: [n for _, n in sorted(v)] for act, v in sorted(by_action.items())}
         index['sheets'][rel] = lay
         print(f'{rel:20s} {sheet.size[0]}×{sheet.size[1]}  {len(ordered)} 帧 / {len(by_action)} 个动作')

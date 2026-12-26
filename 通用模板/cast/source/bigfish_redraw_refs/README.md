@@ -31,7 +31,7 @@ SHA256（母版原图位于生成时的工作区临时目录，哈希供溯源�
 - wave `5612907f64ebb71b6290a6954088164c033846c145c68f4fd7e490b535f8984c`
 - point `9d0e55423217293fd4eec1d246f286d754df3611ba8fd5a2bd6d4ae21fc05073`
 - side `18002a33cd519c3db36d0757bfc52e46e96cd4bc5dce44fc044246e41abba442`
-- walk_frames 8 帧直读（2026-12-24 重做：姿势按小克行走 GIF 逐帧复刻生成，构建器直读 `walk_frames/` 原尺寸帧、不再拼表；原图存 `/tmp/bigfish_gen/walkC/`）
+- walk_frames 8 帧直读（2026-12-25 再次重做：姿势按小克现行走路逐帧复刻并逐帧对照核验，构建器直读 `walk_frames/` 原尺寸帧、不再拼表；归一化改按每帧自身头宽定标，替换按裁剪高度逐帧拉齐；原图存 `/tmp/bigfish_gen/walkH/`（`bigfish_h0–h6` + 第 7 帧重生成的 `bigfish_h7b`）；提示词原文与验收标准见 `人物/提示词/bigfish_q版_绿幕.txt`）
 - `bigfish_3view_ref.png` `5d86abb4e4e257a96f1753d657d1f3b599abc7f4098566adaaa9b2315953a639`
 - `whale_q_tail_ref.png` `904e014b41bea4d971b28bdff9407c87a8bf85ae12f5aa8ca6ae050c83faa7e7`
 
@@ -48,7 +48,18 @@ cd 通用模板 && npm run actions && npm run atlas && npm run atlas:check
 - 精灵（与本鲸同尺寸）：`bigfish_idle/blink/wave` 78×88、`bigfish_point` 77×88、`bigfish_side` 78×88、
   `bigfish_big_idle/blink/wave` 131×148、`bigfish_big_point` 130×148、`p_bigfish` 64×64、`walk_bigfish_0–7` 90×88。
 - 高清：`人物/生成/bigfish_绿幕_Q版.png`（最终正面母版）、`人物/生成/bigfish_q版动作表_高清.png`（2560×4032，13 动作 + 行走）。
-- 图集：新增 17 基础格 + 92 派生动作帧（全图集 574 格，旧格坐标不变）；派生表 `人物/q版/bigfish.png`（820×1348）等在 `人物/` 下。
+- 图集：新增 17 基础格 + 92 派生动作帧（全图集 574 格，旧格坐标不变）；派生表 `人物/q版/本鲸扮小克.png`（820×1348，本鲸伪装形态表，归入本鲸名下）等在 `人物/` 下。
 - 与本鲸动作的差别：`eat` 用通用形变（不像本鲸那样烘入可见饭碗），`spin` 用通用侧面压缩帧。
 
 许可见根目录 `素材许可与来源.md` 中大肥鱼一行（AI 生成、无上游许可声明，角色形象授权未核）。
+
+## 更新记录
+
+- 2026-12-25：图集人物 Q 版命名层改名归位——显示名「大肥鱼」改为「本鲸扮小克」，归入本鲸名下
+  （`人物/角色索引.json` 的 whale.forms、`人物/q版/本鲸扮小克.png` 表名、`人物/index.json` 登记
+  formOf=whale、烘焙名册与引擎说话人显示名；内部 id 仍为 `bigfish`，格名 `act_bigfish_*` 不变，
+  仅在需要扮演小克时登场）。设定文档（`设定/人物/`）未动。
+- 2026-12-25：行走再次重生成（见上 walk_frames 一行；提示词与验收见 `人物/提示词/bigfish_q版_绿幕.txt`），
+  atlas sha256 `94d25e3e…`，574 格不变。
+- 2026-12-25：`人物/番外跳舞/` 两段 GIF（小克跳舞/本鲸跳舞）解除绑定移入 `封存/番外跳舞/` 仅作存档，
+  只有用户点名时才可用（见该目录 README）。

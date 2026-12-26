@@ -49,7 +49,7 @@ const CHARS = {
   claude: { name: '小克', front: 'claude_front_0', blink: 'claude_front_1', side: 'claude_side_0', petri: 'claude_petri', ratio: { neck: 0.45, hip: 0.7 } },
   doubao: { name: '豆包', front: 'doubao_cage_0', blink: 'doubao_cage_1', ratio: { neck: 0.33, hip: 0.62 } },
   gemini: { name: '猫', front: 'gemini_front_0', blink: 'gemini_front_1', side: 'gemini_side_0', ratio: { neck: 0.44, hip: 0.68 } },
-  bigfish: { name: '大肥鱼', front: 'bigfish_idle', blink: 'bigfish_blink', wave: 'bigfish_wave', point: 'bigfish_point', side: 'bigfish_side', ratio: { neck: 0.47, hip: 0.72 } },
+  bigfish: { name: '本鲸扮小克', front: 'bigfish_idle', blink: 'bigfish_blink', wave: 'bigfish_wave', point: 'bigfish_point', side: 'bigfish_side', ratio: { neck: 0.47, hip: 0.72 } },
 };
 
 // ---------------- 动作库 ----------------

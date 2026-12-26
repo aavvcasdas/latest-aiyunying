@@ -1,0 +1,78 @@
+本鲸扮小克（bigfish） · Q 版提示词与行走重生成实录
+
+命名口径（2026-12-25）：显示名「大肥鱼」改「本鲸扮小克」，在图集人物 Q 版命名层归入本鲸名下
+（烘焙名册显示名、引擎说话人显示名、`人物/q版/本鲸扮小克.png` 表名、`人物/角色索引.json`
+的 whale.forms，index.json 登记 formOf=whale）；内部 id 仍为 bigfish，图集格名 act_bigfish_* 不变；
+仅在需要扮演小克（假扮/模仿/冒充小克）时登场。设定文档（设定/人物/大肥鱼.md）未动。
+角色本体口径见 通用模板/cast/source/bigfish_redraw_refs/README.md（脸/服装/尾巴定稿）。
+
+=== 2026-12-25 行走再次重生成（修复相位与缩放脉冲）===
+
+背景：旧行走（2026-12-24 第五轮）相位不对——两帧几乎重复、该 passing 的帧生成了 stride，
+接缝撞帧；且 builder 按裁剪高度逐帧拉齐使 passing 帧放大、stride 帧缩小，身体尺寸脉冲。
+本轮按小克（claude）现行走路逐帧复刻姿势，生成后与小克姿势参考逐帧对照核验才装配。
+
+参考图（每帧两张）：
+- 参考1 身份锚：/tmp/bigfish_gen/walk1/bigfish_side_R.png
+  （由 claude_redraw_refs 同源 side 母版水平翻转得到；仓库内原图为 bigfish_side_clean.png，朝左）
+- 参考2 姿势：/tmp/bigfish_gen/walkC/claude_pose_{i}.png（小克现行 walk GIF 逐帧裁切，i=0..7）
+
+通用提示词骨架（每帧只换中间的相位句）：
+Chibi pixel-art style full-body side-view walking girl on a plain solid bright magenta background,
+facing right. Copy the walking POSE of reference 2 exactly for this frame: <相位句>.
+Same girl as reference 1 (long orange wavy hair, small ahoge curl, animal ear on side of head,
+white hoodie with a star badge, orange-brown pleated skirt, white leg warmers, brown shoes)
+with a short thick forked whale tail peeking out from behind her skirt — the root is orange,
+blending down to a deep navy fin tip, mostly hidden. Head, face, hair, outfit, proportions
+and character size identical to reference 1. Legs, feet and visible arm follow reference 2
+exactly. Flat vivid colors, clean outlines, full body in frame with margin on all sides,
+no text, no other characters.
+
+相位句逐帧：
+- 帧0 contact pose — front leg planted forward with heel down, trailing leg extended far back
+  on tiptoe, visible arm swung back
+- 帧1 passing pose — body weight over the planted foot under her hips, the other leg bent and
+  swinging through beneath her body, visible arm swinging forward
+- 帧2 contact pose with the OPPOSITE leg forward — far leg planted forward, near leg trailing
+  far back on tiptoe, visible arm swung forward opposite the front leg
+- 帧3 passing pose — body weight over the planted foot under her hips, the other leg bent and
+  swinging through beneath her body, visible arm swinging back
+- 帧4 同帧0（近腿前）
+- 帧5 同帧1
+- 帧6 同帧2（远腿前）
+- 帧7 passing pose — body weight over the planted foot under her hips, the other leg bent and
+  swinging through beneath her body, visible arm swinging back, about to stride forward again
+
+第7帧第一次生成成 stride（与帧0 在接缝撞相位），单独重生成（最终采用版）：
+Chibi pixel-art style full-body side-view walking girl on a plain solid bright magenta background,
+facing right. Copy the walking POSE of reference 2 exactly for this frame: PASSING pose
+(mid-step, NOT a stride) — both feet almost together directly under her hips, one foot planted
+flat under her body, the other foot just lifting off the ground right behind it with knee bent,
+legs close together, visible arm hanging at her side swinging. Do not spread the legs wide.
+Same girl as reference 1 (long orange wavy hair, small ahoge curl, animal ear on side of head,
+white hoodie with a star badge, orange-brown pleated skirt, white leg warmers, brown shoes)
+with a short thick forked whale tail peeking out from behind her skirt — the root is orange,
+blending down to a deep navy fin tip, mostly hidden. Head, face, hair, outfit, proportions
+and character size identical to reference 1. Legs, feet and visible arm follow reference 2
+exactly. Flat vivid colors, clean outlines, full body in frame with margin on all sides,
+no text, no other characters.
+
+生成与后处理：
+- 8 帧并行生成存 /tmp/bigfish_gen/walkH/bigfish_h{i}.png（第7帧最终版 bigfish_h7b.png）；
+  八帧原图高度多为 1327px、帧0 与帧7 为 1554px（生成尺寸不一，靠下述头宽归一化统一）。
+- 去底+裁剪：复用 /tmp/bigfish_gen/walkC/processC.py 的 key()/trim()
+  （四角采样背景色去底、绿溢色压制、alpha>10 裁剪框），裁后原尺寸存 walk_frames/bigfish_walk_{i}.png。
+- 装配：通用模板/cast/source/bigfish_redraw_refs/build_bigfish_sprites.py 直读 walk_frames/；
+  归一化改为每帧按自身头宽（顶部 30% 带 alpha 列跨度）归一到同一目标头宽再统一适配 90×88 画布
+  （头宽不随步态变化；旧法按裁剪高度逐帧拉齐会放大 passing 帧）；锚点为头带（顶部 30%）
+  alpha 质心 x→画布中心、y→八帧中位。原生图只重采样一次，不拼表。
+
+验收（装配前逐帧核）：
+- 与 claude_pose_{i} 同列对照：contact 在 0/2/4/6、passing 在 1/3/5/7 交替，无重复相位；
+- 接缝顺畅：帧6 stride → 帧7 passing → 帧0 stride，不撞帧；
+- 手臂在 stride 帧反摆可见；尾巴各帧稳定露出（根部橘→深藏青分叉尖）；
+- 图集 walk_bigfish_0-7 尺寸统一无脉冲；npm run walk:check / atlas:check / assets:check 与 npm test 全过。
+装配后 atlas sha256 94d25e3eb8bc…（574 格不变），人物/q版/本鲸扮小克.png 与 行走/walk.png 已重建同步。
+
+相关保存：本轮命名归位与番外跳舞封存见 bigfish_redraw_refs/README.md「更新记录」；
+番外跳舞（小克跳舞.gif/本鲸跳舞.gif）已移入 封存/番外跳舞/ 仅作存档，只有用户点名时才可用。

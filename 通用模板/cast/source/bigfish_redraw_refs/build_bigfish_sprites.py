@@ -247,23 +247,30 @@ def build_pixels():
         for r in range(2):
             for c in range(4):
                 cells.append(trim(walk_sheet.crop((c * W // 4, r * H // 2, (c + 1) * W // 4, (r + 1) * H // 2))))
-    # 各帧生成尺寸不一：按裁剪高度归一到中位高度（原生图只重采样一次，避免拼表+预缩放两道模糊）
-    med_h = float(np.median([c.height for c in cells]))
-    norm_w = [c.width * med_h / c.height for c in cells]
-    s = min((90 - 2) / max(norm_w), (88 - 2) / med_h)
+    # 各帧生成尺寸不一：按头部宽度中位定标、同一缩放作用于八帧（原生图只重采样一次，避免拼表+预缩放两道模糊）。
+    # 不再按裁剪高度逐帧拉齐——那会把 passing 帧（裁剪高）放大、stride 帧缩小，造成身体一帧大一帧小脉冲。
+    def _head_w(c):
+        a = np.asarray(c)[:, :, 3]
+        band = a[:max(1, int(c.height * 0.30)), :]
+        cols = np.where(band.max(axis=0) > 10)[0]
+        return float(cols[-1] - cols[0] + 1) if len(cols) else float(c.width)
+    hws = [_head_w(c) for c in cells]
+    med_hw = float(np.median(hws))
+    s = min((90 - 2) / max(c.width / hw for c, hw in zip(cells, hws)), (88 - 2) / max(c.height / hw for c, hw in zip(cells, hws)))
     prep = []
-    for cell, cw_norm in zip(cells, norm_w):
-        nw, nh = max(1, round(cw_norm * s)), max(1, round(med_h * s))
+    for cell, hw in zip(cells, hws):
+        nw, nh = max(1, round(cell.width / hw * s)), max(1, round(cell.height / hw * s))
         radius = max(1.2, (cell.width / nw) / 3.0)
         small = cell.convert("RGBa").filter(ImageFilter.GaussianBlur(radius)) \
             .resize((nw, nh), Image.BOX).convert("RGBA")
         ca = np.asarray(cell)[:, :, 3].astype(np.float32)
-        band = ca[:max(1, int(cell.height * 0.28)), :]
+        band = ca[:max(1, int(cell.height * 0.30)), :]
         ys, xs = np.mgrid[0:band.shape[0], 0:band.shape[1]]
         denom = band.sum()
         ax = float((band * xs).sum() / denom) * (nw / cell.width) if denom > 0 else nw / 2
-        ay = float((band * ys).sum() / denom) * (nh / cell.height) if denom > 0 else nh * 0.14
+        ay = float((band * ys).sum() / denom) * (nh / cell.height) if denom > 0 else nh * 0.15
         prep.append((small, nw, nh, ax, ay))
+    print(f"walk anchor: head_w med={med_hw:.0f}px s={s:.3f} ax={[round(p[3],1) for p in prep]} ay={[round(p[4],1) for p in prep]}")
     target_y = float(np.median([p[4] for p in prep]))
     walk_idx = {}
     for i, (small, nw, nh, ax, ay) in enumerate(prep):

@@ -18,7 +18,7 @@ import actionsJson from './assets/cast_actions.json';
 import { FPS } from './timeline';
 import { rgb } from './kit';
 
-export type CharId = 'whale' | 'gpt' | 'claude' | 'doubao' | 'gemini' | 'bigfish'; // 2026-12-24 封存 kimi/qwen/zai；新增大肥鱼 bigfish（本鲸伪装小克形态，见 cast/source/bake_actions.mjs 名册注释）
+export type CharId = 'whale' | 'gpt' | 'claude' | 'doubao' | 'gemini' | 'bigfish'; // 2026-12-24 封存 kimi/qwen/zai；bigfish 是本鲸伪装小克的形态「本鲸扮小克」（归入本鲸名下、仅扮演小克时登场，内部 id 仍为 bigfish，见 cast/source/bake_actions.mjs 名册注释）
 export type Wear = 'crown' | 'hood' | 'tophat' | 'bow' | 'tiara' | 'ears' | 'tail';
 type Rect = [number, number, number, number];
 interface Anchor { cx: number; top: number; hw: number }

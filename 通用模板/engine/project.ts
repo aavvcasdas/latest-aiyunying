@@ -53,7 +53,7 @@ export interface ProjectDef {
 }
 
 export const SPEAKER_NAME: Record<CharId, string> = {
-  whale: '鲸鱼娘', gpt: 'GPT 龙娘', claude: 'Claude 大小姐', doubao: '豆包', gemini: 'Gemini', bigfish: '大肥鱼',
+  whale: '鲸鱼娘', gpt: 'GPT 龙娘', claude: 'Claude 大小姐', doubao: '豆包', gemini: 'Gemini', bigfish: '本鲸扮小克',
 };
 /** 对话条默认头像（图集里的 64×64 头像格） */
 export const SPEAKER_PORTRAIT: Record<CharId, string> = {
