@@ -127,11 +127,60 @@ export function pixelMat(tex: THREE.Texture, tw: number, th: number, soft = 0): 
       flip: { value: 0 }, tint: { value: new THREE.Vector3(1, 1, 1) }, sil: { value: 0 }, silColor: { value: rgb(0x120e1f) },
       flash: { value: 0 }, alpha: { value: 1 }, cut: { value: 2 }, soft: { value: soft },
       backGait: { value: 0 }, backAmp: { value: 0 }, backRect: { value: new THREE.Vector4(0, 0, 1, 1) },
+      // 走路/飘发顶点变形（移植自《神的随波逐流》actors.ts VERT 的 §1 走路与 §3 护头飘发；
+      // 默认全 0 = 不变形，道具/表情贴/叠层共用同一材质也不会受影响）
+      uTime: { value: 0 }, uWind: { value: 0 }, uWindDir: { value: 0 },
+      uStepP: { value: 0 }, uStepA: { value: 0 }, uStepDir: { value: 0 }, uSeed: { value: 0 }, uCharH: { value: 1 },
+      uRigA: { value: new THREE.Vector4(0, 0, 1, 0) }, uHeadDome: { value: new THREE.Vector4(0, 0, 1, 1) },
+      uHairBand: { value: new THREE.Vector2(0, 0) }, uNorm: { value: new THREE.Vector4(0.5, 0, 1, 1) },
       fogColor: { value: new THREE.Color() }, fogNear: { value: 1 }, fogFar: { value: 1000 },
     },
     vertexShader: `varying vec2 vUv;
 #include <fog_pars_vertex>
-void main(){ vUv = uv; vec4 mvPosition = modelViewMatrix * vec4(position,1.0); gl_Position = projectionMatrix * mvPosition;
+uniform float uTime, uWind, uWindDir, uStepP, uStepA, uStepDir, uSeed, uCharH;
+uniform vec4 uRigA, uHeadDome, uNorm;
+uniform vec2 uHairBand;
+void main(){
+  vUv = uv;
+  vec3 p = position;
+  // 归一化角色空间（与原工程同约定）：ux=0 身体中轴，yn=0 脚底，yn=1 头顶；uNorm 把 quad uv 映到该空间
+  float ux = (uv.x - uNorm.x) * uNorm.z;
+  float yn = (uv.y - uNorm.y) * uNorm.w;
+  // 1. 走路：交替抬脚 + 前后摆步（仅腿区，绝不扯动长发与裙摆）
+  if (uStepA > 0.0001) {
+    float legTop = uRigA.x, legSplit = uRigA.y;
+    float legY = smoothstep(legTop, legTop * 0.22, yn);
+    float legX = 1.0 - smoothstep(0.11, 0.175, abs(ux - legSplit));
+    float legMask = legY * legX;
+    float lr = smoothstep(legSplit - 0.022, legSplit + 0.022, ux);
+    float sP = sin(uStepP), cP = cos(uStepP);
+    float footLift = mix(max(0.0, sP), max(0.0, -sP), lr);
+    float footSwing = mix(cP, -cP, lr);
+    p.y += legMask * uStepA * footLift / max(uNorm.w, 1e-4);
+    p.x += legMask * uStepA * 0.2 * footLift * uStepDir / max(uNorm.z, 1e-4);
+    p.z += legMask * uStepA * 1.45 * footSwing * uCharH;
+  }
+  // 2. 护头飘发：头部椭圆排除（脸/刘海/头顶锁定）+ 太阳穴以下垂发带，发梢摆幅更大、带钟摆下垂
+  if (abs(uWind) > 0.001) {
+    float hairInner = uRigA.z, tipDrop = uRigA.w;
+    float sideOut = smoothstep(hairInner, hairInner + 0.13, abs(ux));
+    vec2 hd2 = vec2(ux / uHeadDome.z, (yn - uHeadDome.y) / uHeadDome.w);
+    float outsideHead = smoothstep(0.92, 1.32, length(hd2));
+    float belowTemple = 1.0 - smoothstep(uHairBand.y - 0.10, uHairBand.y + 0.02, yn);
+    float aboveHem = smoothstep(uHairBand.x - 0.06, uHairBand.x + 0.11, yn);
+    float tipGain = 0.42 + 0.78 * smoothstep(uHairBand.y, uHairBand.x + 0.05, yn);
+    float hw = sideOut * outsideHead * belowTemple * aboveHem * tipGain;
+    float ph = uTime * 2.35 + yn * 5.2 + ux * 2.4 + uSeed;
+    float sw = sin(ph) * 0.56 + 0.34 * sin(uTime * 4.2 + yn * 8.4 + uSeed * 1.7) + 0.16 * sin(uTime * 1.5 - yn * 2.8 + uSeed * 0.6);
+    float dx = uWind * hw * (sw * 0.036 + 0.020 * uWindDir);
+    float dz = uWind * hw * sin(uTime * 2.9 + yn * 5.8 + uSeed * 1.3) * 0.044;
+    float deepTip = 1.0 - smoothstep(uHairBand.y - 0.20, uHairBand.y - 0.06, yn);
+    float dy = -(dx * dx * tipDrop) * deepTip;
+    p.x += dx / max(uNorm.z, 1e-4);
+    p.y += dy / max(uNorm.w, 1e-4);
+    p.z += dz * uCharH;
+  }
+  vec4 mvPosition = modelViewMatrix * vec4(p, 1.0); gl_Position = projectionMatrix * mvPosition;
 #include <fog_vertex>
 }`,
     fragmentShader: `uniform sampler2D map; uniform vec2 texSize; uniform vec4 rect; uniform float flip; uniform vec3 tint;
@@ -212,6 +261,20 @@ export const CAST_SETS: Record<CharId, { walk: string; front: [string, string] }
 };
 const SETS = CAST_SETS;
 /** 每个角色的步态格数：模块加载时照着图集数一次 */
+/**
+ * 分角色归一化骨架与飘发参数（移植自《神的随波逐流》工程 actors.ts 的 RIG，按其待机帧像素网格实测）：
+ * yn=0 脚底、yn=1 头顶、ux=0 身体中轴（单位 = 参考身高）；headCy/headRx/headRy 是护头椭圆，
+ * hairBot/hairTop/hairInner 是两鬓以下外侧垂发飘动带，legTop/legSplit 是走路抬腿区间。
+ * 豆包无实测值（全 0 且 hairInner 设大）——飘发对它天然无效，正面走路步态会直接报错。
+ */
+const RIG: Record<CharId, { seed: number; legTop: number; legSplit: number; headCy: number; headRx: number; headRy: number; hairBot: number; hairTop: number; hairInner: number; tipDrop: number }> = {
+  whale: { seed: 3.7, legTop: 0.21, legSplit: -0.01, headCy: 0.72, headRx: 0.185, headRy: 0.19, hairBot: 0.2, hairTop: 0.59, hairInner: 0.14, tipDrop: 0.45 },
+  claude: { seed: 1.1, legTop: 0.2, legSplit: 0.005, headCy: 0.79, headRx: 0.185, headRy: 0.19, hairBot: 0.2, hairTop: 0.67, hairInner: 0.145, tipDrop: 0.45 },
+  gemini: { seed: 5.2, legTop: 0.22, legSplit: 0.0, headCy: 0.71, headRx: 0.195, headRy: 0.21, hairBot: 0.18, hairTop: 0.6, hairInner: 0.15, tipDrop: 0.4 },
+  gpt: { seed: 7.4, legTop: 0.19, legSplit: 0.0, headCy: 0.71, headRx: 0.19, headRy: 0.2, hairBot: 0.18, hairTop: 0.6, hairInner: 0.145, tipDrop: 0.4 },
+  bigfish: { seed: 9.1, legTop: 0.23, legSplit: -0.025, headCy: 0.74, headRx: 0.18, headRy: 0.19, hairBot: 0.22, hairTop: 0.61, hairInner: 0.145, tipDrop: 0.42 },
+  doubao: { seed: 0, legTop: 0, legSplit: 0, headCy: 0, headRx: 1, headRy: 1, hairBot: 0, hairTop: 0, hairInner: 10, tipDrop: 0 },
+};
 const WALK_N = Object.fromEntries(Object.entries(SETS).map(([id, s]) => [id, framesIn(s.walk)])) as Record<CharId, number>;
 
 /** 角色表与坐标表对不对得上（只看坐标表，不用解码图片）：编号序列必须从 0 连着编；每个角色的步态与正面两格都得在 */
@@ -355,11 +418,20 @@ export class Actor {
   private _size = 1; private _sq = 0; private _tilt = 0; private _lift = 0; private _alpha = 1; private _flash = 0; private _sil = 0;
   private _flip = false; private _tint: THREE.Vector3 | null = null; private _shadow = true;
   private _backGait = 0; private _backAmp = 0; private _shiftX = 0; // 背走合成每帧状态（backWalk/back 写，begin() 复位）
+  private _time = 0; // 最近一次带时间方法的 T（飘发时钟，begin() 不复位）
+  private _wind = 0; private _windDir = 0; private _stepP = 0; private _stepA = 0; private _stepDir = 0; // 走路/飘发顶点变形每帧状态（wind/frontWalk 写，begin() 复位）
   private _emote = ''; private emoteCard: THREE.Mesh | null = null; private emoteMat: THREE.ShaderMaterial | null = null;
   height = 1.6;
 
   constructor(private atlas: AtlasData, public id: CharId, private baseSize = 1) {
     this.mat = pixelMat(atlas.tex, atlas.w, atlas.h, id === 'whale' ? WHALE_PIXEL_SMOOTHING : 0);
+    { // 本角色的归一化骨架参数（走路/飘发顶点变形用，常量只在构造时写一次）
+      const rig = RIG[id], mu = this.mat.uniforms;
+      (mu.uRigA.value as THREE.Vector4).set(rig.legTop, rig.legSplit, rig.hairInner, rig.tipDrop);
+      (mu.uHeadDome.value as THREE.Vector4).set(0, rig.headCy, rig.headRx, rig.headRy);
+      (mu.uHairBand.value as THREE.Vector2).set(rig.hairBot, rig.hairTop);
+      mu.uSeed.value = rig.seed;
+    }
     this.card = new THREE.Mesh(cardGeo, this.mat);
     this.shadow = new THREE.Mesh(shadowGeo, new THREE.MeshBasicMaterial({ color: 0x0b0a16, transparent: true, opacity: 0.3, depthWrite: false }));
     this.shadow.position.y = 0.025;
@@ -392,11 +464,13 @@ export class Actor {
       (u.rect.value as THREE.Vector4).set(0, 0, hdTex.w, hdTex.h);
       const wpp = (r[3] * PX * this.k) / hdTex.h; // 每高清像素的世界尺寸：画布高恰为旧格显示高度
       this.card.scale.set(hdTex.w * wpp, hdTex.h * wpp, 1);
+      (u.uNorm.value as THREE.Vector4).set(hdTex.ax / hdTex.w, 1 - (hdTex.ay + hdTex.ey) / hdTex.h, hdTex.w / (2 * hdTex.ey), hdTex.h / (2 * hdTex.ey)); // 画布 uv → 归一化角色空间（脚底锚点为原点）
     } else {
       u.map.value = this.atlas.tex;
       (u.texSize.value as THREE.Vector2).set(this.atlas.w, this.atlas.h);
       (u.rect.value as THREE.Vector4).set(r[0], r[1], r[2], r[3]);
       this.card.scale.set(r[2] * PX * this.k, r[3] * PX * this.k, 1);
+      (u.uNorm.value as THREE.Vector4).set(0.5, 0, r[2] / r[3], 1); // 旧图集格是紧边框：uv 即精灵相对坐标
     }
     this.height = r[3] * PX * this.k * this.baseSize;
   }
@@ -419,6 +493,7 @@ export class Actor {
     this.k = k;
     const [bx, by, bw, bh] = poseTex.bbox;
     (u.backRect.value as THREE.Vector4).set(bx / poseTex.w, 1 - (by + bh) / poseTex.h, (bx + bw) / poseTex.w, 1 - by / poseTex.h);
+    (u.uNorm.value as THREE.Vector4).set((bx + bw / 2) / poseTex.w, 1 - (by + bh) / poseTex.h, poseTex.w / bh, poseTex.h / bh);
   }
   set(key: string): this {
     const r = this.atlas.rects[key];
@@ -463,6 +538,7 @@ export class Actor {
 
   /** 步态：每格固定 3 个视频帧（30fps 下 100ms），帧号只取整数，杜绝 3/4 帧交替的抖动 */
   walk(T: number, rate = 1): this {
+    this._time = T;
     const s = SETS[this.id], n = WALK_N[this.id];
     const step = n === 2 ? 6 : 3;
     const f = cycleIndex((Math.round(T * FPS) * rate) / step, n, `${this.id}.walk(${T}, ${rate})`);
@@ -526,14 +602,53 @@ export class Actor {
   }
   /** 背向站立（无步态）：back 姿势 + 缓慢呼吸浮动/摇摆 */
   back(T: number): this {
+    this._time = T;
     this.layoutPose('back');
     const sz = this.baseSize * this._size;
     this._lift += Math.sin(T * 2.4) * 0.01 * sz;
     this._tilt += Math.sin(T * 1.6) * 0.014;
     return this;
   }
+  /**
+   * 飘发强度与风向（移植自《神的随波逐流》工程的 wind/windDir）：在两鬓外侧垂发带内按时间正弦摆动，
+   * 发梢摆幅更大并带钟摆下垂，头部椭圆严格锁定不变形。amp 默认 0.78（原工程的常态值），dir 为世界风向偏向
+   * -1..1（走路时原工程自动逆步行方向给风，此处由各走路方法内部处理，显式调用 wind 时以传入为准）。
+   * 在 `act/front/walk*` 之后链式调用；带 wear 叠层时只有底卡变形、叠层不动（头发多被叠层盖住，慎用）。
+   */
+  wind(amp = 0.78, dir = 0, T?: number): this {
+    if (T !== undefined) this._time = T;
+    this._wind = amp; this._windDir = dir;
+    return this;
+  }
+  /**
+   * 正面小步走（移植自原工程的走路参数）：正面帧上用顶点着色器合成交替抬腿 + 前后摆步，
+   * 配合上下起伏与左右摇摆；phase 为步态圈数（一圈两步，与 backWalkBy 同周期），dir=+1 右/-1 左/0 朝前。
+   * brisk 为快步（步幅 0.095）。走路自带飘发提速（常态 0.78 + 0.3，brisk +0.55；风向逆行走方向 0.75 倍），
+   * 再链式 `.wind(…)` 可覆盖。只支持有实测骨架的角色（豆包无骨架参数，直接报错）。与 wear 混用时只有底卡变形。
+   */
+  frontWalk(phase: number, dir = 0, brisk = false): this {
+    if (RIG[this.id].legTop <= 0) throw new Error(`[cast] 角色 ${this.id} 没有实测走路骨架参数，正面小步走只支持本鲸/本鲸扮小克/龙娘/小克/哈吉米`);
+    this.set(SETS[this.id].front[0]);
+    const sz = this.baseSize * this._size;
+    const stride = phase * Math.PI * 2;
+    this._stepP = stride;
+    this._stepA = brisk ? 0.095 : 0.068;
+    this._stepDir = dir;
+    this._lift += Math.abs(Math.sin(stride)) * (brisk ? 0.052 : 0.03) * sz;
+    this._tilt += Math.sin(stride) * (brisk ? 0.052 : 0.04);
+    this._wind = Math.max(this._wind, 0.78 + (brisk ? 0.55 : 0.3));
+    this._windDir = -dir * 0.75;
+    return this;
+  }
+  /** 距离驱动的正面小步走：一轮步态走 cycle×缩放（与 walkBy 同周期约定，脚不打滑） */
+  frontWalkBy(dist: number, cycle = 1.15, dir = 0, brisk = false): this {
+    const sz = this.baseSize * this._size;
+    const L = cycle * sz;
+    return this.frontWalk(L > 0 ? dist / L : 0, dir, brisk);
+  }
   /** 正面待机 + 眨眼（确定性时间表） */
   front(T: number): this {
+    this._time = T;
     const s = SETS[this.id];
     const ph = (T + this.seed * 1.3) % 2.6;
     return this.set(ph < 0.13 ? s.front[1] : s.front[0]);
@@ -543,6 +658,7 @@ export class Actor {
    * 循环动作一直回绕；不循环的（点头、鞠躬、吃惊……）播完定格在最后一格。缺动作直接报错，不悄悄换成别的。
    */
   act(name: string, T: number, t0 = 0): this {
+    this._time = T;
     const m = ACTIONS[this.id]?.[name];
     if (!m) throw new Error(`[cast] 角色 ${this.id} 没有派生动作「${name}」（可用：${Object.keys(ACTIONS[this.id] ?? {}).join('、')}）`);
     return this.set(m.frames[actionFrame(m, T - t0, `${this.id}.act('${name}')`)]);
@@ -615,7 +731,7 @@ export class Actor {
     ].join(';');
   }
 
-  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; this.layoutCard(this.key, this.atlas.rects[this.key]); this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; this._backGait = 0; this._backAmp = 0; this._shiftX = 0; }
+  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; this.layoutCard(this.key, this.atlas.rects[this.key]); this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; this._backGait = 0; this._backAmp = 0; this._shiftX = 0; this._wind = 0; this._windDir = 0; this._stepP = 0; this._stepA = 0; this._stepDir = 0; }
 
   private commitEmote() {
     if (!this._emote) { if (this.emoteCard) this.emoteCard.visible = false; return; }
@@ -657,6 +773,12 @@ export class Actor {
     this.mat.uniforms.backGait.value = this._backGait;
     this.mat.uniforms.backAmp.value = this._backAmp;
     if (this._backAmp > 0.001) this.mat.uniforms.flip.value = 0; // 背走着色器按未翻转坐标算腿部区域
+    { // 走路/飘发顶点变形参数（只写底卡材质；叠层/表情贴保持不动）
+      const wu = this.mat.uniforms;
+      wu.uTime.value = this._time; wu.uWind.value = this._wind; wu.uWindDir.value = this._windDir;
+      wu.uStepP.value = this._stepP; wu.uStepA.value = this._stepA; wu.uStepDir.value = this._stepDir;
+      wu.uCharH.value = this.height * this._size;
+    }
     const r = this.atlas.rects[this.key];
     const w = Math.min(1.5, r[2] * PX * this.k * s * 0.62);
     const k = Math.max(0.25, 1 - this._lift * 0.22);

@@ -1,0 +1,12 @@
+{
+ "id": "windwalk-sample",
+ "kind": "day",
+ "title": "飘发走路样板",
+ "script": "台词.txt",
+ "speaker": "whale",
+ "output": "成片/飘发走路样片",
+ "video": {
+  "bitrate": "2000k",
+  "preset": "medium"
+ }
+}

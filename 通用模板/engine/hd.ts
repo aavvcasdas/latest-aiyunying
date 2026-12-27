@@ -38,14 +38,14 @@ export function hdHas(frameName: string): boolean {
   return !!hd?.has(frameName);
 }
 
-const cache = new Map<string, { tex: THREE.Texture; w: number; h: number }>();
+const cache = new Map<string, { tex: THREE.Texture; w: number; h: number; ax: number; ay: number; ex: number; ey: number }>();
 
 /**
  * 把一帧高清图离屏画到画布并做成纹理（按原生分辨率，unit = (k/oldFrameScale)/unitsPerPixel，
  * 与补丁说明的 unit = k/oldFrameScale 等价换算）。k 为旧代码对该帧的放大倍数（scaleFor）。
  * 无高清帧 / 未加载 / 非浏览器 → null（走旧路径）。
  */
-export function hdFrameTexture(frameName: string, k: number): { tex: THREE.Texture; w: number; h: number } | null {
+export function hdFrameTexture(frameName: string, k: number): { tex: THREE.Texture; w: number; h: number; ax: number; ay: number; ex: number; ey: number } | null {
   if (!hd || typeof document === 'undefined' || !hd.has(frameName)) return null;
   const cacheKey = `${frameName}@${k}`;
   const hit = cache.get(cacheKey);
@@ -73,7 +73,8 @@ export function hdFrameTexture(frameName: string, k: number): { tex: THREE.Textu
   canvas.height = H;
   const ctx = canvas.getContext('2d');
   if (!ctx) return null;
-  hd.drawFrame(ctx, frameName, -cx + ex + pad, -cy + ey + pad, unit);
+  const ax = -cx + ex + pad, ay = -cy + ey + pad; // 脚底锚点在画布中的位置（+ ex/ey 半幅供着色器归一化角色空间）
+  hd.drawFrame(ctx, frameName, ax, ay, unit);
   const tex = new THREE.CanvasTexture(canvas);
   tex.flipY = false;
   tex.generateMipmaps = true;
@@ -81,7 +82,7 @@ export function hdFrameTexture(frameName: string, k: number): { tex: THREE.Textu
   tex.magFilter = THREE.LinearFilter;
   tex.premultiplyAlpha = false;
   tex.needsUpdate = true;
-  const entry = { tex, w: W, h: H };
+  const entry = { tex, w: W, h: H, ax, ay, ex, ey };
   if (cache.size > 160) { for (const e of cache.values()) e.tex.dispose(); cache.clear(); }
   cache.set(cacheKey, entry);
   return entry;
