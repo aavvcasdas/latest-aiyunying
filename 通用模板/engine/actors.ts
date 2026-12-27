@@ -131,6 +131,7 @@ export function pixelMat(tex: THREE.Texture, tw: number, th: number, soft = 0): 
       // 默认全 0 = 不变形，道具/表情贴/叠层共用同一材质也不会受影响）
       uTime: { value: 0 }, uWind: { value: 0 }, uWindDir: { value: 0 },
       uStepP: { value: 0 }, uStepA: { value: 0 }, uStepDir: { value: 0 }, uSeed: { value: 0 }, uCharH: { value: 1 },
+      uBreath: { value: 0 }, uHead: { value: 0 }, uLean: { value: 0 }, uNeckY: { value: 0.5 },
       uRigA: { value: new THREE.Vector4(0, 0, 1, 0) }, uHeadDome: { value: new THREE.Vector4(0, 0, 1, 1) },
       uHairBand: { value: new THREE.Vector2(0, 0) }, uNorm: { value: new THREE.Vector4(0.5, 0, 1, 1) },
       fogColor: { value: new THREE.Color() }, fogNear: { value: 1 }, fogFar: { value: 1000 },
@@ -138,6 +139,7 @@ export function pixelMat(tex: THREE.Texture, tw: number, th: number, soft = 0): 
     vertexShader: `varying vec2 vUv;
 #include <fog_pars_vertex>
 uniform float uTime, uWind, uWindDir, uStepP, uStepA, uStepDir, uSeed, uCharH;
+uniform float uBreath, uHead, uLean, uNeckY;
 uniform vec4 uRigA, uHeadDome, uNorm;
 uniform vec2 uHairBand;
 void main(){
@@ -149,7 +151,7 @@ void main(){
   // 1. 走路：交替抬脚 + 前后摆步（仅腿区，绝不扯动长发与裙摆）
   if (uStepA > 0.0001) {
     float legTop = uRigA.x, legSplit = uRigA.y;
-    float legY = smoothstep(legTop, legTop * 0.22, yn);
+    float legY = 1.0 - smoothstep(legTop * 0.22, legTop, yn); // 与原工程 smoothstep(legTop, legTop*0.22, yn) 等价（原写法 edge0>edge1 未定义）
     float legX = 1.0 - smoothstep(0.11, 0.175, abs(ux - legSplit));
     float legMask = legY * legX;
     float lr = smoothstep(legSplit - 0.022, legSplit + 0.022, ux);
@@ -160,7 +162,14 @@ void main(){
     p.x += legMask * uStepA * 0.2 * footLift * uStepDir / max(uNorm.z, 1e-4);
     p.z += legMask * uStepA * 1.45 * footSwing * uCharH;
   }
-  // 2. 护头飘发：头部椭圆排除（脸/刘海/头顶锁定）+ 太阳穴以下垂发带，发梢摆幅更大、带钟摆下垂
+  // 2. 呼吸微动：头部以上刚体平移起伏 + 胸腔舒展（uBreath 由 CPU 以 sin(time) 喂入，默认 0 关闭）
+  if (abs(uBreath) > 0.0001) {
+    float breathLift = smoothstep(0.18, uNeckY - 0.02, yn);
+    p.y += uBreath * 0.0085 * breathLift / max(uNorm.w, 1e-4);
+    float chest = smoothstep(0.24, 0.35, yn) * (1.0 - smoothstep(0.42, uNeckY - 0.01, yn));
+    p.x *= 1.0 + uBreath * 0.007 * chest;
+  }
+  // 3. 护头飘发：头部椭圆排除（脸/刘海/头顶锁定）+ 太阳穴以下垂发带，发梢摆幅更大、带钟摆下垂
   if (abs(uWind) > 0.001) {
     float hairInner = uRigA.z, tipDrop = uRigA.w;
     float sideOut = smoothstep(hairInner, hairInner + 0.13, abs(ux));
@@ -168,7 +177,7 @@ void main(){
     float outsideHead = smoothstep(0.92, 1.32, length(hd2));
     float belowTemple = 1.0 - smoothstep(uHairBand.y - 0.10, uHairBand.y + 0.02, yn);
     float aboveHem = smoothstep(uHairBand.x - 0.06, uHairBand.x + 0.11, yn);
-    float tipGain = 0.42 + 0.78 * smoothstep(uHairBand.y, uHairBand.x + 0.05, yn);
+    float tipGain = 0.42 + 0.78 * (1.0 - smoothstep(uHairBand.x + 0.05, uHairBand.y, yn)); // 与原写法等价（避开 reversed smoothstep）
     float hw = sideOut * outsideHead * belowTemple * aboveHem * tipGain;
     float ph = uTime * 2.35 + yn * 5.2 + ux * 2.4 + uSeed;
     float sw = sin(ph) * 0.56 + 0.34 * sin(uTime * 4.2 + yn * 8.4 + uSeed * 1.7) + 0.16 * sin(uTime * 1.5 - yn * 2.8 + uSeed * 0.6);
@@ -179,6 +188,23 @@ void main(){
     p.x += dx / max(uNorm.z, 1e-4);
     p.y += dy / max(uNorm.w, 1e-4);
     p.z += dz * uCharH;
+  }
+  // 4. 刚体颈部歪头：以 (0,uNeckY) 为支点的等距旋转，颈部紧致过渡带（头部圆润完整转动）
+  if (abs(uHead) > 0.0005) {
+    float hdW = smoothstep(uNeckY - 0.032, uNeckY + 0.032, yn);
+    float an = uHead * hdW;
+    float cs = cos(an), sn = sin(an);
+    float qx = ux, qy = yn - uNeckY;
+    p.x += ((cs * qx + sn * qy) - qx) / max(uNorm.z, 1e-4);
+    p.y += ((-sn * qx + cs * qy + uNeckY) - yn) / max(uNorm.w, 1e-4);
+  }
+  // 5. 整体前/后倾：绕脚底 (0,0) 等距刚体旋转（下半身渐强）
+  if (abs(uLean) > 0.0005) {
+    float lW = smoothstep(0.0, 0.16, yn);
+    float an = uLean * lW;
+    float cs = cos(an), sn = sin(an);
+    p.x += ((cs * ux + sn * yn) - ux) / max(uNorm.z, 1e-4);
+    p.y += ((-sn * ux + cs * yn) - yn) / max(uNorm.w, 1e-4);
   }
   vec4 mvPosition = modelViewMatrix * vec4(p, 1.0); gl_Position = projectionMatrix * mvPosition;
 #include <fog_vertex>
@@ -275,6 +301,8 @@ const RIG: Record<CharId, { seed: number; legTop: number; legSplit: number; head
   bigfish: { seed: 9.1, legTop: 0.23, legSplit: -0.025, headCy: 0.74, headRx: 0.18, headRy: 0.19, hairBot: 0.22, hairTop: 0.61, hairInner: 0.145, tipDrop: 0.42 },
   doubao: { seed: 0, legTop: 0, legSplit: 0, headCy: 0, headRx: 1, headRy: 1, hairBot: 0, hairTop: 0, hairInner: 10, tipDrop: 0 },
 };
+/** 刚体歪头支点 yn（原工程 RIG 的 neckY，按各角色实测；豆包无值、歪头不可用） */
+const NECK_Y: Record<CharId, number> = { whale: 0.53, claude: 0.6, gemini: 0.52, gpt: 0.53, bigfish: 0.57, doubao: 0 };
 const WALK_N = Object.fromEntries(Object.entries(SETS).map(([id, s]) => [id, framesIn(s.walk)])) as Record<CharId, number>;
 
 /** 角色表与坐标表对不对得上（只看坐标表，不用解码图片）：编号序列必须从 0 连着编；每个角色的步态与正面两格都得在 */
@@ -397,7 +425,7 @@ function overlayTex(atlas: AtlasData, wear: Wear, key: string): THREE.CanvasText
   return t;
 }
 
-const cardGeo = new THREE.PlaneGeometry(1, 1).translate(0, 0.5, 0);
+const cardGeo = new THREE.PlaneGeometry(1, 1, 36, 52).translate(0, 0.5, 0); // 细分割网格：顶点着色器的走路/飘发变形需要密度（原工程 quadGeo 同为 36x52）
 const shadowGeo = new THREE.CircleGeometry(0.5, 20).rotateX(-Math.PI / 2);
 
 export class Actor {
@@ -420,6 +448,7 @@ export class Actor {
   private _backGait = 0; private _backAmp = 0; private _shiftX = 0; // 背走合成每帧状态（backWalk/back 写，begin() 复位）
   private _time = 0; // 最近一次带时间方法的 T（飘发时钟，begin() 不复位）
   private _wind = 0; private _windDir = 0; private _stepP = 0; private _stepA = 0; private _stepDir = 0; // 走路/飘发顶点变形每帧状态（wind/frontWalk 写，begin() 复位）
+  private _head = 0; private _lean = 0; private _breathAmp = 0; private rigSeed = 0; // 歪头/前倾/呼吸（head/lean/breath 写，begin() 复位；rigSeed 为构造时角色种子）
   private _emote = ''; private emoteCard: THREE.Mesh | null = null; private emoteMat: THREE.ShaderMaterial | null = null;
   height = 1.6;
 
@@ -431,6 +460,8 @@ export class Actor {
       (mu.uHeadDome.value as THREE.Vector4).set(0, rig.headCy, rig.headRx, rig.headRy);
       (mu.uHairBand.value as THREE.Vector2).set(rig.hairBot, rig.hairTop);
       mu.uSeed.value = rig.seed;
+      mu.uNeckY.value = NECK_Y[id];
+      this.rigSeed = rig.seed;
     }
     this.card = new THREE.Mesh(cardGeo, this.mat);
     this.shadow = new THREE.Mesh(shadowGeo, new THREE.MeshBasicMaterial({ color: 0x0b0a16, transparent: true, opacity: 0.3, depthWrite: false }));
@@ -636,6 +667,7 @@ export class Actor {
     this._stepDir = dir;
     this._lift += Math.abs(Math.sin(stride)) * (brisk ? 0.052 : 0.03) * sz;
     this._tilt += Math.sin(stride) * (brisk ? 0.052 : 0.04);
+    this._lean += dir * (brisk ? 0.075 : 0.042);
     this._wind = Math.max(this._wind, 0.78 + (brisk ? 0.55 : 0.3));
     this._windDir = -dir * 0.75;
     return this;
@@ -646,6 +678,19 @@ export class Actor {
     const L = cycle * sz;
     return this.frontWalk(L > 0 ? dist / L : 0, dir, brisk);
   }
+  /** 刚体颈部歪头（弧度，支点在颈部；原工程 §4）：头部像玩偶一样圆润转动、身体不动。豆包无支点参数，直接报错。 */
+  head(rad: number): this {
+    if (NECK_Y[this.id] <= 0) throw new Error(`[cast] 角色 ${this.id} 没有颈部支点参数，歪头只支持本鲸/本鲸扮小克/龙娘/小克/哈吉米`);
+    this._head = rad;
+    return this;
+  }
+  /** 整体前/后倾（弧度，绕脚底；原工程 §5）：正值向前倾，与 `tilt` 的整卡侧倾不同 */
+  lean(rad: number): this { this._lean = rad; return this; }
+  /**
+   * 呼吸微动（原工程 §2）：头部刚体起伏 + 胸腔舒展，幅度由内部时钟以 sin(time·2.1+seed·2.4) 调制。
+   * amp=1 为原工程常态。在 `front`/`act` 等带时间的方法之后链式调用（与 `wind` 同理）。
+   */
+  breath(amp = 1): this { this._breathAmp = amp; return this; }
   /** 正面待机 + 眨眼（确定性时间表） */
   front(T: number): this {
     this._time = T;
@@ -731,7 +776,7 @@ export class Actor {
     ].join(';');
   }
 
-  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; this.layoutCard(this.key, this.atlas.rects[this.key]); this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; this._backGait = 0; this._backAmp = 0; this._shiftX = 0; this._wind = 0; this._windDir = 0; this._stepP = 0; this._stepA = 0; this._stepDir = 0; }
+  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; this.layoutCard(this.key, this.atlas.rects[this.key]); this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; this._backGait = 0; this._backAmp = 0; this._shiftX = 0; this._wind = 0; this._windDir = 0; this._stepP = 0; this._stepA = 0; this._stepDir = 0; this._head = 0; this._lean = 0; this._breathAmp = 0; }
 
   private commitEmote() {
     if (!this._emote) { if (this.emoteCard) this.emoteCard.visible = false; return; }
@@ -778,6 +823,10 @@ export class Actor {
       wu.uTime.value = this._time; wu.uWind.value = this._wind; wu.uWindDir.value = this._windDir;
       wu.uStepP.value = this._stepP; wu.uStepA.value = this._stepA; wu.uStepDir.value = this._stepDir;
       wu.uCharH.value = this.height * this._size;
+      wu.uBreath.value = Math.sin(this._time * 2.1 + this.rigSeed * 2.4) * this._breathAmp;
+      const flipSign = this._flip ? -1 : 1;
+      wu.uHead.value = (this._head !== 0 || this._breathAmp !== 0 ? this._head + Math.sin(this._time * 0.9 + this.rigSeed * 5.0) * 0.02 : 0) * flipSign;
+      wu.uLean.value = this._lean * flipSign;
     }
     const r = this.atlas.rects[this.key];
     const w = Math.min(1.5, r[2] * PX * this.k * s * 0.62);
