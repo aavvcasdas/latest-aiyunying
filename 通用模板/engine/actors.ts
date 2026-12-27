@@ -17,7 +17,7 @@ import atlasJson from './assets/cast_atlas.json';
 import actionsJson from './assets/cast_actions.json';
 import { FPS } from './timeline';
 import { rgb } from './kit';
-import { hdFrameTexture } from './hd'; // 高清图集（补丁 hd-characters）：有帧走 drawFrame 离屏纹理，没有的走旧图集
+import { hdFrameTexture, hdPoseTexture } from './hd'; // 高清图集（补丁 hd-characters）：有帧走 drawFrame 离屏纹理，没有的走旧图集
 
 export type CharId = 'whale' | 'gpt' | 'claude' | 'doubao' | 'gemini' | 'bigfish'; // 2026-12-24 封存 kimi/qwen/zai；bigfish 是本鲸伪装小克的形态「本鲸扮小克」（归入本鲸名下、仅扮演小克时登场，内部 id 仍为 bigfish，见 cast/source/bake_actions.mjs 名册注释）
 export type Wear = 'crown' | 'hood' | 'tophat' | 'bow' | 'tiara' | 'ears' | 'tail';
@@ -126,6 +126,7 @@ export function pixelMat(tex: THREE.Texture, tw: number, th: number, soft = 0): 
       previousRect: { value: new THREE.Vector4(0, 0, tw, th) }, transition: { value: 1 }, transitionSize: { value: new THREE.Vector2(1, 1) }, previousSize: { value: new THREE.Vector2(1, 1) },
       flip: { value: 0 }, tint: { value: new THREE.Vector3(1, 1, 1) }, sil: { value: 0 }, silColor: { value: rgb(0x120e1f) },
       flash: { value: 0 }, alpha: { value: 1 }, cut: { value: 2 }, soft: { value: soft },
+      backGait: { value: 0 }, backAmp: { value: 0 }, backRect: { value: new THREE.Vector4(0, 0, 1, 1) },
       fogColor: { value: new THREE.Color() }, fogNear: { value: 1 }, fogFar: { value: 1000 },
     },
     vertexShader: `varying vec2 vUv;
@@ -135,11 +136,24 @@ void main(){ vUv = uv; vec4 mvPosition = modelViewMatrix * vec4(position,1.0); g
 }`,
     fragmentShader: `uniform sampler2D map; uniform vec2 texSize; uniform vec4 rect; uniform float flip; uniform vec3 tint;
 uniform vec4 previousRect; uniform float transition; uniform vec2 transitionSize, previousSize;
-uniform float sil; uniform vec3 silColor; uniform float flash; uniform float alpha; uniform float cut; uniform float soft; varying vec2 vUv;
+uniform float sil; uniform vec3 silColor; uniform float flash; uniform float alpha; uniform float cut; uniform float soft; uniform float backGait, backAmp; uniform vec4 backRect; varying vec2 vUv;
 #include <fog_pars_fragment>
 void main(){
   if (1.0 - vUv.y > cut) discard;
   vec2 uv = vUv; if (flip > 0.5) uv.x = 1.0 - uv.x;
+  // 背走腿尾合成（移植自《蝴蝶》opus5.6 工程 chars.ts 的 uBackGait/uBackAmp）：按精灵相对坐标，
+  // 两腿交替抬起（采像上移）、尾区随步摆动。backRect = 精灵 bbox 在纹理 uv 里的范围（xy 左下，zw 右上）。
+  if (backAmp > 0.001) {
+    vec2 sp = (uv - backRect.xy) / max(backRect.zw - backRect.xy, vec2(1e-4));
+    if (sp.x < 0.0 || sp.x > 1.0 || sp.y < 0.0 || sp.y > 1.0) discard;
+    float legZ = 1.0 - smoothstep(0.09, 0.19, sp.y);
+    float lM = smoothstep(0.52, 0.44, sp.x);
+    float rM = smoothstep(0.48, 0.56, sp.x);
+    float lift = (max(0.0, backGait) * lM + max(0.0, -backGait) * rM) * 0.046 * backAmp * legZ;
+    float tailZ = (1.0 - smoothstep(0.15, 0.35, sp.y)) * smoothstep(0.04, 0.14, sp.y);
+    uv.y -= lift * (backRect.w - backRect.y);
+    uv.x += backGait * 0.022 * backAmp * tailZ * (backRect.z - backRect.x);
+  }
   vec4 cell = rect;
   if (transition < 1.0) {
     // One surface, one selected sprite per pixel: never two translucent silhouettes.
@@ -340,6 +354,7 @@ export class Actor {
   // 每帧可写状态（begin() 复位）
   private _size = 1; private _sq = 0; private _tilt = 0; private _lift = 0; private _alpha = 1; private _flash = 0; private _sil = 0;
   private _flip = false; private _tint: THREE.Vector3 | null = null; private _shadow = true;
+  private _backGait = 0; private _backAmp = 0; private _shiftX = 0; // 背走合成每帧状态（backWalk/back 写，begin() 复位）
   private _emote = ''; private emoteCard: THREE.Mesh | null = null; private emoteMat: THREE.ShaderMaterial | null = null;
   height = 1.6;
 
@@ -384,6 +399,26 @@ export class Actor {
       this.card.scale.set(r[2] * PX * this.k, r[3] * PX * this.k, 1);
     }
     this.height = r[3] * PX * this.k * this.baseSize;
+  }
+  /** 背姿势卡：高清图集 back 姿势整幅纹理，高度按正面首帧旧格钉住（与背姿势站高一致）；key 仍停在正面帧，begin() 每帧先复位回正面卡。 */
+  private layoutPose(pose: string): void {
+    if (this.layers.length) throw new Error(`[cast] ${this.id} 的背走/背姿势不能与 wear 叠层混用（叠层按正面旧图坐标绘制）`);
+    const refKey = SETS[this.id].front[0];
+    const r = this.atlas.rects[refKey];
+    const k = scaleFor(refKey);
+    const poseTex = hdPoseTexture(this.id, pose, k);
+    if (!poseTex) throw new Error(`[cast] 角色 ${this.id} 在高清图集里没有「${pose}」姿势——背走只支持有 back 姿势的角色（本鲸/本鲸扮小克，哈吉米也有）`);
+    const u = this.mat.uniforms;
+    this._hdOn = true;
+    u.map.value = poseTex.tex;
+    (u.texSize.value as THREE.Vector2).set(poseTex.w, poseTex.h);
+    (u.rect.value as THREE.Vector4).set(0, 0, poseTex.w, poseTex.h);
+    const wpp = (r[3] * PX * k) / poseTex.h; // 画布高恰为正面旧格显示高度（同 layoutCard 高清分支的钉法）
+    this.card.scale.set(poseTex.w * wpp, poseTex.h * wpp, 1);
+    this.height = r[3] * PX * k * this.baseSize;
+    this.k = k;
+    const [bx, by, bw, bh] = poseTex.bbox;
+    (u.backRect.value as THREE.Vector4).set(bx / poseTex.w, 1 - (by + bh) / poseTex.h, (bx + bw) / poseTex.w, 1 - by / poseTex.h);
   }
   set(key: string): this {
     const r = this.atlas.rects[key];
@@ -456,6 +491,45 @@ export class Actor {
     this.walkBy(Math.abs(x - a));
     this.at(x, y, z);
     if (b < a) this.flip();
+    return this;
+  }
+  /**
+   * 背姿势（back）+ 合成步态：移植自《蝴蝶》opus5.6 工程 chars.ts 的 showBack 处理——没有背走动画帧，
+   * 就用单张 back 定格姿势按相位合成：左右重心摆动、落地压扁、上下浮动，着色器里两腿交替抬起、尾巴随步摆动。
+   * ph 与该工程的 walkPh 同约定（sin(ph*π)）；amp 为步幅 0.35–1.15（步行 0.65、奔跑 1）。背走期间不要 flip。
+   */
+  backWalk(ph: number, amp = 0.65): this {
+    this.layoutPose('back');
+    const sz = this.baseSize * this._size;
+    const a = Math.min(1.15, Math.max(0.35, amp));
+    const gSin = Math.sin(ph * Math.PI), stepUp = Math.abs(gSin);
+    const plant = (1 - stepUp) * 0.028 * a;
+    this._tilt += gSin * 0.048 * a;
+    this._sq += plant;
+    this._shiftX += (gSin * 1.3 * a) / 87 * this.height; // 偏移 1.3 角色单位（站高 87 单位）折算为世界尺寸
+    this._lift += stepUp * 0.026 * a * sz;
+    this._backGait = gSin; this._backAmp = a;
+    return this;
+  }
+  /** 距离驱动的背走：一轮步态走 cycle×缩放（与 walkBy 同周期约定，脚不打滑）；amp 步行 0.65、奔跑 1 */
+  backWalkBy(dist: number, cycle = 1.15, amp = 0.65): this {
+    const sz = this.baseSize * this._size;
+    const L = cycle * sz;
+    return this.backWalk(L > 0 ? (dist / L) * 2 : 0, amp);
+  }
+  /** 背对镜头走远：从 z=a 走到 z=b（b<a 走进场景深处），x/y 为该镜固定的横向位置与高度，p 是进度 */
+  walkAway(a: number, b: number, p: number, x: number, y: number): this {
+    const z = a + (b - a) * p;
+    this.backWalkBy(Math.abs(z - a));
+    this.at(x, y, z);
+    return this;
+  }
+  /** 背向站立（无步态）：back 姿势 + 缓慢呼吸浮动/摇摆 */
+  back(T: number): this {
+    this.layoutPose('back');
+    const sz = this.baseSize * this._size;
+    this._lift += Math.sin(T * 2.4) * 0.01 * sz;
+    this._tilt += Math.sin(T * 1.6) * 0.014;
     return this;
   }
   /** 正面待机 + 眨眼（确定性时间表） */
@@ -541,7 +615,7 @@ export class Actor {
     ].join(';');
   }
 
-  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; this.layoutCard(this.key, this.atlas.rects[this.key]); this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; }
+  begin() { this.transitionState = ''; this.mat.uniforms.transition.value = 1; this.layoutCard(this.key, this.atlas.rects[this.key]); this._emote = ''; this._size = 1; this._sq = 0; this._tilt = 0; this._lift = 0; this._alpha = 1; this._flash = 0; this._sil = 0; this._flip = false; this._tint = null; this._shadow = true; this._backGait = 0; this._backAmp = 0; this._shiftX = 0; }
 
   private commitEmote() {
     if (!this._emote) { if (this.emoteCard) this.emoteCard.visible = false; return; }
@@ -568,7 +642,7 @@ export class Actor {
     this.holder.visible = vis;
     if (!vis) return;
     this.bill.quaternion.copy(cam.quaternion);
-    this.bill.position.y = this._lift;
+    this.bill.position.set(this._shiftX, this._lift, 0);
     this.commitEmote();
     const s = this.baseSize * this._size;
     this.inner.scale.set(s * (1 + this._sq * 0.6), s * (1 - this._sq), 1);
@@ -580,6 +654,9 @@ export class Actor {
       u.flip.value = this._flip ? 1 : 0; u.alpha.value = this._alpha; u.flash.value = this._flash; u.sil.value = this._sil;
       (u.tint.value as THREE.Vector3).copy(tint);
     }
+    this.mat.uniforms.backGait.value = this._backGait;
+    this.mat.uniforms.backAmp.value = this._backAmp;
+    if (this._backAmp > 0.001) this.mat.uniforms.flip.value = 0; // 背走着色器按未翻转坐标算腿部区域
     const r = this.atlas.rects[this.key];
     const w = Math.min(1.5, r[2] * PX * this.k * s * 0.62);
     const k = Math.max(0.25, 1 - this._lift * 0.22);

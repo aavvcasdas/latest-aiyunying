@@ -86,3 +86,41 @@ export function hdFrameTexture(frameName: string, k: number): { tex: THREE.Textu
   cache.set(cacheKey, entry);
   return entry;
 }
+
+/** 定格姿势（如 whale 的 back）的高清纹理：同 hdFrameTexture 的取框数学，drawPose 无旋转/缩放/翻转。
+ *  返回 sprite 在画布中的 dest 矩形 bbox（像素，y 自画布顶），供背走着色器按精灵相对坐标算腿/尾区域。 */
+const poseCache = new Map<string, { tex: THREE.Texture; w: number; h: number; bbox: [number, number, number, number] }>();
+export function hdPoseTexture(character: string, pose: string, k: number): { tex: THREE.Texture; w: number; h: number; bbox: [number, number, number, number] } | null {
+  if (!hd || typeof document === 'undefined') return null;
+  const cellName = `${character}.${pose}`;
+  const cell = DATA.cells[cellName];
+  if (!cell) return null;
+  const cacheKey = `pose:${cellName}@${k}`;
+  const hit = poseCache.get(cacheKey);
+  if (hit) return hit;
+  const [, , sw, sh, upp, offX, offY] = cell;
+  const unit = (k / oldFrameScale(`${character}_${pose}`)) / upp;
+  const imgW = sw * upp * unit, imgH = sh * upp * unit;
+  const pad = 6;
+  // drawPose 的 dest 矩形左上 = (ax + offX*unit - imgW/2, ay - offY*unit - imgH)，锚点须让它落在画布内
+  const ax = pad + Math.max(0, imgW / 2 - offX * unit);
+  const ay = pad + Math.max(0, imgH + offY * unit);
+  const W = Math.max(1, Math.ceil(ax + imgW / 2 + offX * unit + pad));
+  const H = Math.max(1, Math.ceil(ay - offY * unit + pad));
+  const canvas = document.createElement('canvas');
+  canvas.width = W; canvas.height = H;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+  hd.drawPose(ctx, character, pose, ax, ay, unit);
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.flipY = false;
+  tex.generateMipmaps = true;
+  tex.minFilter = THREE.LinearMipmapLinearFilter;
+  tex.magFilter = THREE.LinearFilter;
+  tex.premultiplyAlpha = false;
+  tex.needsUpdate = true;
+  const entry = { tex, w: W, h: H, bbox: [ax + offX * unit - imgW / 2, ay - offY * unit - imgH, imgW, imgH] as [number, number, number, number] };
+  if (poseCache.size > 160) { for (const e of poseCache.values()) e.tex.dispose(); poseCache.clear(); }
+  poseCache.set(cacheKey, entry);
+  return entry;
+}
