@@ -3,36 +3,41 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>本鲸 tachie 母图拼接预览（实验）</title>
+<title>本鲸 atlas 母图像素版拼接预览</title>
 <style>
   body { margin: 0; font-family: system-ui, "Microsoft YaHei", sans-serif; background: #10141c; color: #e8ecf3; }
   header { padding: 14px 18px 4px; }
   h1 { font-size: 18px; margin: 0 0 6px; }
-  .note { max-width: 980px; font-size: 13px; line-height: 1.6; color: #ffb86b; background: #2a1f12; border: 1px solid #6b4a1f; border-radius: 8px; padding: 8px 12px; margin: 10px 18px; }
-  .note b { color: #ffd9a0; }
+  .note { max-width: 980px; font-size: 13px; line-height: 1.6; color: #b9d7b0; background: #16241a; border: 1px solid #35543a; border-radius: 8px; padding: 8px 12px; margin: 10px 18px; }
+  .note.y { color: #ffb86b; background: #2a1f12; border-color: #6b4a1f; }
+  .note b { color: #d9f2cf; }
+  .note.y b { color: #ffd9a0; }
   .bar { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 18px; align-items: center; }
   button { background: #232c3d; color: #dbe4f2; border: 1px solid #3a4a63; border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
   button.on { background: #2f6db3; border-color: #6aa5dd; color: #fff; }
   button:hover { filter: brightness(1.2); }
-  .stage { display: flex; flex-wrap: wrap; gap: 18px; padding: 10px 18px 20px; }
+  .stage { display: flex; flex-wrap: wrap; gap: 18px; padding: 10px 18px 20px; align-items: flex-start; }
   figure { margin: 0; text-align: center; }
   figcaption { font-size: 13px; color: #9fb0c8; margin-top: 6px; }
-  .framebox { width: 330px; height: 497px; border: 1px solid #3a4a63; border-radius: 8px;
+  .framebox { width: 330px; border: 1px solid #3a4a63; border-radius: 8px;
     background: repeating-conic-gradient(#d8dde6 0% 25%, #aeb8c8 0% 50%) 0 0 / 24px 24px; }
   .framebox.dark { background: #05070a; }
   .framebox.light { background: #eef1f6; }
-  canvas { width: 330px; height: 497px; }
+  #cvA { width: 330px; height: 497px; display: block; }
+  #cvB { width: 330px; height: 363px; display: block; image-rendering: pixelated; }
   .status { padding: 0 18px 16px; font-size: 13px; color: #9fb0c8; }
   code { color: #cfe2ff; }
 </style>
 </head>
 <body>
-<header><h1>本鲸：tachie 单张母图 → 按新版布局拼接（实验预览）</h1></header>
+<header><h1>本鲸：atlas 总图集母图 → 像素版拼接（与新版同步对照）</h1></header>
 <div class="note">
-  <b>先说清限制：</b>母图 <code>通用模板/engine/assets/tachie/whale.png</code> 只有一张端碗站姿。
-  新拼图 <code>whale-tachie-sheet.png</code> 沿用新版 <code>人物/q版/whale.png</code> 的 92 帧布局（8×12 格、13 动作）
-  与同名帧参数（位移 / 缩放 / 旋转 / 翻转），所以<b>时序和动作节奏保留</b>；但挥手、鞠躬等手势是母图里没有的姿势，不会凭空出现——能看到的是同一站姿随参数做出的起伏、倾斜与翻转。
-  原 <code>whale.png</code> 未改动，新拼图未登记进 <code>人物/index.json</code>，仅供预览判断。
+  <b>来源：</b>母图 <code>人物/atlas.png</code>（2048×3647，老像素帧总图集，blob <code>78c4907…</code>）。
+  每帧按 <code>人物/index.json</code> 里新版同名帧的 atlas 矩形【原生裁切、不缩放、不平滑】拼进像素版格子
+  （100×110、8×12、92 帧 / 13 动作与新版逐帧对应，真实姿势全保留）。右侧放大显示用了 <code>pixelated</code>，图集文件本身仍是原生 820×1348。
+</div>
+<div class="note y">
+  <b>上一次的 tachie 单图拼接（<code>e7db36a</code>）已撤回</b>——那张母图只有一个站姿、没有手势帧；本页右侧为纠正后的 atlas 母图拼接版。原新版 <code>whale.png</code> 未改动。
 </div>
 <div class="bar" id="actions"></div>
 <div class="bar">
@@ -46,11 +51,11 @@
 <div class="stage">
   <figure>
     <div class="framebox" id="boxA"><canvas id="cvA" width="392" height="590"></canvas></div>
-    <figcaption>新版原图集 q版/whale.png（对照）</figcaption>
+    <figcaption>新版 HD q版/whale.png</figcaption>
   </figure>
   <figure>
-    <div class="framebox" id="boxB"><canvas id="cvB" width="392" height="590"></canvas></div>
-    <figcaption>tachie 母图拼接版 whale-tachie-sheet.png（新图）</figcaption>
+    <div class="framebox" id="boxB"><canvas id="cvB" width="100" height="110"></canvas></div>
+    <figcaption>atlas 母图像素版 whale-pixel-sheet.png（新拼）</figcaption>
   </figure>
 </div>
 <div class="status" id="status">加载中…</div>
@@ -58,50 +63,54 @@
 <script>
 const cvA = document.getElementById('cvA'), cvB = document.getElementById('cvB');
 const ctxA = cvA.getContext('2d'), ctxB = cvB.getContext('2d');
+ctxB.imageSmoothingEnabled = false;
 const imgA = new Image(), imgB = new Image();
 imgA.src = '/' + encodeURI('人物/q版/whale.png');
-imgB.src = '/tachie-whale-preview/whale-tachie-sheet.png';
+imgB.src = '/atlas-whale-preview/whale-pixel-sheet.png';
 
-let lay = null, action = 'idle', seq = [], idx = 0, playing = true, timer = null;
+let layA = null, layB = null, seq = [], idx = 0, playing = true, timer = null;
 const FPS_MS = 125; // 8 FPS, 同步
 
-function cellRect(f, sheet) {
-  const { cell, pad, margin } = sheet;
-  return [margin + f.col * (cell[0] + pad), margin + f.row * (cell[1] + pad), cell[0], cell[1]];
+function cellRect(f, lay) {
+  return [lay.margin + f.col * (lay.cell[0] + lay.pad), lay.margin + f.row * (lay.cell[1] + lay.pad), lay.cell[0], lay.cell[1]];
 }
 function draw() {
-  if (!lay || !imgA.complete || !imgB.complete || !seq.length) return;
-  const f = seq[idx % seq.length];
-  const byName = Object.fromEntries(lay.frames.map(x => [x.name, x]));
-  const fr = byName[f];
-  const [sx, sy, sw, sh] = cellRect(fr, lay);
+  if (!layA || !layB || !seq.length) return;
+  const name = seq[idx % seq.length];
+  const fa = layA.frames.find(x => x.name === name);
+  const fb = layB.frames.find(x => x.name === name);
+  if (!fa || !fb) return;
+  const [ax, ay, aw, ah] = cellRect(fa, layA);
+  const [bx, by, bw, bh] = cellRect(fb, layB);
   ctxA.clearRect(0, 0, cvA.width, cvA.height);
   ctxB.clearRect(0, 0, cvB.width, cvB.height);
-  ctxA.drawImage(imgA, sx, sy, sw, sh, 0, 0, cvA.width, cvA.height);
-  ctxB.drawImage(imgB, sx, sy, sw, sh, 0, 0, cvB.width, cvB.height);
-  document.getElementById('frameName').textContent = `${f}  (${(idx % seq.length) + 1}/${seq.length})`;
+  ctxA.drawImage(imgA, ax, ay, aw, ah, 0, 0, cvA.width, cvA.height);
+  ctxB.drawImage(imgB, bx, by, bw, bh, 0, 0, cvB.width, cvB.height);
+  document.getElementById('frameName').textContent = `${name}  (${(idx % seq.length) + 1}/${seq.length})`;
 }
 function tick() { idx++; draw(); }
 function restart() { clearInterval(timer); if (playing) timer = setInterval(tick, FPS_MS); }
 function setAction(a) {
-  action = a; seq = lay.actions[a]; idx = 0;
+  seq = layA.actions[a]; idx = 0;
   document.querySelectorAll('#actions button').forEach(b => b.classList.toggle('on', b.dataset.a === a));
   draw();
 }
 Promise.all([
   fetch('/' + encodeURI('人物/index.json')).then(r => r.json()),
+  fetch('/atlas-whale-preview/whale-pixel-sheet.index.json').then(r => r.json()),
   new Promise(r => imgA.onload = r), new Promise(r => imgB.onload = r),
-]).then(([index]) => {
-  lay = index.sheets['q版/whale.png'];
+]).then(([index, meta]) => {
+  layA = index.sheets['q版/whale.png'];
+  layB = meta;
   const bar = document.getElementById('actions');
-  for (const a of Object.keys(lay.actions)) {
+  for (const a of Object.keys(layA.actions)) {
     const b = document.createElement('button');
     b.dataset.a = a; b.textContent = a;
     b.onclick = () => setAction(a);
     bar.appendChild(b);
   }
   document.getElementById('status').textContent =
-    `版面 cell ${lay.cell.join('×')} · ${lay.cols}×${lay.rows} · 共 ${lay.frames.length} 帧 / ${Object.keys(lay.actions).length} 动作 · 两图同步播放`;
+    `新版 cell ${layA.cell.join('×')} ${layA.cols}×${layA.rows} · 像素版 cell ${layB.cell.join('×')} ${layB.cols}×${layB.rows} · 同名 ${layB.frames.length} 帧同步播放`;
   setAction('idle'); restart();
 }).catch(e => { document.getElementById('status').textContent = '加载失败: ' + e; });
 
