@@ -38,8 +38,8 @@
     {
       "path": "人物/index.json",
       "role": "derived-index",
-      "sha256": "41739d47b00e5e14e66e95ffa579e5203158990771dc199482a6cc94f26186cc",
-      "bytes": 156756
+      "sha256": "9dd15ae4ec26faefc70be90b59ae84f63514ce8b3680002e164e09097a69dbd2",
+      "bytes": 134588
     },
     {
       "path": "番外MV/譬如我/src/assets/atlas.png",
