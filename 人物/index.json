@@ -1702,6 +1702,1703 @@
     ]
    }
   },
+  "q版/whale_px.png": {
+   "cell": [
+    392,
+    590
+   ],
+   "cols": 8,
+   "rows": 12,
+   "pad": 12,
+   "margin": 12,
+   "note": "像素版: atlas母图像素块最近邻等比装入新版帧矩形, 与whale.png同图幅3244x7236",
+   "frames": [
+    {
+     "name": "act_whale_bow_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      46,
+      253,
+      318,
+      341
+     ],
+     "atlas": [
+      1072,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      447,
+      247,
+      324,
+      347
+     ],
+     "atlas": [
+      1158,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      829,
+      215,
+      354,
+      379
+     ],
+     "atlas": [
+      1244,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      1230,
+      207,
+      361,
+      387
+     ],
+     "atlas": [
+      1330,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      1633,
+      206,
+      363,
+      389
+     ],
+     "atlas": [
+      532,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      2038,
+      207,
+      361,
+      387
+     ],
+     "atlas": [
+      618,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      2445,
+      215,
+      354,
+      379
+     ],
+     "atlas": [
+      704,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      2874,
+      253,
+      318,
+      341
+     ],
+     "atlas": [
+      790,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      45,
+      853,
+      320,
+      343
+     ],
+     "atlas": [
+      274,
+      2057,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      447,
+      850,
+      323,
+      346
+     ],
+     "atlas": [
+      360,
+      2057,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      849,
+      846,
+      329,
+      352
+     ],
+     "atlas": [
+      446,
+      2057,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      1258,
+      852,
+      318,
+      341
+     ],
+     "atlas": [
+      178,
+      2085,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      1660,
+      850,
+      323,
+      346
+     ],
+     "atlas": [
+      2,
+      2087,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      2063,
+      850,
+      323,
+      346
+     ],
+     "atlas": [
+      88,
+      2087,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      2465,
+      846,
+      329,
+      352
+     ],
+     "atlas": [
+      1606,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      2873,
+      850,
+      320,
+      343
+     ],
+     "atlas": [
+      1692,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_hop_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      38,
+      1404,
+      334,
+      395
+     ],
+     "atlas": [
+      296,
+      1212,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      441,
+      1337,
+      344,
+      407
+     ],
+     "atlas": [
+      386,
+      1212,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      842,
+      1310,
+      349,
+      412
+     ],
+     "atlas": [
+      1898,
+      1246,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      1250,
+      1307,
+      341,
+      403
+     ],
+     "atlas": [
+      476,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      1648,
+      1305,
+      354,
+      418
+     ],
+     "atlas": [
+      566,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      2052,
+      1329,
+      352,
+      416
+     ],
+     "atlas": [
+      656,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      2460,
+      1397,
+      339,
+      401
+     ],
+     "atlas": [
+      746,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      2876,
+      1426,
+      315,
+      372
+     ],
+     "atlas": [
+      836,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_idle_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      46,
+      2059,
+      318,
+      341
+     ],
+     "atlas": [
+      1118,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      451,
+      2060,
+      317,
+      340
+     ],
+     "atlas": [
+      1204,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      855,
+      2062,
+      316,
+      339
+     ],
+     "atlas": [
+      1290,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      1259,
+      2060,
+      317,
+      340
+     ],
+     "atlas": [
+      1376,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      1662,
+      2059,
+      318,
+      341
+     ],
+     "atlas": [
+      556,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      2065,
+      2057,
+      320,
+      343
+     ],
+     "atlas": [
+      642,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_6",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      2469,
+      2056,
+      321,
+      344
+     ],
+     "atlas": [
+      728,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_7",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      2873,
+      2057,
+      320,
+      343
+     ],
+     "atlas": [
+      814,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      46,
+      2661,
+      318,
+      341
+     ],
+     "atlas": [
+      1778,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      448,
+      2657,
+      323,
+      346
+     ],
+     "atlas": [
+      1864,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      849,
+      2651,
+      328,
+      351
+     ],
+     "atlas": [
+      1950,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      1257,
+      2658,
+      321,
+      344
+     ],
+     "atlas": [
+      1462,
+      2146,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      1658,
+      2653,
+      326,
+      349
+     ],
+     "atlas": [
+      900,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      2066,
+      2661,
+      318,
+      341
+     ],
+     "atlas": [
+      986,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_0",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      2467,
+      2692,
+      324,
+      310
+     ],
+     "atlas": [
+      1520,
+      1962,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_1",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      2870,
+      2689,
+      328,
+      314
+     ],
+     "atlas": [
+      950,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      61,
+      3304,
+      314,
+      301
+     ],
+     "atlas": [
+      1046,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      459,
+      3300,
+      318,
+      304
+     ],
+     "atlas": [
+      1142,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      859,
+      3299,
+      319,
+      305
+     ],
+     "atlas": [
+      1238,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      1263,
+      3298,
+      320,
+      306
+     ],
+     "atlas": [
+      1334,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_0",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      1660,
+      3267,
+      322,
+      337
+     ],
+     "atlas": [
+      1430,
+      1963,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_1",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      2061,
+      3267,
+      322,
+      337
+     ],
+     "atlas": [
+      2,
+      1995,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_2",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      2464,
+      3265,
+      325,
+      340
+     ],
+     "atlas": [
+      90,
+      1995,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_3",
+     "row": 5,
+     "col": 7,
+     "sheet": [
+      2870,
+      3262,
+      327,
+      342
+     ],
+     "atlas": [
+      1616,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_4",
+     "row": 6,
+     "col": 0,
+     "sheet": [
+      37,
+      3865,
+      326,
+      341
+     ],
+     "atlas": [
+      1704,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_5",
+     "row": 6,
+     "col": 1,
+     "sheet": [
+      443,
+      3864,
+      327,
+      342
+     ],
+     "atlas": [
+      1792,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_0",
+     "row": 6,
+     "col": 2,
+     "sheet": [
+      854,
+      3888,
+      318,
+      318
+     ],
+     "atlas": [
+      574,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_1",
+     "row": 6,
+     "col": 3,
+     "sheet": [
+      1272,
+      3867,
+      344,
+      344
+     ],
+     "atlas": [
+      666,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_2",
+     "row": 6,
+     "col": 4,
+     "sheet": [
+      1658,
+      3867,
+      344,
+      344
+     ],
+     "atlas": [
+      758,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_3",
+     "row": 6,
+     "col": 5,
+     "sheet": [
+      2080,
+      3869,
+      342,
+      342
+     ],
+     "atlas": [
+      850,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_4",
+     "row": 6,
+     "col": 6,
+     "sheet": [
+      2471,
+      3871,
+      339,
+      339
+     ],
+     "atlas": [
+      280,
+      1965,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_5",
+     "row": 6,
+     "col": 7,
+     "sheet": [
+      2887,
+      3873,
+      335,
+      335
+     ],
+     "atlas": [
+      372,
+      1965,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_6",
+     "row": 7,
+     "col": 0,
+     "sheet": [
+      55,
+      4477,
+      332,
+      332
+     ],
+     "atlas": [
+      464,
+      1965,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_7",
+     "row": 7,
+     "col": 1,
+     "sheet": [
+      462,
+      4479,
+      329,
+      329
+     ],
+     "atlas": [
+      182,
+      1993,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_0",
+     "row": 7,
+     "col": 2,
+     "sheet": [
+      832,
+      4449,
+      344,
+      360
+     ],
+     "atlas": [
+      1880,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_1",
+     "row": 7,
+     "col": 3,
+     "sheet": [
+      1247,
+      4447,
+      347,
+      363
+     ],
+     "atlas": [
+      1518,
+      2054,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_2",
+     "row": 7,
+     "col": 4,
+     "sheet": [
+      1642,
+      4450,
+      343,
+      359
+     ],
+     "atlas": [
+      942,
+      2055,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_3",
+     "row": 7,
+     "col": 5,
+     "sheet": [
+      2055,
+      4447,
+      346,
+      362
+     ],
+     "atlas": [
+      1030,
+      2055,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_0",
+     "row": 7,
+     "col": 6,
+     "sheet": [
+      2470,
+      4459,
+      318,
+      349
+     ],
+     "atlas": [
+      264,
+      2149,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_1",
+     "row": 7,
+     "col": 7,
+     "sheet": [
+      2917,
+      4552,
+      233,
+      256
+     ],
+     "atlas": [
+      348,
+      2149,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_2",
+     "row": 8,
+     "col": 0,
+     "sheet": [
+      28,
+      5122,
+      262,
+      288
+     ],
+     "atlas": [
+      432,
+      2149,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_3",
+     "row": 8,
+     "col": 1,
+     "sheet": [
+      477,
+      5130,
+      255,
+      280
+     ],
+     "atlas": [
+      174,
+      2177,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_4",
+     "row": 8,
+     "col": 2,
+     "sheet": [
+      843,
+      5047,
+      331,
+      363
+     ],
+     "atlas": [
+      2,
+      2179,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_5",
+     "row": 8,
+     "col": 3,
+     "sheet": [
+      1285,
+      5130,
+      255,
+      280
+     ],
+     "atlas": [
+      86,
+      2179,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_6",
+     "row": 8,
+     "col": 4,
+     "sheet": [
+      1644,
+      5122,
+      262,
+      288
+     ],
+     "atlas": [
+      1548,
+      2211,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_7",
+     "row": 8,
+     "col": 5,
+     "sheet": [
+      2109,
+      5154,
+      233,
+      256
+     ],
+     "atlas": [
+      1632,
+      2211,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_surprise_0",
+     "row": 8,
+     "col": 6,
+     "sheet": [
+      2464,
+      5034,
+      330,
+      376
+     ],
+     "atlas": [
+      1649,
+      1486,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_1",
+     "row": 8,
+     "col": 7,
+     "sheet": [
+      2880,
+      5014,
+      310,
+      353
+     ],
+     "atlas": [
+      1737,
+      1486,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_2",
+     "row": 9,
+     "col": 0,
+     "sheet": [
+      48,
+      5628,
+      318,
+      362
+     ],
+     "atlas": [
+      379,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_3",
+     "row": 9,
+     "col": 1,
+     "sheet": [
+      446,
+      5638,
+      328,
+      374
+     ],
+     "atlas": [
+      467,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_4",
+     "row": 9,
+     "col": 2,
+     "sheet": [
+      851,
+      5647,
+      320,
+      365
+     ],
+     "atlas": [
+      555,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_5",
+     "row": 9,
+     "col": 3,
+     "sheet": [
+      1261,
+      5647,
+      321,
+      366
+     ],
+     "atlas": [
+      643,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_sway_0",
+     "row": 9,
+     "col": 4,
+     "sheet": [
+      1656,
+      5687,
+      343,
+      332
+     ],
+     "atlas": [
+      950,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_1",
+     "row": 9,
+     "col": 5,
+     "sheet": [
+      2069,
+      5690,
+      323,
+      313
+     ],
+     "atlas": [
+      1046,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_2",
+     "row": 9,
+     "col": 6,
+     "sheet": [
+      2467,
+      5691,
+      337,
+      326
+     ],
+     "atlas": [
+      1142,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_3",
+     "row": 9,
+     "col": 7,
+     "sheet": [
+      2870,
+      5696,
+      327,
+      317
+     ],
+     "atlas": [
+      1238,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_4",
+     "row": 10,
+     "col": 0,
+     "sheet": [
+      40,
+      6289,
+      343,
+      332
+     ],
+     "atlas": [
+      1334,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_5",
+     "row": 10,
+     "col": 1,
+     "sheet": [
+      453,
+      6292,
+      323,
+      313
+     ],
+     "atlas": [
+      286,
+      1872,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_6",
+     "row": 10,
+     "col": 2,
+     "sheet": [
+      851,
+      6293,
+      337,
+      326
+     ],
+     "atlas": [
+      382,
+      1872,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_7",
+     "row": 10,
+     "col": 3,
+     "sheet": [
+      1254,
+      6298,
+      327,
+      317
+     ],
+     "atlas": [
+      478,
+      1872,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_0",
+     "row": 10,
+     "col": 4,
+     "sheet": [
+      1658,
+      6279,
+      325,
+      336
+     ],
+     "atlas": [
+      1430,
+      1870,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_1",
+     "row": 10,
+     "col": 5,
+     "sheet": [
+      2057,
+      6272,
+      335,
+      346
+     ],
+     "atlas": [
+      190,
+      1900,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_2",
+     "row": 10,
+     "col": 6,
+     "sheet": [
+      2442,
+      6253,
+      350,
+      362
+     ],
+     "atlas": [
+      2,
+      1902,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_3",
+     "row": 10,
+     "col": 7,
+     "sheet": [
+      2840,
+      6245,
+      361,
+      373
+     ],
+     "atlas": [
+      92,
+      1902,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_4",
+     "row": 11,
+     "col": 0,
+     "sheet": [
+      42,
+      6881,
+      325,
+      336
+     ],
+     "atlas": [
+      1617,
+      1934,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_5",
+     "row": 11,
+     "col": 1,
+     "sheet": [
+      441,
+      6874,
+      335,
+      346
+     ],
+     "atlas": [
+      1707,
+      1934,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_6",
+     "row": 11,
+     "col": 2,
+     "sheet": [
+      826,
+      6855,
+      350,
+      362
+     ],
+     "atlas": [
+      1797,
+      1934,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_7",
+     "row": 11,
+     "col": 3,
+     "sheet": [
+      1224,
+      6847,
+      361,
+      373
+     ],
+     "atlas": [
+      1887,
+      1934,
+      88,
+      91
+     ]
+    }
+   ],
+   "actions": {
+    "bow": [
+     "act_whale_bow_0",
+     "act_whale_bow_1",
+     "act_whale_bow_2",
+     "act_whale_bow_3",
+     "act_whale_bow_4",
+     "act_whale_bow_5",
+     "act_whale_bow_6",
+     "act_whale_bow_7"
+    ],
+    "eat": [
+     "act_whale_eat_0",
+     "act_whale_eat_1",
+     "act_whale_eat_2",
+     "act_whale_eat_3",
+     "act_whale_eat_4",
+     "act_whale_eat_5",
+     "act_whale_eat_6",
+     "act_whale_eat_7"
+    ],
+    "hop": [
+     "act_whale_hop_0",
+     "act_whale_hop_1",
+     "act_whale_hop_2",
+     "act_whale_hop_3",
+     "act_whale_hop_4",
+     "act_whale_hop_5",
+     "act_whale_hop_6",
+     "act_whale_hop_7"
+    ],
+    "idle": [
+     "act_whale_idle_0",
+     "act_whale_idle_1",
+     "act_whale_idle_2",
+     "act_whale_idle_3",
+     "act_whale_idle_4",
+     "act_whale_idle_5",
+     "act_whale_idle_6",
+     "act_whale_idle_7"
+    ],
+    "nod": [
+     "act_whale_nod_0",
+     "act_whale_nod_1",
+     "act_whale_nod_2",
+     "act_whale_nod_3",
+     "act_whale_nod_4",
+     "act_whale_nod_5"
+    ],
+    "point": [
+     "act_whale_point_0",
+     "act_whale_point_1",
+     "act_whale_point_2",
+     "act_whale_point_3",
+     "act_whale_point_4",
+     "act_whale_point_5"
+    ],
+    "sad": [
+     "act_whale_sad_0",
+     "act_whale_sad_1",
+     "act_whale_sad_2",
+     "act_whale_sad_3",
+     "act_whale_sad_4",
+     "act_whale_sad_5"
+    ],
+    "shake": [
+     "act_whale_shake_0",
+     "act_whale_shake_1",
+     "act_whale_shake_2",
+     "act_whale_shake_3",
+     "act_whale_shake_4",
+     "act_whale_shake_5",
+     "act_whale_shake_6",
+     "act_whale_shake_7"
+    ],
+    "shiver": [
+     "act_whale_shiver_0",
+     "act_whale_shiver_1",
+     "act_whale_shiver_2",
+     "act_whale_shiver_3"
+    ],
+    "spin": [
+     "act_whale_spin_0",
+     "act_whale_spin_1",
+     "act_whale_spin_2",
+     "act_whale_spin_3",
+     "act_whale_spin_4",
+     "act_whale_spin_5",
+     "act_whale_spin_6",
+     "act_whale_spin_7"
+    ],
+    "surprise": [
+     "act_whale_surprise_0",
+     "act_whale_surprise_1",
+     "act_whale_surprise_2",
+     "act_whale_surprise_3",
+     "act_whale_surprise_4",
+     "act_whale_surprise_5"
+    ],
+    "sway": [
+     "act_whale_sway_0",
+     "act_whale_sway_1",
+     "act_whale_sway_2",
+     "act_whale_sway_3",
+     "act_whale_sway_4",
+     "act_whale_sway_5",
+     "act_whale_sway_6",
+     "act_whale_sway_7"
+    ],
+    "wave": [
+     "act_whale_wave_0",
+     "act_whale_wave_1",
+     "act_whale_wave_2",
+     "act_whale_wave_3",
+     "act_whale_wave_4",
+     "act_whale_wave_5",
+     "act_whale_wave_6",
+     "act_whale_wave_7"
+    ]
+   }
+  },
   "q版/gpt.png": {
    "cell": [
     729,

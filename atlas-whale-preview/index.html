@@ -33,8 +33,8 @@
 <header><h1>本鲸：atlas 总图集母图 → 像素版拼接（与新版同步对照）</h1></header>
 <div class="note">
   <b>来源：</b>母图 <code>人物/atlas.png</code>（2048×3647，老像素帧总图集，blob <code>78c4907…</code>）。
-  图幅和格子与新版完全一致（3244×7236、392×590、8×12、92 帧 / 13 动作逐帧对应），
-  但每帧像素保持母图原生尺寸【不缩放、不平滑】，以新版同帧矩形的中心/底边为锚放置——只是名字叫像素版。
+  像素版位于 <code>人物/q版/whale_px.png</code>，已登记进 <code>人物/index.json</code>；图幅与格子同新版（3244×7236、392×590），
+  每帧为母图像素块【最近邻等比放大装入新版同帧矩形】，不平滑不混色、宽高比不变形，92 帧 / 13 动作真实姿势全保留。
 </div>
 <div class="note y">
   <b>上一次的 tachie 单图拼接（<code>e7db36a</code>）已撤回</b>——那张母图只有一个站姿、没有手势帧；本页右侧为纠正后的 atlas 母图拼接版。原新版 <code>whale.png</code> 未改动。
@@ -55,7 +55,7 @@
   </figure>
   <figure>
     <div class="framebox" id="boxB"><canvas id="cvB" width="392" height="590"></canvas></div>
-    <figcaption>atlas 母图像素版 whale-pixel-sheet.png（新拼）</figcaption>
+    <figcaption>像素版 q版/whale_px.png（atlas母图拼接）</figcaption>
   </figure>
 </div>
 <div class="status" id="status">加载中…</div>
@@ -66,7 +66,7 @@ const ctxA = cvA.getContext('2d'), ctxB = cvB.getContext('2d');
 ctxB.imageSmoothingEnabled = false;
 const imgA = new Image(), imgB = new Image();
 imgA.src = '/' + encodeURI('人物/q版/whale.png');
-imgB.src = '/atlas-whale-preview/whale-pixel-sheet.png';
+imgB.src = '/' + encodeURI('人物/q版/whale_px.png');
 
 let layA = null, layB = null, seq = [], idx = 0, playing = true, timer = null;
 const FPS_MS = 125; // 8 FPS, 同步
@@ -97,11 +97,10 @@ function setAction(a) {
 }
 Promise.all([
   fetch('/' + encodeURI('人物/index.json')).then(r => r.json()),
-  fetch('/atlas-whale-preview/whale-pixel-sheet.index.json').then(r => r.json()),
   new Promise(r => imgA.onload = r), new Promise(r => imgB.onload = r),
-]).then(([index, meta]) => {
+]).then(([index]) => {
   layA = index.sheets['q版/whale.png'];
-  layB = meta;
+  layB = index.sheets['q版/whale_px.png'];
   const bar = document.getElementById('actions');
   for (const a of Object.keys(layA.actions)) {
     const b = document.createElement('button');
@@ -110,7 +109,7 @@ Promise.all([
     bar.appendChild(b);
   }
   document.getElementById('status').textContent =
-    `两图同图幅: cell ${layA.cell.join('×')} ${layA.cols}×${layA.rows} · ${layA.frames.length} 帧同步播放 (右像素版每帧为母图原生像素)`;
+    `两图同图幅同格子: cell ${layA.cell.join('×')} ${layA.cols}×${layA.rows} · ${layA.frames.length} 帧同步播放 (右为q版/whale_px.png像素版)`;
   setAction('idle'); restart();
 }).catch(e => { document.getElementById('status').textContent = '加载失败: ' + e; });
 
