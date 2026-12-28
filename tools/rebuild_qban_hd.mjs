@@ -5,6 +5,8 @@
 // cell/pad/margin 与每帧 sheet 矩形，帧名、行列、atlas 矩形、actions 保持不变。
 // 五表共 386 格必须全部存在于补丁图集，缺帧直接报错（不许静默用旧图兜底或漏帧）。
 // doubao 不在补丁内，保持原样；Grok / 笨鱼是独立静态图，不动。
+// whale 例外：q版 whale.png 已回像素版（初始项目原图拼接，见 人物动作替换.md「本鲸版本写死」节）。
+// 本工具生成的 q版/whale.png 为 HD 版，跑完后必须用总图集原图重新拼接像素版覆盖，不得直接提交工具的 whale 输出。
 // split_cast.py 重跑会把五表覆盖回旧图集裁图并重建整个 index，慎跑。
 // 用法：node tools/rebuild_qban_hd.mjs
 import fs from 'node:fs';

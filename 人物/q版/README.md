@@ -2,21 +2,21 @@
 
 本文件夹存放现行 Q 版图集 PNG。**图集本身的规则、清单、动作帧表、重构流程都以本文件为准**；帧名/行列/动作映射的机器真值是上一级 `../index.json`，模板侧程序化动作（`act` 派生、背走、飘发等 API）见仓库根 `人物动作替换.md` 与 `通用模板/README.md`。
 
-## 本鲸版本写死：老版和新版必须用一个（以新版原图为准，2026-12-28）
+## 本鲸版本写死：老版就是像素版（命名「像素版」）
 
-- **全仓本鲸只认一个版本：新版**——补丁 `通用模板/engine/hd-characters/characters-hd.webp` 的本鲸全量帧（92 格、13 个动作）。没有「老版现行」这一说。
-- `人物/q版/whale.png` 是新版原图在 Q 版图集里的存放形态：只能由 `tools/rebuild_qban_hd.mjs` 从补丁原图**原生分辨率**重构（不缩进旧格、不降采样；现行规格 3244×7236、cell 392×590、pad/margin 12）。模板 `engine/hd.ts` 直读同一批补丁帧，两处同源、不得分家。
-- **禁止**：把老版小图集（git `d9f8000` 的 `whale.png`，820×1348、cell 100×110）恢复回 `人物/q版/` 当现行素材；用 `人物/whale_本鲸/立绘/` 的 17 张姿势单图拼成动画表替代 92 帧；只改 q 版或只改补丁其中一处。
-- 老版只留在 git 历史里作考古对照，不要回填进任何现行文件。
-- 补丁本鲸帧变更时的流程：重跑 `tools/rebuild_qban_hd.mjs` → PNG 无损重编码并逐文件核对像素哈希 → `node tools/check_asset_hashes.mjs --write` → 跑测试（`npm test`）。
-- 核验记录（2026-12-28）：按上述流程重跑重构，五表像素哈希与重构前完全一致、`人物/index.json` 无变化、清单 `ASSET_HASH_OK`——现行 `q版/whale.png` 已是新版原图重构形态，无需换血。
-- 本节与仓库根 `人物动作替换.md` 同名一节同步留存，修改须两处同改。
+- **命名写死：老版 = 像素版。** Q 版图集里的本鲸只认像素版一版（92 帧、13 个动作）；「老版现行 + 新版 HD 重构并行」的说法作废，禁止用 HD 补丁帧重构覆盖 `人物/q版/whale.png`。
+- 像素版原图 = 初始项目（基线分支 `arena/2df170f0-latest-aiyunying`）总图集 `人物/atlas.png` 里的本鲸帧原生像素。`人物/q版/whale.png` 只能由这些原图按原生尺寸重新拼接（现行规格 820×1348、cell 100×110、pad/margin 2）：不缩放、不放大、不用平滑（禁止把像素帧放大模糊）。
+- **禁止**：用 `tools/rebuild_qban_hd.mjs` 生成的 HD 版 whale.png 直接落盘提交（该工具同时重构五表，whale 输出须被像素拼接覆盖，见重构流程）；用 `人物/whale_本鲸/立绘/` 的 17 张姿势单图拼成动画表替代 92 帧；对像素帧做任何缩放重采样。
+- 通道现状：模板 `engine/hd.ts` 直读补丁 HD 帧是另一通道，与 q版像素版不同源并存；禁止把补丁帧回灌覆盖 q版 whale.png，两者不要混写帧源。
+- 像素版拼接流程：按 `人物/index.json` whale 条目的 atlas 矩形从 `人物/atlas.png` 裁原图 → 按 sheet 矩形原生拼接 → 核对整图像素哈希 → `node tools/check_asset_hashes.mjs --write` → `npm test`。
+- 核验记录（2026-12-28 修订）：按初始项目原图拼接的 `whale.png` 与基线分支 `人物/q版/whale.png` 逐像素一致（RGBA SHA256 前 16 位 `b65af47ff677a306`），92 帧零缩放；`人物/index.json` whale 条目为像素规格（cell 100×110、pad/margin 2）。此前「以新版为准」的表述是误读，已撤销。
+- 本节与仓库根 `人物动作替换.md` 同名一节同步留存，修改须两处同改（`人物/q版/README.md` 为 Q 版目录现行入口）。
 
 ## 图集清单
 
 | 文件 | 角色 | 尺寸 | cell | 格网 | pad/margin | 帧数 | 动作数 | 来源 |
 |---|---|---|---|---|---|---|---|---|
-| `whale.png` | 本鲸 | 3244×7236 | 392×590 | 8×12 | 12/12 | 92 | 13 | 补丁原图原生重构 |
+| `whale.png` | 本鲸（像素版） | 820×1348 | 100×110 | 8×12 | 2/2 | 92 | 13 | 初始项目总图集原图原生拼接 |
 | `本鲸扮小克.png` | 本鲸扮小克 | 3348×7272 | 405×593 | 8×12 | 12/12 | 92 | 13 | 补丁原图原生重构（仅图集/文件名层用此名，设定文档不改名） |
 | `claude.png` | 小克 | 3420×4917 | 414×533 | 8×9 | 12/12 | 70 | 10 | 补丁原图原生重构 |
 | `gemini.png` | 哈吉米 | 3992×4121 | 386×575 | 10×7 | 12/12 | 68 | 9 | 补丁原图原生重构 |
@@ -26,13 +26,13 @@
 | `笨鱼.png` | 笨鱼 | 1024×1024 | — | 静态单图 | — | 1 | 0 | Canvas 矢量导出，见 `笨鱼_来源.md` |
 | `笨鱼_px.png` | 笨鱼（像素小图） | 60×46 | — | 静态单图 | — | 1 | 0 | 同上来源页追溯 |
 
-五张 HD 表共 386 格，全部来自补丁图集原生帧。
+四张 HD 表（本鲸扮小克/小克/哈吉米/龙娘）共 294 格来自补丁原生帧；`whale.png` 92 格为像素版原图原生拼接。
 
 ## 动作帧表（与 `../index.json` 的 `actions` 字段一致）
 
 帧数是该动作在图集中的格数；动作名即模板 `.act('名字', T)` 里写的名字。
 
-- **本鲸 `whale` / 本鲸扮小克（同结构，92 帧）**：`bow` 8 · `eat` 8 · `hop` 8 · `idle` 8 · `nod` 6 · `point` 6 · `sad` 6 · `shake` 8 · `shiver` 4 · `spin` 8 · `surprise` 6 · `sway` 8 · `wave` 8
+- **本鲸 `whale`（像素版，92 帧）/ 本鲸扮小克（HD，92 帧，同动作结构）**：`bow` 8 · `eat` 8 · `hop` 8 · `idle` 8 · `nod` 6 · `point` 6 · `sad` 6 · `shake` 8 · `shiver` 4 · `spin` 8 · `surprise` 6 · `sway` 8 · `wave` 8
 - **小克 `claude`（70 帧）**：`curtsy` 8 · `hop` 8 · `idle` 8 · `lookaround` 8 · `nod` 6 · `petri` 6 · `read` 6 · `sad` 6 · `shake` 8 · `tilt` 6
 - **哈吉米 `gemini`（68 帧）**：`choose` 10 · `hop` 8 · `idle` 8 · `lookaround` 8 · `nod` 6 · `spin` 8 · `surprise` 6 · `sway` 8 · `tilt` 6
 - **龙娘 `gpt`（64 帧）**：`bow` 8 · `cast` 8 · `float` 8 · `hover` 8 · `nod` 6 · `rage` 6 · `shake` 8 · `surprise` 6 · `tilt` 6
@@ -48,31 +48,33 @@
 
 ## 重构与维护流程
 
-补丁帧有变更时，严格按顺序执行（本鲸规则同此，用户 2026-12-28 定）：
+图集帧有变更时，严格按顺序执行（whale 走像素版拼接，其余四张 HD 表走补丁重构）：
 
-1. `node tools/rebuild_qban_hd.mjs`——从补丁原图原生分辨率重构五表；每帧用引擎同款 unit 经 `drawFrame` 烘焙，不缩进旧格、不降采样；版面按脚底锚点极值放大成等格网格（同列帧脚底对齐）；同步更新 `../index.json` 的 cell/pad/margin 与每帧 sheet 矩形，帧名、行列、atlas 矩形、actions 保持不变；386 格缺任何一帧直接报错，不许静默用旧图兜底或漏帧。`doubao.png`、`grok.png`、`笨鱼*` 不动。
-2. PNG 无损重编码（PIL `compress_level=9`、`optimize=True`），逐文件 SHA256 核对像素无变化后才写回；尺寸与像素不变。
-3. `node tools/check_asset_hashes.mjs --write` 更新仓库根 `assets.manifest.json`，再不带参数复查，须输出 `ASSET_HASH_OK`。
-4. `npm test` 全绿再提交。
+1. `node tools/rebuild_qban_hd.mjs`——从补丁原图原生分辨率重构四张 HD 表（本鲸扮小克/小克/哈吉米/龙娘，共 294 格）；每帧用引擎同款 unit 经 `drawFrame` 烘焙，不缩进旧格、不降采样；版面按脚底锚点极值放大成等格网格（同列帧脚底对齐）；同步更新 `../index.json` 的 cell/pad/margin 与每帧 sheet 矩形，帧名、行列、atlas 矩形、actions 保持不变；缺任何一帧直接报错，不许静默用旧图兜底或漏帧。注意：工具同时输出 HD 版 `whale.png`，**不得提交该输出**，第 2 步覆盖为像素版。`doubao.png`、`grok.png`、`笨鱼*` 不动。
+2. whale 像素版拼接——按 `../index.json` whale 条目的 atlas 矩形从 `../atlas.png`（初始项目原图）裁 92 帧，按 sheet 矩形原生尺寸拼接成 `whale.png`（820×1348、cell 100×110），覆盖第 1 步的 HD 输出；整图像素哈希须与规则节核验记录一致（`b65af47ff677a306…`），禁止缩放或平滑放大。
+3. PNG 无损重编码（PIL `compress_level=9`、`optimize=True`），逐文件 SHA256 核对像素无变化后才写回；尺寸与像素不变。
+4. `node tools/check_asset_hashes.mjs --write` 更新仓库根 `assets.manifest.json`，再不带参数复查，须输出 `ASSET_HASH_OK`。
+5. `npm test` 全绿再提交。
 
 禁区：
 
 - **不得把帧缩进旧格或降采样**——原生分辨率是硬规则。
+- **工具生成的 HD 版 `whale.png` 不得直接提交**——必须被第 2 步像素版拼接覆盖，覆盖后核对像素哈希再走清单流程。
 - `tools/split_cast.py` 重跑会把五表覆盖回旧图集裁图并重建整个 index（工具头注释已警告），非明确目的不要跑；跑前先从 git 恢复 act 版 index 并备份。
 - 帧表处理保持「每帧文件直接喂构建器、单次降采样」流水线；flicker strip + translate 修复不得回退。
 - 不要手改生成文件（如派生的 `cast_actions.json`/`atlasData.ts`）；改帧名或动作映射须同步 `../index.json` 与模板派生动作表。
 
 ## 与模板的关系
 
-- 模板引擎 `engine/hd.ts` 直读补丁 `characters-hd.webp`（五人 460 帧）以高清整幅显示；本目录五表是同一批帧的 Q 版图集存放形态，供旧图集路径、`wear` 服饰叠层与 `transition` 转场使用。两处同源，改一处必须同步另一处。
-- 背走的 `back` 姿势在补丁内走 pose 通道，不在本目录五表的动画帧中。
+- 模板引擎 `engine/hd.ts` 直读补丁 `characters-hd.webp`（五人 460 帧）以高清整幅显示；本目录四张 HD 表是同一批帧的 Q 版图集存放形态，供旧图集路径、`wear` 服饰叠层与 `transition` 转场使用，改补丁帧须同步重构四表。例外：`whale.png` 为像素版（初始项目原图拼接），与补丁 HD 帧不同源，禁止用补丁重构覆盖它。
+- 背走的 `back` 姿势在补丁内走 pose 通道，不在本目录动画帧表中。
 
 ## 本文件夹文件索引
 
 | 文件 | 说明 |
 |---|---|
 | `README.md` | 本文件：版本规则、图集清单、动作帧表、重构流程 |
-| `whale.png` | 本鲸图集（补丁原生重构，92 帧） |
+| `whale.png` | 本鲸像素版图集（初始项目原图原生拼接，92 帧） |
 | `本鲸扮小克.png` | 本鲸扮小克图集（补丁原生重构，92 帧） |
 | `claude.png` | 小克图集（补丁原生重构，70 帧） |
 | `gemini.png` | 哈吉米图集（补丁原生重构，68 帧） |
