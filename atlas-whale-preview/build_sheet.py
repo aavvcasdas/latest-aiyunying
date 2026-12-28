@@ -4,9 +4,9 @@
 母图: 人物/atlas.png (2048x3647, blob 78c4907, 老像素帧总图集)
 输出: 人物/q版/whale_px.png (像素版, 与新版 whale.png 同图幅 3244x7236、
       cell 392x590、cols 8、rows 12、pad/margin 12, 92 帧 / 13 动作逐帧对应)
-方法: 每帧按 index 中新版同帧的 atlas 矩形从母图裁像素块, 以【最近邻】等比
-      放大装入新版同帧 sheet 矩形 (contain: 宽高比不变形, 水平居中于该矩形、
-      底边对齐该矩形底边)。放大只用最近邻, 不平滑、不混色, 像素边保持硬朗。
+方法: 每帧按 index 中新版同帧的 atlas 矩形从母图裁像素块, 以【最近邻】缩放
+      装满新版同帧 sheet 矩形 (宽、高分别缩放至矩形尺寸), 每帧大小与新版逐帧
+      完全一致。放大只用最近邻, 不平滑、不混色, 像素边保持硬朗。
 登记: 本图集已登记进 人物/index.json 的 q版/whale_px.png 条目
       (sheet 矩形为实际放置矩形, atlas 矩形与 actions 与新版相同)。
       本脚本只生成 PNG 与留痕 JSON, 不改 index。
@@ -46,11 +46,9 @@ def main() -> None:
         if aw <= 0 or ah <= 0 or ax < 0 or ay < 0 or ax + aw > atlas.width or ay + ah > atlas.height:
             raise SystemExit(f"帧 {f['name']} 的 atlas 矩形越界母图: {[ax, ay, aw, ah]}")
         tx, ty, tw, th = f["sheet"]
-        scale = min(tw / aw, th / ah)  # 等比 contain, 不变形
-        pw, ph = max(1, round(aw * scale)), max(1, round(ah * scale))
+        pw, ph = tw, th  # 装满新版同帧矩形, 大小与新版逐帧一致
         crop = atlas.crop((ax, ay, ax + aw, ay + ah)).resize((pw, ph), Image.NEAREST)
-        x = tx + (tw - pw) // 2
-        y = ty + th - ph  # 底边对齐新版同帧矩形底边
+        x, y = tx, ty
         cell_x = margin + f["col"] * (cell[0] + pad)
         cell_y = margin + f["row"] * (cell[1] + pad)
         assert cell_x <= x and x + pw <= cell_x + cell[0] and cell_y <= y and y + ph <= cell_y + cell[1], \
@@ -58,7 +56,7 @@ def main() -> None:
         sheet.alpha_composite(crop, (x, y))
         meta_frames.append({"name": f["name"], "row": f["row"], "col": f["col"],
                             "sheet": [tx, ty, tw, th], "placed": [x, y, pw, ph],
-                            "atlas": [ax, ay, aw, ah], "scale": round(scale, 4)})
+                            "atlas": [ax, ay, aw, ah], "scaleX": round(tw / aw, 4), "scaleY": round(th / ah, 4)})
 
     sheet.save(OUT, optimize=True)
     rgba_sha = hashlib.sha256(sheet.tobytes()).hexdigest()
@@ -69,7 +67,7 @@ def main() -> None:
         "cell": cell, "cols": cols, "rows": rows, "pad": pad, "margin": margin,
         "size": [sheet_w, sheet_h], "frames": meta_frames,
         "rgbaSha256": rgba_sha,
-        "note": "母图像素块最近邻等比放大装入新版同帧矩形 (contain, 底边对齐); 已登记 index q版/whale_px.png",
+        "note": "母图像素块最近邻缩放装满新版同帧矩形 (帧尺寸与新版逐帧一致); 已登记 index q版/whale_px.png",
     }
     with open(OUT_META, "w", encoding="utf-8") as fh:
         json.dump(meta, fh, ensure_ascii=False, indent=1)
