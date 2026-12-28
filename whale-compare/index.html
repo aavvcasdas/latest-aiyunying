@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>新老本鲸对比 · whale.png vs oldwhale.png</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #0d1320; color: #e5e9f2; }
+  header { padding: 18px 24px 6px; }
+  h1 { margin: 0 0 6px; font-size: 22px; }
+  .sub { color: #93a4c4; font-size: 13px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 12px 24px; }
+  .bar button { background: #1b2740; color: #dbe4f5; border: 1px solid #31456e; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  .bar button.on { background: #2563eb; border-color: #2563eb; color: #fff; }
+  .bar button:hover { filter: brightness(1.25); }
+  .stage { display: flex; gap: 20px; justify-content: center; padding: 6px 24px 28px; flex-wrap: wrap; }
+  .panel { text-align: center; }
+  .panel .tag { font-weight: 700; font-size: 16px; margin-bottom: 2px; }
+  .panel .spec { color: #93a4c4; font-size: 12px; margin-bottom: 8px; }
+  .frame-wrap { background: radial-gradient(ellipse at 50% 78%, #2a3a5c 0%, #131c30 62%); border: 1px solid #31456e; border-radius: 14px; padding: 10px; }
+  canvas { display: block; height: 540px; width: auto; }
+  canvas.old { image-rendering: pixelated; }
+  .ctl { display: flex; gap: 8px; align-items: center; padding: 0 24px 26px; justify-content: center; color: #c6d3ea; font-size: 13px; }
+  .ctl button { background: #1b2740; color: #dbe4f5; border: 1px solid #31456e; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+  #status { min-width: 220px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>新老本鲸动作同步对比</h1>
+  <div class="sub">左：新版 <code>whale.png</code>（HD，默认） · 右：老版 <code>oldwhale.png</code>（像素母图原生拼接，最近邻渲染保持清晰）· 两侧同一帧号同步播放</div>
+</header>
+<div class="bar" id="actions"></div>
+<div class="stage">
+  <div class="panel">
+    <div class="tag">新版 whale.png（默认）</div>
+    <div class="spec" id="specNew"></div>
+    <div class="frame-wrap"><canvas id="cvNew"></canvas></div>
+  </div>
+  <div class="panel">
+    <div class="tag">老版 oldwhale.png（像素版）</div>
+    <div class="spec" id="specOld"></div>
+    <div class="frame-wrap"><canvas id="cvOld" class="old"></canvas></div>
+  </div>
+</div>
+<div class="ctl">
+  <button id="playBtn">暂停</button>
+  <button id="prevBtn">上一帧</button>
+  <button id="nextBtn">下一帧</button>
+  <span id="status">加载中…</span>
+</div>
+<script>
+const enc = (p) => p.split('/').map(encodeURIComponent).join('/');
+const loadImg = (p) => new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = enc(p); });
+
+let idx, imgNew, imgOld, action = 'idle', frameIdx = 0, playing = true, lastTs = 0, acc = 0;
+const FPS = 8;
+const cvNew = document.getElementById('cvNew'), cvOld = document.getElementById('cvOld');
+const statusEl = document.getElementById('status');
+
+function framesOf(key, act) {
+  const sh = idx.sheets[key];
+  const names = sh.actions[act];
+  const byName = new Map(sh.frames.map(f => [f.name, f]));
+  return { sh, list: names.map(n => byName.get(n)) };
+}
+
+function drawPanel(cv, img, key, act, fi, smooth) {
+  const { sh, list } = framesOf(key, act);
+  const fr = list[fi % list.length];
+  const [cw, ch] = sh.cell;
+  cv.width = cw; cv.height = ch;
+  const ctx = cv.getContext('2d');
+  ctx.imageSmoothingEnabled = smooth;
+  const cx = sh.margin + fr.col * (cw + sh.pad);
+  const cy = sh.margin + fr.row * (ch + sh.pad);
+  ctx.clearRect(0, 0, cw, ch);
+  ctx.drawImage(img, cx, cy, cw, ch, 0, 0, cw, ch);
+  return fr;
+}
+
+function render() {
+  const { list } = framesOf('q版/whale.png', action);
+  const fi = ((frameIdx % list.length) + list.length) % list.length;
+  const fr = drawPanel(cvNew, imgNew, 'q版/whale.png', action, fi, true);
+  drawPanel(cvOld, imgOld, 'q版/oldwhale.png', action, fi, false);
+  statusEl.textContent = `${action} · 第 ${fi + 1}/${list.length} 帧 · ${fr.name}`;
+}
+
+function loop(ts) {
+  if (playing) {
+    const dt = Math.min(0.1, (ts - lastTs) / 1000 || 0);
+    acc += dt * FPS;
+    while (acc >= 1) { acc -= 1; frameIdx++; }
+    render();
+  }
+  lastTs = ts;
+  requestAnimationFrame(loop);
+}
+
+(async () => {
+  idx = await (await fetch(enc('/人物/index.json'))).json();
+  [imgNew, imgOld] = await Promise.all([
+    loadImg('/人物/q版/whale.png'),
+    loadImg('/人物/q版/oldwhale.png'),
+  ]);
+  const nw = idx.sheets['q版/whale.png'], ow = idx.sheets['q版/oldwhale.png'];
+  document.getElementById('specNew').textContent = `${imgNew.width}×${imgNew.height} · cell ${nw.cell.join('×')} · 92 帧`;
+  document.getElementById('specOld').textContent = `${imgOld.width}×${imgOld.height} · cell ${ow.cell.join('×')} · 92 帧（母图原生拼接）`;
+
+  const bar = document.getElementById('actions');
+  for (const act of Object.keys(nw.actions)) {
+    const b = document.createElement('button');
+    b.textContent = act;
+    if (act === action) b.classList.add('on');
+    b.onclick = () => {
+      action = act; frameIdx = 0; acc = 0;
+      bar.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+      render();
+    };
+    bar.appendChild(b);
+  }
+  document.getElementById('playBtn').onclick = (e) => { playing = !playing; e.target.textContent = playing ? '暂停' : '播放'; if (playing) acc = 0; };
+  document.getElementById('nextBtn').onclick = () => { playing = false; document.getElementById('playBtn').textContent = '播放'; frameIdx++; render(); };
+  document.getElementById('prevBtn').onclick = () => { playing = false; document.getElementById('playBtn').textContent = '播放'; frameIdx--; render(); };
+
+  render();
+  requestAnimationFrame(loop);
+})().catch(e => { statusEl.textContent = '加载失败：' + (e?.message ?? e); });
+</script>
+</body>
+</html>
