@@ -13,7 +13,7 @@
 | `通用模板/engine/assets/` | `cast_atlas.png/.json`（旧像素总图集，本鲸等六位在册角色）、`cast_actions.json`（派生动作表）、`tachie/` 立绘与锚点、字体 |
 | `通用模板/cli/` | 出片/开新/对齐/混音命令行 |
 | `通用模板/cast/` | 图集与动作烘焙管线（`bake_atlas.mjs`、`source/bake_actions.mjs`、`source/*.js` 像素与动作数据） |
-| `通用模板/样板/` | 示例工程：`all_actions`（全部人物全部动作）、`whale_clarity`、`windwalk`、`backwalk`、`tachie`、`rigid`、`day`、`mv` |
+| `通用模板/样板/` | 示例工程：`all_actions`（全部人物全部动作）、`windwalk`、`backwalk`、`mv`（口播 `day`、角色骨架 `rigid`、长大 `tachie`、本鲸清晰度 `whale_clarity` 已按要求从包内删除，原项目保留） |
 | `通用模板/tests/`、`actions_preview/`、`preview/`、`来源/` | 测试、动作预览台、预览台、引擎来源补丁 |
 | `人物/q版/` | Q版全量图集：whale、gpt、claude、gemini、doubao、`本鲸扮小克`、grok、笨鱼（含 `_px` 与来源说明） |
 | `人物/index.json`、`atlas.png`、`角色索引.json`、`README.md`、`高清素材包说明.md` | Q版帧索引（sheet/atlas 矩形与 actions）、像素母图、角色名册 |
