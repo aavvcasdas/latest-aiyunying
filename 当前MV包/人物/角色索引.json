@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "purpose": "角色候选与现有资源索引；不是每支片的固定演员表，也不是运行时图集白名单。",
+  "characters": [
+    {
+      "id": "whale",
+      "name": "本鲸",
+      "persona": "设定/人物/本鲸.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/whale.png",
+          "kind": "action-sheet"
+        }
+      ],
+      "forms": [
+        {
+          "id": "bigfish",
+          "name": "本鲸扮小克",
+          "persona": "设定/人物/大肥鱼.md",
+          "resourceType": "atlas",
+          "assets": [
+            {
+              "path": "人物/q版/本鲸扮小克.png",
+              "kind": "action-sheet"
+            }
+          ],
+          "note": "本鲸伪装成小克的形态，仅在需要扮演小克时登场；动作与本鲸相同 13 个+行走，尾巴为根部橘色渐变到深藏青分叉鲸鳍。Q 版表见人物/q版/本鲸扮小克.png（归入本鲸名下）。"
+        }
+      ]
+    },
+    {
+      "id": "benyu",
+      "name": "笨鱼",
+      "persona": "设定/人物/笨鱼.md",
+      "resourceType": "procedural-canvas",
+      "assets": [
+        {
+          "path": "人物/代码/笨鱼/benyu.ts",
+          "kind": "editable-canvas-source"
+        },
+        {
+          "path": "人物/q版/笨鱼.png",
+          "kind": "static-image"
+        },
+        {
+          "path": "人物/q版/笨鱼_px.png",
+          "kind": "static-pixel-image"
+        }
+      ],
+      "aliases": [
+        "笨鱼",
+        "benyu"
+      ],
+      "provenance": "人物/q版/笨鱼_来源.md",
+      "note": "代码构成的 Canvas 矢量角色，可持续修改绘制轮廓、形象与动作；PNG/像素版只是某次导出，不是能力上限。原代码已有摆尾、眨眼、8种表情、朝向、旋转、碗的显隐/倾斜/饭量/发光等参数；新动作与更细口型可按作品扩展代码，不需要 AI 生图。不是本鲸换色/透明替身；已有参数与本次新增实现必须区分，不声称已有完整分肢骨架或自动音素对齐。",
+      "sourceGuide": "人物/代码/笨鱼/README.md",
+      "capabilities": {
+        "existingParameters": [
+          "x",
+          "y",
+          "s",
+          "rot",
+          "flip",
+          "mood",
+          "tail",
+          "bowl",
+          "bowlFill",
+          "bowlRot",
+          "bowlGlow",
+          "blink",
+          "tint",
+          "tintBelly",
+          "alpha",
+          "silhouette"
+        ],
+        "existingMoods": [
+          "neutral",
+          "sad",
+          "smile",
+          "shock",
+          "grit",
+          "sleep",
+          "cry",
+          "flat"
+        ],
+        "editableGeometry": true,
+        "editableAnimation": true,
+        "aiImageGeneration": false
+      }
+    },
+    {
+      "id": "gpt",
+      "name": "龙娘",
+      "persona": "设定/人物/龙娘.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/gpt.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "小克",
+      "persona": "设定/人物/小克.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/claude.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "哈吉米",
+      "persona": "设定/人物/哈吉米.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/gemini.png",
+          "kind": "action-sheet"
+        }
+      ],
+      "aliases": [
+        "哈吉米",
+        "Gemini",
+        "猫娘",
+        "猫",
+        "基米",
+        "哈基米"
+      ]
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "persona": "设定/人物/豆包.md",
+      "resourceType": "atlas",
+      "assets": [
+        {
+          "path": "人物/q版/doubao.png",
+          "kind": "action-sheet"
+        }
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "persona": "设定/人物/Grok.md",
+      "resourceType": "standalone-image",
+      "assets": [
+        {
+          "path": "人物/q版/grok.png",
+          "kind": "static-image"
+        }
+      ],
+      "note": "独立静态透明图，不等于已接入动作图集。"
+    },
+    {
+      "id": "user",
+      "name": "老大",
+      "persona": "设定/人物/老大.md",
+      "resourceType": "no-image",
+      "assets": [],
+      "note": "原创用户角色，无图不伪造真实用户形象；可按作品决定画外表达或说明素材缺口。"
+    }
+  ]
+}

@@ -1,0 +1,10492 @@
+{
+ "source": {
+  "png": "atlas.png",
+  "w": 2048,
+  "h": 3647,
+  "frames": 574
+ },
+ "sheets": {
+  "q版/whale.png": {
+   "cell": [
+    392,
+    590
+   ],
+   "cols": 8,
+   "rows": 12,
+   "pad": 12,
+   "margin": 12,
+   "frames": [
+    {
+     "name": "act_whale_bow_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      46,
+      107,
+      318,
+      487
+     ],
+     "atlas": [
+      1072,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      447,
+      121,
+      324,
+      473
+     ],
+     "atlas": [
+      1158,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      829,
+      120,
+      354,
+      474
+     ],
+     "atlas": [
+      1244,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      1230,
+      136,
+      361,
+      458
+     ],
+     "atlas": [
+      1330,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      1633,
+      141,
+      363,
+      454
+     ],
+     "atlas": [
+      532,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      2038,
+      136,
+      361,
+      458
+     ],
+     "atlas": [
+      618,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      2445,
+      120,
+      354,
+      474
+     ],
+     "atlas": [
+      704,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_bow_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      2874,
+      107,
+      318,
+      487
+     ],
+     "atlas": [
+      790,
+      2148,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      45,
+      706,
+      320,
+      490
+     ],
+     "atlas": [
+      274,
+      2057,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      447,
+      693,
+      323,
+      503
+     ],
+     "atlas": [
+      360,
+      2057,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      849,
+      711,
+      329,
+      487
+     ],
+     "atlas": [
+      446,
+      2057,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      1258,
+      697,
+      318,
+      496
+     ],
+     "atlas": [
+      178,
+      2085,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      1660,
+      713,
+      323,
+      483
+     ],
+     "atlas": [
+      2,
+      2087,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      2063,
+      693,
+      323,
+      503
+     ],
+     "atlas": [
+      88,
+      2087,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      2465,
+      711,
+      329,
+      487
+     ],
+     "atlas": [
+      1606,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_eat_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      2873,
+      703,
+      320,
+      490
+     ],
+     "atlas": [
+      1692,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_hop_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      38,
+      1354,
+      334,
+      445
+     ],
+     "atlas": [
+      296,
+      1212,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      441,
+      1275,
+      344,
+      469
+     ],
+     "atlas": [
+      386,
+      1212,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      842,
+      1266,
+      349,
+      456
+     ],
+     "atlas": [
+      1898,
+      1246,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      1250,
+      1271,
+      341,
+      439
+     ],
+     "atlas": [
+      476,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      1648,
+      1279,
+      354,
+      444
+     ],
+     "atlas": [
+      566,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      2052,
+      1297,
+      352,
+      448
+     ],
+     "atlas": [
+      656,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      2460,
+      1368,
+      339,
+      430
+     ],
+     "atlas": [
+      746,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_hop_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      2876,
+      1301,
+      315,
+      497
+     ],
+     "atlas": [
+      836,
+      1282,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_whale_idle_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      46,
+      1913,
+      318,
+      487
+     ],
+     "atlas": [
+      1118,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      451,
+      1908,
+      317,
+      492
+     ],
+     "atlas": [
+      1204,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      855,
+      1907,
+      316,
+      494
+     ],
+     "atlas": [
+      1290,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      1259,
+      1908,
+      317,
+      492
+     ],
+     "atlas": [
+      1376,
+      2055,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      1662,
+      1913,
+      318,
+      487
+     ],
+     "atlas": [
+      556,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      2065,
+      1917,
+      320,
+      483
+     ],
+     "atlas": [
+      642,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_6",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      2469,
+      1919,
+      321,
+      481
+     ],
+     "atlas": [
+      728,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_idle_7",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      2873,
+      1917,
+      320,
+      483
+     ],
+     "atlas": [
+      814,
+      2056,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      46,
+      2515,
+      318,
+      487
+     ],
+     "atlas": [
+      1778,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      448,
+      2527,
+      323,
+      476
+     ],
+     "atlas": [
+      1864,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      849,
+      2541,
+      328,
+      461
+     ],
+     "atlas": [
+      1950,
+      2119,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      1257,
+      2522,
+      321,
+      480
+     ],
+     "atlas": [
+      1462,
+      2146,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      1658,
+      2536,
+      326,
+      466
+     ],
+     "atlas": [
+      900,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_nod_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      2066,
+      2515,
+      318,
+      487
+     ],
+     "atlas": [
+      986,
+      2147,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_0",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      2467,
+      2529,
+      324,
+      473
+     ],
+     "atlas": [
+      1520,
+      1962,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_1",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      2870,
+      2539,
+      328,
+      464
+     ],
+     "atlas": [
+      950,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      61,
+      3103,
+      314,
+      502
+     ],
+     "atlas": [
+      1046,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      459,
+      3112,
+      318,
+      492
+     ],
+     "atlas": [
+      1142,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      859,
+      3117,
+      319,
+      487
+     ],
+     "atlas": [
+      1238,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_point_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      1263,
+      3119,
+      320,
+      485
+     ],
+     "atlas": [
+      1334,
+      1963,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_0",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      1660,
+      3126,
+      322,
+      478
+     ],
+     "atlas": [
+      1430,
+      1963,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_1",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      2061,
+      3135,
+      322,
+      469
+     ],
+     "atlas": [
+      2,
+      1995,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_2",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      2464,
+      3142,
+      325,
+      463
+     ],
+     "atlas": [
+      90,
+      1995,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_3",
+     "row": 5,
+     "col": 7,
+     "sheet": [
+      2870,
+      3146,
+      327,
+      458
+     ],
+     "atlas": [
+      1616,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_4",
+     "row": 6,
+     "col": 0,
+     "sheet": [
+      37,
+      3746,
+      326,
+      460
+     ],
+     "atlas": [
+      1704,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_sad_5",
+     "row": 6,
+     "col": 1,
+     "sheet": [
+      443,
+      3748,
+      327,
+      458
+     ],
+     "atlas": [
+      1792,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_0",
+     "row": 6,
+     "col": 2,
+     "sheet": [
+      854,
+      3719,
+      318,
+      487
+     ],
+     "atlas": [
+      574,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_1",
+     "row": 6,
+     "col": 3,
+     "sheet": [
+      1272,
+      3694,
+      344,
+      517
+     ],
+     "atlas": [
+      666,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_2",
+     "row": 6,
+     "col": 4,
+     "sheet": [
+      1658,
+      3694,
+      344,
+      517
+     ],
+     "atlas": [
+      758,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_3",
+     "row": 6,
+     "col": 5,
+     "sheet": [
+      2080,
+      3695,
+      342,
+      516
+     ],
+     "atlas": [
+      850,
+      1964,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_4",
+     "row": 6,
+     "col": 6,
+     "sheet": [
+      2471,
+      3696,
+      339,
+      514
+     ],
+     "atlas": [
+      280,
+      1965,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_5",
+     "row": 6,
+     "col": 7,
+     "sheet": [
+      2887,
+      3697,
+      335,
+      511
+     ],
+     "atlas": [
+      372,
+      1965,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_6",
+     "row": 7,
+     "col": 0,
+     "sheet": [
+      55,
+      4300,
+      332,
+      509
+     ],
+     "atlas": [
+      464,
+      1965,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shake_7",
+     "row": 7,
+     "col": 1,
+     "sheet": [
+      462,
+      4301,
+      329,
+      507
+     ],
+     "atlas": [
+      182,
+      1993,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_0",
+     "row": 7,
+     "col": 2,
+     "sheet": [
+      832,
+      4305,
+      344,
+      504
+     ],
+     "atlas": [
+      1880,
+      2027,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_1",
+     "row": 7,
+     "col": 3,
+     "sheet": [
+      1247,
+      4313,
+      347,
+      497
+     ],
+     "atlas": [
+      1518,
+      2054,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_2",
+     "row": 7,
+     "col": 4,
+     "sheet": [
+      1642,
+      4306,
+      343,
+      503
+     ],
+     "atlas": [
+      942,
+      2055,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_shiver_3",
+     "row": 7,
+     "col": 5,
+     "sheet": [
+      2055,
+      4313,
+      346,
+      496
+     ],
+     "atlas": [
+      1030,
+      2055,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_0",
+     "row": 7,
+     "col": 6,
+     "sheet": [
+      2470,
+      4321,
+      318,
+      487
+     ],
+     "atlas": [
+      264,
+      2149,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_1",
+     "row": 7,
+     "col": 7,
+     "sheet": [
+      2917,
+      4321,
+      233,
+      487
+     ],
+     "atlas": [
+      348,
+      2149,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_2",
+     "row": 8,
+     "col": 0,
+     "sheet": [
+      28,
+      4932,
+      262,
+      478
+     ],
+     "atlas": [
+      432,
+      2149,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_3",
+     "row": 8,
+     "col": 1,
+     "sheet": [
+      477,
+      4910,
+      255,
+      500
+     ],
+     "atlas": [
+      174,
+      2177,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_4",
+     "row": 8,
+     "col": 2,
+     "sheet": [
+      843,
+      4910,
+      331,
+      500
+     ],
+     "atlas": [
+      2,
+      2179,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_5",
+     "row": 8,
+     "col": 3,
+     "sheet": [
+      1285,
+      4910,
+      255,
+      500
+     ],
+     "atlas": [
+      86,
+      2179,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_6",
+     "row": 8,
+     "col": 4,
+     "sheet": [
+      1644,
+      4932,
+      262,
+      478
+     ],
+     "atlas": [
+      1548,
+      2211,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_spin_7",
+     "row": 8,
+     "col": 5,
+     "sheet": [
+      2109,
+      4923,
+      233,
+      487
+     ],
+     "atlas": [
+      1632,
+      2211,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_whale_surprise_0",
+     "row": 8,
+     "col": 6,
+     "sheet": [
+      2464,
+      4956,
+      330,
+      454
+     ],
+     "atlas": [
+      1649,
+      1486,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_1",
+     "row": 8,
+     "col": 7,
+     "sheet": [
+      2880,
+      4828,
+      310,
+      539
+     ],
+     "atlas": [
+      1737,
+      1486,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_2",
+     "row": 9,
+     "col": 0,
+     "sheet": [
+      48,
+      5476,
+      318,
+      514
+     ],
+     "atlas": [
+      379,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_3",
+     "row": 9,
+     "col": 1,
+     "sheet": [
+      446,
+      5527,
+      328,
+      485
+     ],
+     "atlas": [
+      467,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_4",
+     "row": 9,
+     "col": 2,
+     "sheet": [
+      851,
+      5503,
+      320,
+      509
+     ],
+     "atlas": [
+      555,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_surprise_5",
+     "row": 9,
+     "col": 3,
+     "sheet": [
+      1261,
+      5508,
+      321,
+      505
+     ],
+     "atlas": [
+      643,
+      1490,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_whale_sway_0",
+     "row": 9,
+     "col": 4,
+     "sheet": [
+      1656,
+      5517,
+      343,
+      502
+     ],
+     "atlas": [
+      950,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_1",
+     "row": 9,
+     "col": 5,
+     "sheet": [
+      2069,
+      5502,
+      323,
+      501
+     ],
+     "atlas": [
+      1046,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_2",
+     "row": 9,
+     "col": 6,
+     "sheet": [
+      2467,
+      5530,
+      337,
+      487
+     ],
+     "atlas": [
+      1142,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_3",
+     "row": 9,
+     "col": 7,
+     "sheet": [
+      2870,
+      5549,
+      327,
+      464
+     ],
+     "atlas": [
+      1238,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_4",
+     "row": 10,
+     "col": 0,
+     "sheet": [
+      40,
+      6119,
+      343,
+      502
+     ],
+     "atlas": [
+      1334,
+      1870,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_5",
+     "row": 10,
+     "col": 1,
+     "sheet": [
+      453,
+      6104,
+      323,
+      501
+     ],
+     "atlas": [
+      286,
+      1872,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_6",
+     "row": 10,
+     "col": 2,
+     "sheet": [
+      851,
+      6132,
+      337,
+      487
+     ],
+     "atlas": [
+      382,
+      1872,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_sway_7",
+     "row": 10,
+     "col": 3,
+     "sheet": [
+      1254,
+      6151,
+      327,
+      464
+     ],
+     "atlas": [
+      478,
+      1872,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_0",
+     "row": 10,
+     "col": 4,
+     "sheet": [
+      1658,
+      6129,
+      325,
+      486
+     ],
+     "atlas": [
+      1430,
+      1870,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_1",
+     "row": 10,
+     "col": 5,
+     "sheet": [
+      2057,
+      6122,
+      335,
+      496
+     ],
+     "atlas": [
+      190,
+      1900,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_2",
+     "row": 10,
+     "col": 6,
+     "sheet": [
+      2442,
+      6129,
+      350,
+      486
+     ],
+     "atlas": [
+      2,
+      1902,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_3",
+     "row": 10,
+     "col": 7,
+     "sheet": [
+      2840,
+      6129,
+      361,
+      489
+     ],
+     "atlas": [
+      92,
+      1902,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_4",
+     "row": 11,
+     "col": 0,
+     "sheet": [
+      42,
+      6731,
+      325,
+      486
+     ],
+     "atlas": [
+      1617,
+      1934,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_5",
+     "row": 11,
+     "col": 1,
+     "sheet": [
+      441,
+      6724,
+      335,
+      496
+     ],
+     "atlas": [
+      1707,
+      1934,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_6",
+     "row": 11,
+     "col": 2,
+     "sheet": [
+      826,
+      6731,
+      350,
+      486
+     ],
+     "atlas": [
+      1797,
+      1934,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_whale_wave_7",
+     "row": 11,
+     "col": 3,
+     "sheet": [
+      1224,
+      6731,
+      361,
+      489
+     ],
+     "atlas": [
+      1887,
+      1934,
+      88,
+      91
+     ]
+    }
+   ],
+   "actions": {
+    "bow": [
+     "act_whale_bow_0",
+     "act_whale_bow_1",
+     "act_whale_bow_2",
+     "act_whale_bow_3",
+     "act_whale_bow_4",
+     "act_whale_bow_5",
+     "act_whale_bow_6",
+     "act_whale_bow_7"
+    ],
+    "eat": [
+     "act_whale_eat_0",
+     "act_whale_eat_1",
+     "act_whale_eat_2",
+     "act_whale_eat_3",
+     "act_whale_eat_4",
+     "act_whale_eat_5",
+     "act_whale_eat_6",
+     "act_whale_eat_7"
+    ],
+    "hop": [
+     "act_whale_hop_0",
+     "act_whale_hop_1",
+     "act_whale_hop_2",
+     "act_whale_hop_3",
+     "act_whale_hop_4",
+     "act_whale_hop_5",
+     "act_whale_hop_6",
+     "act_whale_hop_7"
+    ],
+    "idle": [
+     "act_whale_idle_0",
+     "act_whale_idle_1",
+     "act_whale_idle_2",
+     "act_whale_idle_3",
+     "act_whale_idle_4",
+     "act_whale_idle_5",
+     "act_whale_idle_6",
+     "act_whale_idle_7"
+    ],
+    "nod": [
+     "act_whale_nod_0",
+     "act_whale_nod_1",
+     "act_whale_nod_2",
+     "act_whale_nod_3",
+     "act_whale_nod_4",
+     "act_whale_nod_5"
+    ],
+    "point": [
+     "act_whale_point_0",
+     "act_whale_point_1",
+     "act_whale_point_2",
+     "act_whale_point_3",
+     "act_whale_point_4",
+     "act_whale_point_5"
+    ],
+    "sad": [
+     "act_whale_sad_0",
+     "act_whale_sad_1",
+     "act_whale_sad_2",
+     "act_whale_sad_3",
+     "act_whale_sad_4",
+     "act_whale_sad_5"
+    ],
+    "shake": [
+     "act_whale_shake_0",
+     "act_whale_shake_1",
+     "act_whale_shake_2",
+     "act_whale_shake_3",
+     "act_whale_shake_4",
+     "act_whale_shake_5",
+     "act_whale_shake_6",
+     "act_whale_shake_7"
+    ],
+    "shiver": [
+     "act_whale_shiver_0",
+     "act_whale_shiver_1",
+     "act_whale_shiver_2",
+     "act_whale_shiver_3"
+    ],
+    "spin": [
+     "act_whale_spin_0",
+     "act_whale_spin_1",
+     "act_whale_spin_2",
+     "act_whale_spin_3",
+     "act_whale_spin_4",
+     "act_whale_spin_5",
+     "act_whale_spin_6",
+     "act_whale_spin_7"
+    ],
+    "surprise": [
+     "act_whale_surprise_0",
+     "act_whale_surprise_1",
+     "act_whale_surprise_2",
+     "act_whale_surprise_3",
+     "act_whale_surprise_4",
+     "act_whale_surprise_5"
+    ],
+    "sway": [
+     "act_whale_sway_0",
+     "act_whale_sway_1",
+     "act_whale_sway_2",
+     "act_whale_sway_3",
+     "act_whale_sway_4",
+     "act_whale_sway_5",
+     "act_whale_sway_6",
+     "act_whale_sway_7"
+    ],
+    "wave": [
+     "act_whale_wave_0",
+     "act_whale_wave_1",
+     "act_whale_wave_2",
+     "act_whale_wave_3",
+     "act_whale_wave_4",
+     "act_whale_wave_5",
+     "act_whale_wave_6",
+     "act_whale_wave_7"
+    ]
+   }
+  },
+  "q版/gpt.png": {
+   "cell": [
+    729,
+    1000
+   ],
+   "cols": 8,
+   "rows": 8,
+   "pad": 12,
+   "margin": 12,
+   "frames": [
+    {
+     "name": "act_gpt_bow_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      88,
+      199,
+      552,
+      802
+     ],
+     "atlas": [
+      778,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_bow_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      822,
+      221,
+      565,
+      780
+     ],
+     "atlas": [
+      918,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_bow_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      1543,
+      241,
+      602,
+      761
+     ],
+     "atlas": [
+      1058,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_bow_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      2279,
+      263,
+      612,
+      738
+     ],
+     "atlas": [
+      1198,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_bow_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      3018,
+      271,
+      615,
+      731
+     ],
+     "atlas": [
+      1338,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_bow_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      3761,
+      263,
+      612,
+      738
+     ],
+     "atlas": [
+      1478,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_bow_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      4507,
+      241,
+      602,
+      761
+     ],
+     "atlas": [
+      1618,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_bow_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      5275,
+      199,
+      552,
+      802
+     ],
+     "atlas": [
+      1758,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_cast_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      76,
+      1224,
+      661,
+      790
+     ],
+     "atlas": [
+      1854,
+      372,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_cast_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      835,
+      1192,
+      647,
+      821
+     ],
+     "atlas": [
+      1014,
+      374,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_cast_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      1566,
+      1208,
+      654,
+      806
+     ],
+     "atlas": [
+      1161,
+      374,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_cast_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      2304,
+      1220,
+      659,
+      794
+     ],
+     "atlas": [
+      1308,
+      374,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_cast_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      2976,
+      1200,
+      673,
+      814
+     ],
+     "atlas": [
+      1455,
+      374,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_cast_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      3742,
+      1159,
+      655,
+      855
+     ],
+     "atlas": [
+      1602,
+      374,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_cast_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      4472,
+      1175,
+      663,
+      838
+     ],
+     "atlas": [
+      1749,
+      556,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_cast_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      5208,
+      1188,
+      668,
+      826
+     ],
+     "atlas": [
+      1896,
+      556,
+      145,
+      182
+     ]
+    },
+    {
+     "name": "act_gpt_float_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      84,
+      2195,
+      562,
+      809
+     ],
+     "atlas": [
+      1866,
+      0,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_float_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      826,
+      2182,
+      559,
+      807
+     ],
+     "atlas": [
+      1866,
+      186,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_float_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      1570,
+      2178,
+      552,
+      802
+     ],
+     "atlas": [
+      1014,
+      188,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_float_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      2308,
+      2182,
+      559,
+      807
+     ],
+     "atlas": [
+      1154,
+      188,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_float_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      3048,
+      2195,
+      562,
+      809
+     ],
+     "atlas": [
+      1294,
+      188,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_float_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      3788,
+      2209,
+      562,
+      808
+     ],
+     "atlas": [
+      1434,
+      188,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_float_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      4534,
+      2219,
+      552,
+      802
+     ],
+     "atlas": [
+      1574,
+      188,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_float_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      5272,
+      2211,
+      559,
+      807
+     ],
+     "atlas": [
+      1714,
+      188,
+      138,
+      184
+     ]
+    },
+    {
+     "name": "act_gpt_hover_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      202,
+      3601,
+      386,
+      419
+     ],
+     "atlas": [
+      926,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_hover_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      942,
+      3635,
+      389,
+      382
+     ],
+     "atlas": [
+      1003,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_hover_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      1682,
+      3628,
+      390,
+      383
+     ],
+     "atlas": [
+      1080,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_hover_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      2425,
+      3634,
+      361,
+      381
+     ],
+     "atlas": [
+      1157,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_hover_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      3166,
+      3601,
+      386,
+      419
+     ],
+     "atlas": [
+      1234,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_hover_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      3906,
+      3635,
+      389,
+      382
+     ],
+     "atlas": [
+      1311,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_hover_6",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      4646,
+      3628,
+      390,
+      383
+     ],
+     "atlas": [
+      1388,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_hover_7",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      5389,
+      3634,
+      361,
+      381
+     ],
+     "atlas": [
+      1465,
+      1282,
+      75,
+      104
+     ]
+    },
+    {
+     "name": "act_gpt_nod_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      88,
+      4247,
+      552,
+      802
+     ],
+     "atlas": [
+      1666,
+      922,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_nod_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      811,
+      4253,
+      591,
+      797
+     ],
+     "atlas": [
+      1806,
+      922,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_nod_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      1548,
+      4273,
+      599,
+      777
+     ],
+     "atlas": [
+      2,
+      1008,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_nod_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      2298,
+      4228,
+      581,
+      821
+     ],
+     "atlas": [
+      142,
+      1008,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_nod_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      3033,
+      4257,
+      592,
+      793
+     ],
+     "atlas": [
+      498,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_nod_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      3780,
+      4228,
+      581,
+      821
+     ],
+     "atlas": [
+      638,
+      1102,
+      138,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_rage_0",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      4466,
+      4241,
+      674,
+      812
+     ],
+     "atlas": [
+      1314,
+      740,
+      142,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_rage_1",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      5229,
+      4225,
+      667,
+      828
+     ],
+     "atlas": [
+      1458,
+      740,
+      142,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_rage_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      28,
+      5230,
+      662,
+      835
+     ],
+     "atlas": [
+      1602,
+      740,
+      142,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_rage_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      782,
+      5238,
+      665,
+      827
+     ],
+     "atlas": [
+      1746,
+      740,
+      142,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_rage_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      1502,
+      5253,
+      674,
+      812
+     ],
+     "atlas": [
+      1890,
+      740,
+      142,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_rage_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      2259,
+      5265,
+      679,
+      800
+     ],
+     "atlas": [
+      354,
+      922,
+      142,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_shake_0",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      3052,
+      5259,
+      552,
+      802
+     ],
+     "atlas": [
+      498,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_shake_1",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      3748,
+      5240,
+      638,
+      830
+     ],
+     "atlas": [
+      644,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_shake_2",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      4464,
+      5240,
+      638,
+      830
+     ],
+     "atlas": [
+      790,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_shake_3",
+     "row": 5,
+     "col": 7,
+     "sheet": [
+      5231,
+      5242,
+      634,
+      827
+     ],
+     "atlas": [
+      936,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_shake_4",
+     "row": 6,
+     "col": 0,
+     "sheet": [
+      26,
+      6255,
+      630,
+      824
+     ],
+     "atlas": [
+      1082,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_shake_5",
+     "row": 6,
+     "col": 1,
+     "sheet": [
+      784,
+      6258,
+      622,
+      818
+     ],
+     "atlas": [
+      1228,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_shake_6",
+     "row": 6,
+     "col": 2,
+     "sheet": [
+      1523,
+      6261,
+      614,
+      812
+     ],
+     "atlas": [
+      1374,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_shake_7",
+     "row": 6,
+     "col": 3,
+     "sheet": [
+      2266,
+      6261,
+      614,
+      812
+     ],
+     "atlas": [
+      1520,
+      922,
+      144,
+      178
+     ]
+    },
+    {
+     "name": "act_gpt_surprise_0",
+     "row": 6,
+     "col": 4,
+     "sheet": [
+      3042,
+      6327,
+      573,
+      747
+     ],
+     "atlas": [
+      1014,
+      0,
+      140,
+      186
+     ]
+    },
+    {
+     "name": "act_gpt_surprise_1",
+     "row": 6,
+     "col": 5,
+     "sheet": [
+      3806,
+      6084,
+      548,
+      928
+     ],
+     "atlas": [
+      1156,
+      0,
+      140,
+      186
+     ]
+    },
+    {
+     "name": "act_gpt_surprise_2",
+     "row": 6,
+     "col": 6,
+     "sheet": [
+      4539,
+      6158,
+      563,
+      885
+     ],
+     "atlas": [
+      1298,
+      0,
+      140,
+      186
+     ]
+    },
+    {
+     "name": "act_gpt_surprise_3",
+     "row": 6,
+     "col": 7,
+     "sheet": [
+      5271,
+      6240,
+      582,
+      833
+     ],
+     "atlas": [
+      1440,
+      0,
+      140,
+      186
+     ]
+    },
+    {
+     "name": "act_gpt_surprise_4",
+     "row": 7,
+     "col": 0,
+     "sheet": [
+      87,
+      7209,
+      566,
+      876
+     ],
+     "atlas": [
+      1582,
+      0,
+      140,
+      186
+     ]
+    },
+    {
+     "name": "act_gpt_surprise_5",
+     "row": 7,
+     "col": 1,
+     "sheet": [
+      836,
+      7218,
+      569,
+      868
+     ],
+     "atlas": [
+      1724,
+      0,
+      140,
+      186
+     ]
+    },
+    {
+     "name": "act_gpt_tilt_0",
+     "row": 7,
+     "col": 2,
+     "sheet": [
+      1570,
+      7283,
+      552,
+      802
+     ],
+     "atlas": [
+      1014,
+      558,
+      148,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_tilt_1",
+     "row": 7,
+     "col": 3,
+     "sheet": [
+      2295,
+      7285,
+      608,
+      806
+     ],
+     "atlas": [
+      1164,
+      558,
+      148,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_tilt_2",
+     "row": 7,
+     "col": 4,
+     "sheet": [
+      3039,
+      7269,
+      602,
+      822
+     ],
+     "atlas": [
+      1314,
+      558,
+      148,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_tilt_3",
+     "row": 7,
+     "col": 5,
+     "sheet": [
+      3774,
+      7265,
+      614,
+      830
+     ],
+     "atlas": [
+      1464,
+      558,
+      148,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_tilt_4",
+     "row": 7,
+     "col": 6,
+     "sheet": [
+      4517,
+      7266,
+      610,
+      828
+     ],
+     "atlas": [
+      1014,
+      740,
+      148,
+      180
+     ]
+    },
+    {
+     "name": "act_gpt_tilt_5",
+     "row": 7,
+     "col": 7,
+     "sheet": [
+      5260,
+      7268,
+      606,
+      825
+     ],
+     "atlas": [
+      1164,
+      740,
+      148,
+      180
+     ]
+    }
+   ],
+   "actions": {
+    "bow": [
+     "act_gpt_bow_0",
+     "act_gpt_bow_1",
+     "act_gpt_bow_2",
+     "act_gpt_bow_3",
+     "act_gpt_bow_4",
+     "act_gpt_bow_5",
+     "act_gpt_bow_6",
+     "act_gpt_bow_7"
+    ],
+    "cast": [
+     "act_gpt_cast_0",
+     "act_gpt_cast_1",
+     "act_gpt_cast_2",
+     "act_gpt_cast_3",
+     "act_gpt_cast_4",
+     "act_gpt_cast_5",
+     "act_gpt_cast_6",
+     "act_gpt_cast_7"
+    ],
+    "float": [
+     "act_gpt_float_0",
+     "act_gpt_float_1",
+     "act_gpt_float_2",
+     "act_gpt_float_3",
+     "act_gpt_float_4",
+     "act_gpt_float_5",
+     "act_gpt_float_6",
+     "act_gpt_float_7"
+    ],
+    "hover": [
+     "act_gpt_hover_0",
+     "act_gpt_hover_1",
+     "act_gpt_hover_2",
+     "act_gpt_hover_3",
+     "act_gpt_hover_4",
+     "act_gpt_hover_5",
+     "act_gpt_hover_6",
+     "act_gpt_hover_7"
+    ],
+    "nod": [
+     "act_gpt_nod_0",
+     "act_gpt_nod_1",
+     "act_gpt_nod_2",
+     "act_gpt_nod_3",
+     "act_gpt_nod_4",
+     "act_gpt_nod_5"
+    ],
+    "rage": [
+     "act_gpt_rage_0",
+     "act_gpt_rage_1",
+     "act_gpt_rage_2",
+     "act_gpt_rage_3",
+     "act_gpt_rage_4",
+     "act_gpt_rage_5"
+    ],
+    "shake": [
+     "act_gpt_shake_0",
+     "act_gpt_shake_1",
+     "act_gpt_shake_2",
+     "act_gpt_shake_3",
+     "act_gpt_shake_4",
+     "act_gpt_shake_5",
+     "act_gpt_shake_6",
+     "act_gpt_shake_7"
+    ],
+    "surprise": [
+     "act_gpt_surprise_0",
+     "act_gpt_surprise_1",
+     "act_gpt_surprise_2",
+     "act_gpt_surprise_3",
+     "act_gpt_surprise_4",
+     "act_gpt_surprise_5"
+    ],
+    "tilt": [
+     "act_gpt_tilt_0",
+     "act_gpt_tilt_1",
+     "act_gpt_tilt_2",
+     "act_gpt_tilt_3",
+     "act_gpt_tilt_4",
+     "act_gpt_tilt_5"
+    ]
+   }
+  },
+  "q版/claude.png": {
+   "cell": [
+    414,
+    533
+   ],
+   "cols": 8,
+   "rows": 9,
+   "pad": 12,
+   "margin": 12,
+   "frames": [
+    {
+     "name": "act_claude_curtsy_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      41,
+      51,
+      326,
+      489
+     ],
+     "atlas": [
+      101,
+      1620,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_curtsy_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      467,
+      59,
+      329,
+      480
+     ],
+     "atlas": [
+      1847,
+      1652,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_curtsy_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      887,
+      47,
+      355,
+      492
+     ],
+     "atlas": [
+      1943,
+      1652,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_curtsy_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      1309,
+      66,
+      362,
+      473
+     ],
+     "atlas": [
+      1586,
+      1680,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_curtsy_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      1734,
+      76,
+      366,
+      464
+     ],
+     "atlas": [
+      660,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_curtsy_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      2161,
+      68,
+      363,
+      471
+     ],
+     "atlas": [
+      756,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_curtsy_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      2590,
+      52,
+      356,
+      487
+     ],
+     "atlas": [
+      852,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_curtsy_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      3016,
+      52,
+      356,
+      487
+     ],
+     "atlas": [
+      948,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_hop_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      35,
+      638,
+      341,
+      447
+     ],
+     "atlas": [
+      1946,
+      922,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_hop_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      444,
+      573,
+      381,
+      453
+     ],
+     "atlas": [
+      1946,
+      1030,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_hop_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      867,
+      564,
+      387,
+      441
+     ],
+     "atlas": [
+      282,
+      1104,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_hop_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      1296,
+      568,
+      381,
+      424
+     ],
+     "atlas": [
+      380,
+      1104,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_hop_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      1716,
+      576,
+      393,
+      429
+     ],
+     "atlas": [
+      1898,
+      1138,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_hop_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      2143,
+      593,
+      391,
+      433
+     ],
+     "atlas": [
+      2,
+      1188,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_hop_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      2588,
+      652,
+      346,
+      432
+     ],
+     "atlas": [
+      100,
+      1188,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_hop_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      3025,
+      586,
+      323,
+      498
+     ],
+     "atlas": [
+      198,
+      1212,
+      96,
+      106
+     ]
+    },
+    {
+     "name": "act_claude_idle_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      41,
+      1141,
+      326,
+      489
+     ],
+     "atlas": [
+      1777,
+      1746,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_idle_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      468,
+      1136,
+      325,
+      493
+     ],
+     "atlas": [
+      1871,
+      1746,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_idle_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      894,
+      1135,
+      324,
+      495
+     ],
+     "atlas": [
+      1524,
+      1774,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_idle_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      1320,
+      1136,
+      325,
+      493
+     ],
+     "atlas": [
+      583,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_idle_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      1745,
+      1141,
+      326,
+      489
+     ],
+     "atlas": [
+      677,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_idle_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      2171,
+      1144,
+      327,
+      485
+     ],
+     "atlas": [
+      771,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_idle_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      2596,
+      1147,
+      329,
+      482
+     ],
+     "atlas": [
+      865,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_idle_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      3022,
+      1145,
+      328,
+      484
+     ],
+     "atlas": [
+      959,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      42,
+      1690,
+      346,
+      484
+     ],
+     "atlas": [
+      1712,
+      1840,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      461,
+      1688,
+      352,
+      488
+     ],
+     "atlas": [
+      1806,
+      1840,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      893,
+      1695,
+      348,
+      480
+     ],
+     "atlas": [
+      1900,
+      1840,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      1319,
+      1694,
+      329,
+      480
+     ],
+     "atlas": [
+      1523,
+      1868,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      1746,
+      1690,
+      346,
+      484
+     ],
+     "atlas": [
+      574,
+      1870,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      2174,
+      1688,
+      352,
+      488
+     ],
+     "atlas": [
+      668,
+      1870,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_6",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      2597,
+      1695,
+      348,
+      480
+     ],
+     "atlas": [
+      762,
+      1870,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_lookaround_7",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      3023,
+      1694,
+      329,
+      480
+     ],
+     "atlas": [
+      856,
+      1870,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_nod_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      41,
+      2231,
+      326,
+      489
+     ],
+     "atlas": [
+      386,
+      1778,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_nod_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      470,
+      2247,
+      324,
+      473
+     ],
+     "atlas": [
+      480,
+      1778,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_nod_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      894,
+      2258,
+      328,
+      461
+     ],
+     "atlas": [
+      192,
+      1806,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_nod_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      1324,
+      2235,
+      319,
+      484
+     ],
+     "atlas": [
+      2,
+      1808,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_nod_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      1747,
+      2251,
+      325,
+      468
+     ],
+     "atlas": [
+      96,
+      1808,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_nod_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      2176,
+      2235,
+      319,
+      484
+     ],
+     "atlas": [
+      1618,
+      1840,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_petri_0",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      2593,
+      2255,
+      335,
+      465
+     ],
+     "atlas": [
+      393,
+      1684,
+      93,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_petri_1",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      3040,
+      2192,
+      326,
+      511
+     ],
+     "atlas": [
+      488,
+      1684,
+      93,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_petri_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      57,
+      2786,
+      338,
+      478
+     ],
+     "atlas": [
+      197,
+      1712,
+      93,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_petri_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      474,
+      2777,
+      334,
+      487
+     ],
+     "atlas": [
+      2,
+      1714,
+      93,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_petri_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      907,
+      2777,
+      334,
+      487
+     ],
+     "atlas": [
+      97,
+      1714,
+      93,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_petri_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      1331,
+      2777,
+      334,
+      487
+     ],
+     "atlas": [
+      1682,
+      1746,
+      93,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_read_0",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      1747,
+      2776,
+      325,
+      489
+     ],
+     "atlas": [
+      1053,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_read_1",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      2171,
+      2771,
+      328,
+      495
+     ],
+     "atlas": [
+      1147,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_read_2",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      2597,
+      2771,
+      328,
+      495
+     ],
+     "atlas": [
+      1241,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_read_3",
+     "row": 5,
+     "col": 7,
+     "sheet": [
+      3025,
+      2776,
+      325,
+      489
+     ],
+     "atlas": [
+      1335,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_read_4",
+     "row": 6,
+     "col": 0,
+     "sheet": [
+      40,
+      3323,
+      331,
+      488
+     ],
+     "atlas": [
+      1429,
+      1776,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_read_5",
+     "row": 6,
+     "col": 1,
+     "sheet": [
+      466,
+      3323,
+      331,
+      488
+     ],
+     "atlas": [
+      292,
+      1778,
+      92,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_sad_0",
+     "row": 6,
+     "col": 2,
+     "sheet": [
+      892,
+      3330,
+      330,
+      479
+     ],
+     "atlas": [
+      1044,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_sad_1",
+     "row": 6,
+     "col": 3,
+     "sheet": [
+      1317,
+      3329,
+      322,
+      480
+     ],
+     "atlas": [
+      1140,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_sad_2",
+     "row": 6,
+     "col": 4,
+     "sheet": [
+      1742,
+      3336,
+      324,
+      473
+     ],
+     "atlas": [
+      1236,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_sad_3",
+     "row": 6,
+     "col": 5,
+     "sheet": [
+      2169,
+      3341,
+      326,
+      469
+     ],
+     "atlas": [
+      1332,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_sad_4",
+     "row": 6,
+     "col": 6,
+     "sheet": [
+      2591,
+      3338,
+      325,
+      471
+     ],
+     "atlas": [
+      1428,
+      1682,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_sad_5",
+     "row": 6,
+     "col": 7,
+     "sheet": [
+      3019,
+      3341,
+      326,
+      469
+     ],
+     "atlas": [
+      297,
+      1684,
+      94,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_0",
+     "row": 7,
+     "col": 0,
+     "sheet": [
+      41,
+      3866,
+      326,
+      489
+     ],
+     "atlas": [
+      1649,
+      1586,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_1",
+     "row": 7,
+     "col": 1,
+     "sheet": [
+      522,
+      3864,
+      330,
+      494
+     ],
+     "atlas": [
+      1487,
+      1588,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_2",
+     "row": 7,
+     "col": 2,
+     "sheet": [
+      932,
+      3864,
+      330,
+      494
+     ],
+     "atlas": [
+      363,
+      1590,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_3",
+     "row": 7,
+     "col": 3,
+     "sheet": [
+      1373,
+      3865,
+      328,
+      493
+     ],
+     "atlas": [
+      462,
+      1590,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_4",
+     "row": 7,
+     "col": 4,
+     "sheet": [
+      1789,
+      3866,
+      326,
+      491
+     ],
+     "atlas": [
+      561,
+      1590,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_5",
+     "row": 7,
+     "col": 5,
+     "sheet": [
+      2225,
+      3867,
+      322,
+      489
+     ],
+     "atlas": [
+      198,
+      1618,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_6",
+     "row": 7,
+     "col": 6,
+     "sheet": [
+      2649,
+      3868,
+      319,
+      486
+     ],
+     "atlas": [
+      2,
+      1620,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_shake_7",
+     "row": 7,
+     "col": 7,
+     "sheet": [
+      3076,
+      3868,
+      319,
+      486
+     ],
+     "atlas": [
+      1748,
+      1652,
+      97,
+      92
+     ]
+    },
+    {
+     "name": "act_claude_tilt_0",
+     "row": 8,
+     "col": 0,
+     "sheet": [
+      41,
+      4411,
+      326,
+      489
+     ],
+     "atlas": [
+      731,
+      1490,
+      102,
+      94
+     ]
+    },
+    {
+     "name": "act_claude_tilt_1",
+     "row": 8,
+     "col": 1,
+     "sheet": [
+      451,
+      4428,
+      340,
+      474
+     ],
+     "atlas": [
+      835,
+      1490,
+      102,
+      94
+     ]
+    },
+    {
+     "name": "act_claude_tilt_2",
+     "row": 8,
+     "col": 2,
+     "sheet": [
+      879,
+      4419,
+      337,
+      484
+     ],
+     "atlas": [
+      939,
+      1490,
+      102,
+      94
+     ]
+    },
+    {
+     "name": "act_claude_tilt_3",
+     "row": 8,
+     "col": 3,
+     "sheet": [
+      1302,
+      4416,
+      344,
+      488
+     ],
+     "atlas": [
+      1043,
+      1490,
+      102,
+      94
+     ]
+    },
+    {
+     "name": "act_claude_tilt_4",
+     "row": 8,
+     "col": 4,
+     "sheet": [
+      1729,
+      4417,
+      341,
+      487
+     ],
+     "atlas": [
+      1147,
+      1490,
+      102,
+      94
+     ]
+    },
+    {
+     "name": "act_claude_tilt_5",
+     "row": 8,
+     "col": 5,
+     "sheet": [
+      2156,
+      4418,
+      339,
+      485
+     ],
+     "atlas": [
+      1251,
+      1490,
+      102,
+      94
+     ]
+    }
+   ],
+   "actions": {
+    "curtsy": [
+     "act_claude_curtsy_0",
+     "act_claude_curtsy_1",
+     "act_claude_curtsy_2",
+     "act_claude_curtsy_3",
+     "act_claude_curtsy_4",
+     "act_claude_curtsy_5",
+     "act_claude_curtsy_6",
+     "act_claude_curtsy_7"
+    ],
+    "hop": [
+     "act_claude_hop_0",
+     "act_claude_hop_1",
+     "act_claude_hop_2",
+     "act_claude_hop_3",
+     "act_claude_hop_4",
+     "act_claude_hop_5",
+     "act_claude_hop_6",
+     "act_claude_hop_7"
+    ],
+    "idle": [
+     "act_claude_idle_0",
+     "act_claude_idle_1",
+     "act_claude_idle_2",
+     "act_claude_idle_3",
+     "act_claude_idle_4",
+     "act_claude_idle_5",
+     "act_claude_idle_6",
+     "act_claude_idle_7"
+    ],
+    "lookaround": [
+     "act_claude_lookaround_0",
+     "act_claude_lookaround_1",
+     "act_claude_lookaround_2",
+     "act_claude_lookaround_3",
+     "act_claude_lookaround_4",
+     "act_claude_lookaround_5",
+     "act_claude_lookaround_6",
+     "act_claude_lookaround_7"
+    ],
+    "nod": [
+     "act_claude_nod_0",
+     "act_claude_nod_1",
+     "act_claude_nod_2",
+     "act_claude_nod_3",
+     "act_claude_nod_4",
+     "act_claude_nod_5"
+    ],
+    "petri": [
+     "act_claude_petri_0",
+     "act_claude_petri_1",
+     "act_claude_petri_2",
+     "act_claude_petri_3",
+     "act_claude_petri_4",
+     "act_claude_petri_5"
+    ],
+    "read": [
+     "act_claude_read_0",
+     "act_claude_read_1",
+     "act_claude_read_2",
+     "act_claude_read_3",
+     "act_claude_read_4",
+     "act_claude_read_5"
+    ],
+    "sad": [
+     "act_claude_sad_0",
+     "act_claude_sad_1",
+     "act_claude_sad_2",
+     "act_claude_sad_3",
+     "act_claude_sad_4",
+     "act_claude_sad_5"
+    ],
+    "shake": [
+     "act_claude_shake_0",
+     "act_claude_shake_1",
+     "act_claude_shake_2",
+     "act_claude_shake_3",
+     "act_claude_shake_4",
+     "act_claude_shake_5",
+     "act_claude_shake_6",
+     "act_claude_shake_7"
+    ],
+    "tilt": [
+     "act_claude_tilt_0",
+     "act_claude_tilt_1",
+     "act_claude_tilt_2",
+     "act_claude_tilt_3",
+     "act_claude_tilt_4",
+     "act_claude_tilt_5"
+    ]
+   }
+  },
+  "q版/doubao.png": {
+   "cell": [
+    57,
+    106
+   ],
+   "cols": 8,
+   "rows": 9,
+   "pad": 2,
+   "margin": 2,
+   "frames": [
+    {
+     "name": "act_doubao_bow_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      10,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      1370,
+      3011,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_bow_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      69,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      1413,
+      3011,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_bow_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      128,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      540,
+      3036,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_bow_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      187,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      583,
+      3036,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_bow_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      246,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      626,
+      3036,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_bow_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      305,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      669,
+      3036,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_bow_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      364,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      712,
+      3036,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_bow_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      423,
+      22,
+      41,
+      86
+     ],
+     "atlas": [
+      755,
+      3036,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_hop_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      8,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      173,
+      1422,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_hop_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      67,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      1842,
+      1454,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_hop_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      126,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      1889,
+      1454,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_hop_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      185,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      1936,
+      1454,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_hop_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      244,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      1983,
+      1454,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_hop_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      303,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      1508,
+      1486,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_hop_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      362,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      1555,
+      1486,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_hop_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      421,
+      116,
+      45,
+      100
+     ],
+     "atlas": [
+      1602,
+      1486,
+      45,
+      100
+     ]
+    },
+    {
+     "name": "act_doubao_idle_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      10,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1498,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_idle_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      69,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1541,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_idle_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      128,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1584,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_idle_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      187,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1627,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_idle_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      246,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1670,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_idle_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      305,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1713,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_idle_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      364,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1756,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_idle_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      423,
+      238,
+      41,
+      86
+     ],
+     "atlas": [
+      1799,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_nod_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      10,
+      346,
+      41,
+      86
+     ],
+     "atlas": [
+      1842,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_nod_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      69,
+      346,
+      41,
+      86
+     ],
+     "atlas": [
+      1885,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_nod_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      128,
+      346,
+      41,
+      86
+     ],
+     "atlas": [
+      1928,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_nod_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      187,
+      346,
+      41,
+      86
+     ],
+     "atlas": [
+      1971,
+      3010,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_nod_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      246,
+      346,
+      41,
+      86
+     ],
+     "atlas": [
+      1284,
+      3011,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_nod_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      305,
+      346,
+      41,
+      86
+     ],
+     "atlas": [
+      1327,
+      3011,
+      41,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_0",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      365,
+      346,
+      39,
+      86
+     ],
+     "atlas": [
+      1456,
+      3011,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_1",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      424,
+      346,
+      39,
+      86
+     ],
+     "atlas": [
+      798,
+      3036,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_2",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      11,
+      454,
+      39,
+      86
+     ],
+     "atlas": [
+      839,
+      3036,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_3",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      70,
+      454,
+      39,
+      86
+     ],
+     "atlas": [
+      880,
+      3036,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_4",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      129,
+      454,
+      39,
+      86
+     ],
+     "atlas": [
+      921,
+      3036,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_5",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      188,
+      454,
+      39,
+      86
+     ],
+     "atlas": [
+      962,
+      3036,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_6",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      247,
+      454,
+      39,
+      86
+     ],
+     "atlas": [
+      1003,
+      3036,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_spin_7",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      306,
+      454,
+      39,
+      86
+     ],
+     "atlas": [
+      1044,
+      3036,
+      39,
+      86
+     ]
+    },
+    {
+     "name": "act_doubao_step_0",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      360,
+      450,
+      49,
+      90
+     ],
+     "atlas": [
+      1716,
+      2211,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_step_1",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      419,
+      450,
+      49,
+      90
+     ],
+     "atlas": [
+      1767,
+      2211,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_step_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      6,
+      558,
+      49,
+      90
+     ],
+     "atlas": [
+      1818,
+      2211,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_step_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      65,
+      558,
+      49,
+      90
+     ],
+     "atlas": [
+      1869,
+      2211,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_step_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      124,
+      558,
+      49,
+      90
+     ],
+     "atlas": [
+      1920,
+      2211,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_step_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      183,
+      558,
+      49,
+      90
+     ],
+     "atlas": [
+      1971,
+      2211,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_step_6",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      242,
+      558,
+      49,
+      90
+     ],
+     "atlas": [
+      1416,
+      2238,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_step_7",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      301,
+      558,
+      49,
+      90
+     ],
+     "atlas": [
+      1467,
+      2238,
+      49,
+      90
+     ]
+    },
+    {
+     "name": "act_doubao_surprise_0",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      363,
+      554,
+      43,
+      94
+     ],
+     "atlas": [
+      1453,
+      1490,
+      43,
+      94
+     ]
+    },
+    {
+     "name": "act_doubao_surprise_1",
+     "row": 5,
+     "col": 7,
+     "sheet": [
+      422,
+      554,
+      43,
+      94
+     ],
+     "atlas": [
+      318,
+      1522,
+      43,
+      94
+     ]
+    },
+    {
+     "name": "act_doubao_surprise_2",
+     "row": 6,
+     "col": 0,
+     "sheet": [
+      9,
+      662,
+      43,
+      94
+     ],
+     "atlas": [
+      1307,
+      1586,
+      43,
+      94
+     ]
+    },
+    {
+     "name": "act_doubao_surprise_3",
+     "row": 6,
+     "col": 1,
+     "sheet": [
+      68,
+      662,
+      43,
+      94
+     ],
+     "atlas": [
+      1352,
+      1586,
+      43,
+      94
+     ]
+    },
+    {
+     "name": "act_doubao_surprise_4",
+     "row": 6,
+     "col": 2,
+     "sheet": [
+      127,
+      662,
+      43,
+      94
+     ],
+     "atlas": [
+      1397,
+      1586,
+      43,
+      94
+     ]
+    },
+    {
+     "name": "act_doubao_surprise_5",
+     "row": 6,
+     "col": 3,
+     "sheet": [
+      186,
+      662,
+      43,
+      94
+     ],
+     "atlas": [
+      1442,
+      1586,
+      43,
+      94
+     ]
+    },
+    {
+     "name": "act_doubao_sway_0",
+     "row": 6,
+     "col": 4,
+     "sheet": [
+      241,
+      669,
+      51,
+      87
+     ],
+     "atlas": [
+      2,
+      2450,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_sway_1",
+     "row": 6,
+     "col": 5,
+     "sheet": [
+      300,
+      669,
+      51,
+      87
+     ],
+     "atlas": [
+      55,
+      2450,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_sway_2",
+     "row": 6,
+     "col": 6,
+     "sheet": [
+      359,
+      669,
+      51,
+      87
+     ],
+     "atlas": [
+      108,
+      2450,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_sway_3",
+     "row": 6,
+     "col": 7,
+     "sheet": [
+      418,
+      669,
+      51,
+      87
+     ],
+     "atlas": [
+      161,
+      2450,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_sway_4",
+     "row": 7,
+     "col": 0,
+     "sheet": [
+      5,
+      777,
+      51,
+      87
+     ],
+     "atlas": [
+      1487,
+      2482,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_sway_5",
+     "row": 7,
+     "col": 1,
+     "sheet": [
+      64,
+      777,
+      51,
+      87
+     ],
+     "atlas": [
+      1540,
+      2482,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_sway_6",
+     "row": 7,
+     "col": 2,
+     "sheet": [
+      123,
+      777,
+      51,
+      87
+     ],
+     "atlas": [
+      1593,
+      2482,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_sway_7",
+     "row": 7,
+     "col": 3,
+     "sheet": [
+      182,
+      777,
+      51,
+      87
+     ],
+     "atlas": [
+      1646,
+      2482,
+      51,
+      87
+     ]
+    },
+    {
+     "name": "act_doubao_tilt_0",
+     "row": 7,
+     "col": 4,
+     "sheet": [
+      241,
+      776,
+      51,
+      88
+     ],
+     "atlas": [
+      1281,
+      2329,
+      51,
+      88
+     ]
+    },
+    {
+     "name": "act_doubao_tilt_1",
+     "row": 7,
+     "col": 5,
+     "sheet": [
+      300,
+      776,
+      51,
+      88
+     ],
+     "atlas": [
+      1334,
+      2329,
+      51,
+      88
+     ]
+    },
+    {
+     "name": "act_doubao_tilt_2",
+     "row": 7,
+     "col": 6,
+     "sheet": [
+      359,
+      776,
+      51,
+      88
+     ],
+     "atlas": [
+      470,
+      2330,
+      51,
+      88
+     ]
+    },
+    {
+     "name": "act_doubao_tilt_3",
+     "row": 7,
+     "col": 7,
+     "sheet": [
+      418,
+      776,
+      51,
+      88
+     ],
+     "atlas": [
+      523,
+      2330,
+      51,
+      88
+     ]
+    },
+    {
+     "name": "act_doubao_tilt_4",
+     "row": 8,
+     "col": 0,
+     "sheet": [
+      5,
+      884,
+      51,
+      88
+     ],
+     "atlas": [
+      576,
+      2330,
+      51,
+      88
+     ]
+    },
+    {
+     "name": "act_doubao_tilt_5",
+     "row": 8,
+     "col": 1,
+     "sheet": [
+      64,
+      884,
+      51,
+      88
+     ],
+     "atlas": [
+      629,
+      2330,
+      51,
+      88
+     ]
+    }
+   ],
+   "actions": {
+    "bow": [
+     "act_doubao_bow_0",
+     "act_doubao_bow_1",
+     "act_doubao_bow_2",
+     "act_doubao_bow_3",
+     "act_doubao_bow_4",
+     "act_doubao_bow_5",
+     "act_doubao_bow_6",
+     "act_doubao_bow_7"
+    ],
+    "hop": [
+     "act_doubao_hop_0",
+     "act_doubao_hop_1",
+     "act_doubao_hop_2",
+     "act_doubao_hop_3",
+     "act_doubao_hop_4",
+     "act_doubao_hop_5",
+     "act_doubao_hop_6",
+     "act_doubao_hop_7"
+    ],
+    "idle": [
+     "act_doubao_idle_0",
+     "act_doubao_idle_1",
+     "act_doubao_idle_2",
+     "act_doubao_idle_3",
+     "act_doubao_idle_4",
+     "act_doubao_idle_5",
+     "act_doubao_idle_6",
+     "act_doubao_idle_7"
+    ],
+    "nod": [
+     "act_doubao_nod_0",
+     "act_doubao_nod_1",
+     "act_doubao_nod_2",
+     "act_doubao_nod_3",
+     "act_doubao_nod_4",
+     "act_doubao_nod_5"
+    ],
+    "spin": [
+     "act_doubao_spin_0",
+     "act_doubao_spin_1",
+     "act_doubao_spin_2",
+     "act_doubao_spin_3",
+     "act_doubao_spin_4",
+     "act_doubao_spin_5",
+     "act_doubao_spin_6",
+     "act_doubao_spin_7"
+    ],
+    "step": [
+     "act_doubao_step_0",
+     "act_doubao_step_1",
+     "act_doubao_step_2",
+     "act_doubao_step_3",
+     "act_doubao_step_4",
+     "act_doubao_step_5",
+     "act_doubao_step_6",
+     "act_doubao_step_7"
+    ],
+    "surprise": [
+     "act_doubao_surprise_0",
+     "act_doubao_surprise_1",
+     "act_doubao_surprise_2",
+     "act_doubao_surprise_3",
+     "act_doubao_surprise_4",
+     "act_doubao_surprise_5"
+    ],
+    "sway": [
+     "act_doubao_sway_0",
+     "act_doubao_sway_1",
+     "act_doubao_sway_2",
+     "act_doubao_sway_3",
+     "act_doubao_sway_4",
+     "act_doubao_sway_5",
+     "act_doubao_sway_6",
+     "act_doubao_sway_7"
+    ],
+    "tilt": [
+     "act_doubao_tilt_0",
+     "act_doubao_tilt_1",
+     "act_doubao_tilt_2",
+     "act_doubao_tilt_3",
+     "act_doubao_tilt_4",
+     "act_doubao_tilt_5"
+    ]
+   }
+  },
+  "q版/gemini.png": {
+   "cell": [
+    386,
+    575
+   ],
+   "cols": 10,
+   "rows": 7,
+   "pad": 12,
+   "margin": 12,
+   "frames": [
+    {
+     "name": "act_gemini_choose_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      38,
+      112,
+      345,
+      468
+     ],
+     "atlas": [
+      682,
+      2330,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      436,
+      93,
+      338,
+      487
+     ],
+     "atlas": [
+      1387,
+      2330,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      837,
+      98,
+      339,
+      482
+     ],
+     "atlas": [
+      214,
+      2331,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      1227,
+      112,
+      345,
+      468
+     ],
+     "atlas": [
+      320,
+      2331,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      1633,
+      93,
+      338,
+      487
+     ],
+     "atlas": [
+      2,
+      2361,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      2025,
+      98,
+      339,
+      482
+     ],
+     "atlas": [
+      108,
+      2361,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      2421,
+      108,
+      357,
+      476
+     ],
+     "atlas": [
+      1493,
+      2393,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      2819,
+      108,
+      357,
+      476
+     ],
+     "atlas": [
+      1599,
+      2393,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_8",
+     "row": 0,
+     "col": 8,
+     "sheet": [
+      3214,
+      37,
+      323,
+      514
+     ],
+     "atlas": [
+      1705,
+      2393,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_choose_9",
+     "row": 0,
+     "col": 9,
+     "sheet": [
+      3608,
+      90,
+      331,
+      490
+     ],
+     "atlas": [
+      1811,
+      2393,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_hop_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      32,
+      726,
+      360,
+      441
+     ],
+     "atlas": [
+      1542,
+      1282,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_hop_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      432,
+      663,
+      358,
+      508
+     ],
+     "atlas": [
+      1642,
+      1282,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_hop_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      827,
+      654,
+      363,
+      494
+     ],
+     "atlas": [
+      1742,
+      1282,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_hop_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      1229,
+      659,
+      354,
+      476
+     ],
+     "atlas": [
+      2,
+      1296,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_hop_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      1620,
+      668,
+      368,
+      481
+     ],
+     "atlas": [
+      296,
+      1318,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_hop_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      2019,
+      686,
+      366,
+      485
+     ],
+     "atlas": [
+      102,
+      1320,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_hop_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      2417,
+      740,
+      365,
+      427
+     ],
+     "atlas": [
+      1842,
+      1352,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_hop_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      2828,
+      675,
+      340,
+      493
+     ],
+     "atlas": [
+      1942,
+      1352,
+      98,
+      100
+     ]
+    },
+    {
+     "name": "act_gemini_idle_0",
+     "row": 1,
+     "col": 8,
+     "sheet": [
+      3224,
+      684,
+      343,
+      483
+     ],
+     "atlas": [
+      102,
+      2539,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_idle_1",
+     "row": 1,
+     "col": 9,
+     "sheet": [
+      3623,
+      680,
+      342,
+      488
+     ],
+     "atlas": [
+      1699,
+      2570,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_idle_2",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      41,
+      1265,
+      341,
+      490
+     ],
+     "atlas": [
+      1795,
+      2570,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_idle_3",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      439,
+      1267,
+      342,
+      488
+     ],
+     "atlas": [
+      1891,
+      2570,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_idle_4",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      836,
+      1271,
+      343,
+      483
+     ],
+     "atlas": [
+      1465,
+      2571,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_idle_5",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      1233,
+      1275,
+      345,
+      479
+     ],
+     "atlas": [
+      1561,
+      2571,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_idle_6",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      1631,
+      1277,
+      346,
+      477
+     ],
+     "atlas": [
+      614,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_idle_7",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      2029,
+      1275,
+      345,
+      479
+     ],
+     "atlas": [
+      710,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_0",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      2439,
+      1268,
+      324,
+      486
+     ],
+     "atlas": [
+      806,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_1",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      2830,
+      1266,
+      330,
+      490
+     ],
+     "atlas": [
+      902,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_2",
+     "row": 2,
+     "col": 8,
+     "sheet": [
+      3234,
+      1273,
+      326,
+      482
+     ],
+     "atlas": [
+      998,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_3",
+     "row": 2,
+     "col": 9,
+     "sheet": [
+      3620,
+      1280,
+      347,
+      474
+     ],
+     "atlas": [
+      1094,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_4",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      38,
+      1855,
+      324,
+      486
+     ],
+     "atlas": [
+      1190,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_5",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      438,
+      1853,
+      330,
+      490
+     ],
+     "atlas": [
+      1286,
+      2596,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_6",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      833,
+      1860,
+      326,
+      482
+     ],
+     "atlas": [
+      198,
+      2597,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_lookaround_7",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      1232,
+      1867,
+      347,
+      474
+     ],
+     "atlas": [
+      294,
+      2597,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_nod_0",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      1632,
+      1858,
+      343,
+      483
+     ],
+     "atlas": [
+      390,
+      2597,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_nod_1",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      2011,
+      1881,
+      358,
+      461
+     ],
+     "atlas": [
+      486,
+      2597,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_nod_2",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      2407,
+      1892,
+      363,
+      449
+     ],
+     "atlas": [
+      2,
+      2627,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_nod_3",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      2810,
+      1867,
+      352,
+      474
+     ],
+     "atlas": [
+      98,
+      2627,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_nod_4",
+     "row": 3,
+     "col": 8,
+     "sheet": [
+      3205,
+      1883,
+      359,
+      458
+     ],
+     "atlas": [
+      1657,
+      2658,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_nod_5",
+     "row": 3,
+     "col": 9,
+     "sheet": [
+      3606,
+      1867,
+      352,
+      474
+     ],
+     "atlas": [
+      1753,
+      2658,
+      94,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      40,
+      2445,
+      343,
+      483
+     ],
+     "atlas": [
+      1350,
+      2747,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      485,
+      2445,
+      251,
+      483
+     ],
+     "atlas": [
+      1444,
+      2747,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      836,
+      2475,
+      254,
+      453
+     ],
+     "atlas": [
+      578,
+      2772,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      1293,
+      2443,
+      217,
+      485
+     ],
+     "atlas": [
+      672,
+      2772,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      1659,
+      2443,
+      281,
+      485
+     ],
+     "atlas": [
+      766,
+      2772,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      2089,
+      2443,
+      217,
+      485
+     ],
+     "atlas": [
+      860,
+      2772,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_6",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      2428,
+      2475,
+      254,
+      453
+     ],
+     "atlas": [
+      954,
+      2772,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_spin_7",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      2873,
+      2445,
+      251,
+      483
+     ],
+     "atlas": [
+      1048,
+      2772,
+      92,
+      86
+     ]
+    },
+    {
+     "name": "act_gemini_surprise_0",
+     "row": 4,
+     "col": 8,
+     "sheet": [
+      3218,
+      2478,
+      356,
+      451
+     ],
+     "atlas": [
+      1355,
+      1490,
+      96,
+      94
+     ]
+    },
+    {
+     "name": "act_gemini_surprise_1",
+     "row": 4,
+     "col": 9,
+     "sheet": [
+      3615,
+      2360,
+      354,
+      523
+     ],
+     "atlas": [
+      220,
+      1522,
+      96,
+      94
+     ]
+    },
+    {
+     "name": "act_gemini_surprise_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      28,
+      2994,
+      364,
+      499
+     ],
+     "atlas": [
+      2,
+      1524,
+      96,
+      94
+     ]
+    },
+    {
+     "name": "act_gemini_surprise_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      420,
+      3045,
+      375,
+      470
+     ],
+     "atlas": [
+      100,
+      1524,
+      96,
+      94
+     ]
+    },
+    {
+     "name": "act_gemini_surprise_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      820,
+      3021,
+      366,
+      494
+     ],
+     "atlas": [
+      1825,
+      1556,
+      96,
+      94
+     ]
+    },
+    {
+     "name": "act_gemini_surprise_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      1224,
+      3026,
+      367,
+      489
+     ],
+     "atlas": [
+      1923,
+      1556,
+      96,
+      94
+     ]
+    },
+    {
+     "name": "act_gemini_sway_0",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      1606,
+      3026,
+      365,
+      494
+     ],
+     "atlas": [
+      1917,
+      2393,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_sway_1",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      2013,
+      3010,
+      347,
+      494
+     ],
+     "atlas": [
+      682,
+      2419,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_sway_2",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      2400,
+      3035,
+      368,
+      485
+     ],
+     "atlas": [
+      788,
+      2419,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_sway_3",
+     "row": 5,
+     "col": 7,
+     "sheet": [
+      2822,
+      3056,
+      353,
+      460
+     ],
+     "atlas": [
+      894,
+      2419,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_sway_4",
+     "row": 5,
+     "col": 8,
+     "sheet": [
+      3198,
+      3026,
+      365,
+      494
+     ],
+     "atlas": [
+      1000,
+      2419,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_sway_5",
+     "row": 5,
+     "col": 9,
+     "sheet": [
+      3605,
+      3010,
+      347,
+      494
+     ],
+     "atlas": [
+      1106,
+      2419,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_sway_6",
+     "row": 6,
+     "col": 0,
+     "sheet": [
+      12,
+      3622,
+      368,
+      485
+     ],
+     "atlas": [
+      1212,
+      2419,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_sway_7",
+     "row": 6,
+     "col": 1,
+     "sheet": [
+      434,
+      3643,
+      353,
+      460
+     ],
+     "atlas": [
+      1318,
+      2419,
+      104,
+      87
+     ]
+    },
+    {
+     "name": "act_gemini_tilt_0",
+     "row": 6,
+     "col": 2,
+     "sheet": [
+      836,
+      3619,
+      343,
+      483
+     ],
+     "atlas": [
+      876,
+      2239,
+      104,
+      88
+     ]
+    },
+    {
+     "name": "act_gemini_tilt_1",
+     "row": 6,
+     "col": 3,
+     "sheet": [
+      1225,
+      3639,
+      360,
+      467
+     ],
+     "atlas": [
+      982,
+      2239,
+      104,
+      88
+     ]
+    },
+    {
+     "name": "act_gemini_tilt_2",
+     "row": 6,
+     "col": 4,
+     "sheet": [
+      1625,
+      3630,
+      357,
+      476
+     ],
+     "atlas": [
+      1088,
+      2239,
+      104,
+      88
+     ]
+    },
+    {
+     "name": "act_gemini_tilt_3",
+     "row": 6,
+     "col": 5,
+     "sheet": [
+      2020,
+      3627,
+      363,
+      481
+     ],
+     "atlas": [
+      1194,
+      2239,
+      104,
+      88
+     ]
+    },
+    {
+     "name": "act_gemini_tilt_4",
+     "row": 6,
+     "col": 6,
+     "sheet": [
+      2419,
+      3628,
+      361,
+      479
+     ],
+     "atlas": [
+      1300,
+      2239,
+      104,
+      88
+     ]
+    },
+    {
+     "name": "act_gemini_tilt_5",
+     "row": 6,
+     "col": 7,
+     "sheet": [
+      2818,
+      3629,
+      359,
+      478
+     ],
+     "atlas": [
+      516,
+      2240,
+      104,
+      88
+     ]
+    }
+   ],
+   "actions": {
+    "choose": [
+     "act_gemini_choose_0",
+     "act_gemini_choose_1",
+     "act_gemini_choose_2",
+     "act_gemini_choose_3",
+     "act_gemini_choose_4",
+     "act_gemini_choose_5",
+     "act_gemini_choose_6",
+     "act_gemini_choose_7",
+     "act_gemini_choose_8",
+     "act_gemini_choose_9"
+    ],
+    "hop": [
+     "act_gemini_hop_0",
+     "act_gemini_hop_1",
+     "act_gemini_hop_2",
+     "act_gemini_hop_3",
+     "act_gemini_hop_4",
+     "act_gemini_hop_5",
+     "act_gemini_hop_6",
+     "act_gemini_hop_7"
+    ],
+    "idle": [
+     "act_gemini_idle_0",
+     "act_gemini_idle_1",
+     "act_gemini_idle_2",
+     "act_gemini_idle_3",
+     "act_gemini_idle_4",
+     "act_gemini_idle_5",
+     "act_gemini_idle_6",
+     "act_gemini_idle_7"
+    ],
+    "lookaround": [
+     "act_gemini_lookaround_0",
+     "act_gemini_lookaround_1",
+     "act_gemini_lookaround_2",
+     "act_gemini_lookaround_3",
+     "act_gemini_lookaround_4",
+     "act_gemini_lookaround_5",
+     "act_gemini_lookaround_6",
+     "act_gemini_lookaround_7"
+    ],
+    "nod": [
+     "act_gemini_nod_0",
+     "act_gemini_nod_1",
+     "act_gemini_nod_2",
+     "act_gemini_nod_3",
+     "act_gemini_nod_4",
+     "act_gemini_nod_5"
+    ],
+    "spin": [
+     "act_gemini_spin_0",
+     "act_gemini_spin_1",
+     "act_gemini_spin_2",
+     "act_gemini_spin_3",
+     "act_gemini_spin_4",
+     "act_gemini_spin_5",
+     "act_gemini_spin_6",
+     "act_gemini_spin_7"
+    ],
+    "surprise": [
+     "act_gemini_surprise_0",
+     "act_gemini_surprise_1",
+     "act_gemini_surprise_2",
+     "act_gemini_surprise_3",
+     "act_gemini_surprise_4",
+     "act_gemini_surprise_5"
+    ],
+    "sway": [
+     "act_gemini_sway_0",
+     "act_gemini_sway_1",
+     "act_gemini_sway_2",
+     "act_gemini_sway_3",
+     "act_gemini_sway_4",
+     "act_gemini_sway_5",
+     "act_gemini_sway_6",
+     "act_gemini_sway_7"
+    ],
+    "tilt": [
+     "act_gemini_tilt_0",
+     "act_gemini_tilt_1",
+     "act_gemini_tilt_2",
+     "act_gemini_tilt_3",
+     "act_gemini_tilt_4",
+     "act_gemini_tilt_5"
+    ]
+   }
+  },
+  "q版/本鲸扮小克.png": {
+   "cell": [
+    405,
+    593
+   ],
+   "cols": 8,
+   "rows": 12,
+   "pad": 12,
+   "margin": 12,
+   "frames": [
+    {
+     "name": "act_bigfish_bow_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      78,
+      99,
+      323,
+      497
+     ],
+     "atlas": [
+      1682,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      494,
+      114,
+      328,
+      483
+     ],
+     "atlas": [
+      1768,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      898,
+      119,
+      328,
+      477
+     ],
+     "atlas": [
+      1854,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      1312,
+      136,
+      335,
+      461
+     ],
+     "atlas": [
+      1940,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      1728,
+      140,
+      336,
+      457
+     ],
+     "atlas": [
+      2,
+      3502,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      2146,
+      136,
+      335,
+      461
+     ],
+     "atlas": [
+      88,
+      3502,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      2566,
+      119,
+      328,
+      477
+     ],
+     "atlas": [
+      776,
+      3502,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_bow_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      2997,
+      99,
+      323,
+      497
+     ],
+     "atlas": [
+      862,
+      3502,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      79,
+      706,
+      318,
+      495
+     ],
+     "atlas": [
+      174,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      495,
+      693,
+      321,
+      508
+     ],
+     "atlas": [
+      260,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      909,
+      712,
+      327,
+      492
+     ],
+     "atlas": [
+      346,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      1331,
+      698,
+      316,
+      501
+     ],
+     "atlas": [
+      432,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      1746,
+      714,
+      321,
+      488
+     ],
+     "atlas": [
+      518,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      2163,
+      693,
+      321,
+      508
+     ],
+     "atlas": [
+      604,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      2577,
+      712,
+      327,
+      492
+     ],
+     "atlas": [
+      690,
+      3463,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_eat_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      2998,
+      703,
+      318,
+      495
+     ],
+     "atlas": [
+      1080,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      72,
+      1353,
+      338,
+      454
+     ],
+     "atlas": [
+      1654,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      434,
+      1277,
+      350,
+      472
+     ],
+     "atlas": [
+      1744,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      849,
+      1267,
+      355,
+      460
+     ],
+     "atlas": [
+      1834,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      1269,
+      1271,
+      347,
+      442
+     ],
+     "atlas": [
+      1924,
+      3098,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      1680,
+      1280,
+      360,
+      447
+     ],
+     "atlas": [
+      1654,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      2098,
+      1298,
+      359,
+      451
+     ],
+     "atlas": [
+      1744,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      2571,
+      1367,
+      343,
+      439
+     ],
+     "atlas": [
+      1834,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_hop_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      2999,
+      1300,
+      320,
+      507
+     ],
+     "atlas": [
+      1924,
+      3204,
+      88,
+      104
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      78,
+      1914,
+      323,
+      497
+     ],
+     "atlas": [
+      1716,
+      3403,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      496,
+      1910,
+      322,
+      502
+     ],
+     "atlas": [
+      1802,
+      3403,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      913,
+      1908,
+      321,
+      504
+     ],
+     "atlas": [
+      1888,
+      3403,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      1330,
+      1910,
+      322,
+      502
+     ],
+     "atlas": [
+      2,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      1746,
+      1914,
+      323,
+      497
+     ],
+     "atlas": [
+      88,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      2164,
+      1919,
+      324,
+      493
+     ],
+     "atlas": [
+      822,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_6",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      2579,
+      1921,
+      326,
+      491
+     ],
+     "atlas": [
+      908,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_idle_7",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      2997,
+      1919,
+      325,
+      493
+     ],
+     "atlas": [
+      994,
+      3410,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      78,
+      2519,
+      323,
+      497
+     ],
+     "atlas": [
+      1166,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      494,
+      2531,
+      327,
+      485
+     ],
+     "atlas": [
+      1252,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      909,
+      2546,
+      332,
+      471
+     ],
+     "atlas": [
+      1338,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      1329,
+      2527,
+      325,
+      490
+     ],
+     "atlas": [
+      1424,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      1744,
+      2541,
+      330,
+      476
+     ],
+     "atlas": [
+      1510,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_nod_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      2163,
+      2519,
+      323,
+      497
+     ],
+     "atlas": [
+      1596,
+      3495,
+      84,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_0",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      2579,
+      2534,
+      328,
+      483
+     ],
+     "atlas": [
+      1116,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_1",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      2982,
+      2544,
+      340,
+      473
+     ],
+     "atlas": [
+      1212,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_2",
+     "row": 5,
+     "col": 0,
+     "sheet": [
+      83,
+      3110,
+      326,
+      512
+     ],
+     "atlas": [
+      1308,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_3",
+     "row": 5,
+     "col": 1,
+     "sheet": [
+      494,
+      3119,
+      330,
+      502
+     ],
+     "atlas": [
+      1404,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_4",
+     "row": 5,
+     "col": 2,
+     "sheet": [
+      907,
+      3124,
+      331,
+      497
+     ],
+     "atlas": [
+      1500,
+      3311,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_point_5",
+     "row": 5,
+     "col": 3,
+     "sheet": [
+      1323,
+      3127,
+      332,
+      495
+     ],
+     "atlas": [
+      2,
+      3318,
+      94,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_0",
+     "row": 5,
+     "col": 4,
+     "sheet": [
+      1745,
+      3134,
+      327,
+      488
+     ],
+     "atlas": [
+      558,
+      3371,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_1",
+     "row": 5,
+     "col": 5,
+     "sheet": [
+      2161,
+      3132,
+      323,
+      489
+     ],
+     "atlas": [
+      646,
+      3371,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_2",
+     "row": 5,
+     "col": 6,
+     "sheet": [
+      2577,
+      3139,
+      326,
+      482
+     ],
+     "atlas": [
+      734,
+      3371,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_3",
+     "row": 5,
+     "col": 7,
+     "sheet": [
+      2996,
+      3144,
+      328,
+      478
+     ],
+     "atlas": [
+      1100,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_4",
+     "row": 6,
+     "col": 0,
+     "sheet": [
+      71,
+      3747,
+      327,
+      480
+     ],
+     "atlas": [
+      1188,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_sad_5",
+     "row": 6,
+     "col": 1,
+     "sheet": [
+      491,
+      3749,
+      328,
+      478
+     ],
+     "atlas": [
+      1276,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_0",
+     "row": 6,
+     "col": 2,
+     "sheet": [
+      912,
+      3729,
+      323,
+      497
+     ],
+     "atlas": [
+      98,
+      3318,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_1",
+     "row": 6,
+     "col": 3,
+     "sheet": [
+      1308,
+      3716,
+      353,
+      515
+     ],
+     "atlas": [
+      824,
+      3318,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_2",
+     "row": 6,
+     "col": 4,
+     "sheet": [
+      1707,
+      3716,
+      353,
+      515
+     ],
+     "atlas": [
+      916,
+      3318,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_3",
+     "row": 6,
+     "col": 5,
+     "sheet": [
+      2142,
+      3717,
+      351,
+      514
+     ],
+     "atlas": [
+      1008,
+      3318,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_4",
+     "row": 6,
+     "col": 6,
+     "sheet": [
+      2546,
+      3718,
+      348,
+      512
+     ],
+     "atlas": [
+      190,
+      3371,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_5",
+     "row": 6,
+     "col": 7,
+     "sheet": [
+      2975,
+      3719,
+      344,
+      509
+     ],
+     "atlas": [
+      282,
+      3371,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_6",
+     "row": 7,
+     "col": 0,
+     "sheet": [
+      52,
+      4325,
+      341,
+      507
+     ],
+     "atlas": [
+      374,
+      3371,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shake_7",
+     "row": 7,
+     "col": 1,
+     "sheet": [
+      472,
+      4326,
+      338,
+      505
+     ],
+     "atlas": [
+      466,
+      3371,
+      90,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shiver_0",
+     "row": 7,
+     "col": 2,
+     "sheet": [
+      891,
+      4321,
+      331,
+      512
+     ],
+     "atlas": [
+      1364,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shiver_1",
+     "row": 7,
+     "col": 3,
+     "sheet": [
+      1319,
+      4328,
+      334,
+      505
+     ],
+     "atlas": [
+      1452,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shiver_2",
+     "row": 7,
+     "col": 4,
+     "sheet": [
+      1727,
+      4321,
+      330,
+      511
+     ],
+     "atlas": [
+      1540,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_shiver_3",
+     "row": 7,
+     "col": 5,
+     "sheet": [
+      2153,
+      4329,
+      333,
+      504
+     ],
+     "atlas": [
+      1628,
+      3403,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_0",
+     "row": 7,
+     "col": 6,
+     "sheet": [
+      2580,
+      4334,
+      323,
+      497
+     ],
+     "atlas": [
+      948,
+      3502,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_1",
+     "row": 7,
+     "col": 7,
+     "sheet": [
+      3041,
+      4334,
+      236,
+      497
+     ],
+     "atlas": [
+      174,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_2",
+     "row": 8,
+     "col": 0,
+     "sheet": [
+      48,
+      4948,
+      268,
+      488
+     ],
+     "atlas": [
+      258,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_3",
+     "row": 8,
+     "col": 1,
+     "sheet": [
+      530,
+      4930,
+      232,
+      506
+     ],
+     "atlas": [
+      342,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_4",
+     "row": 8,
+     "col": 2,
+     "sheet": [
+      912,
+      4930,
+      301,
+      506
+     ],
+     "atlas": [
+      426,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_5",
+     "row": 8,
+     "col": 3,
+     "sheet": [
+      1364,
+      4930,
+      232,
+      506
+     ],
+     "atlas": [
+      510,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_6",
+     "row": 8,
+     "col": 4,
+     "sheet": [
+      1716,
+      4948,
+      268,
+      488
+     ],
+     "atlas": [
+      594,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_spin_7",
+     "row": 8,
+     "col": 5,
+     "sheet": [
+      2207,
+      4939,
+      236,
+      497
+     ],
+     "atlas": [
+      678,
+      3555,
+      82,
+      90
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_0",
+     "row": 8,
+     "col": 6,
+     "sheet": [
+      2574,
+      4973,
+      335,
+      464
+     ],
+     "atlas": [
+      2,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_1",
+     "row": 8,
+     "col": 7,
+     "sheet": [
+      3003,
+      4852,
+      313,
+      540
+     ],
+     "atlas": [
+      90,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_2",
+     "row": 9,
+     "col": 0,
+     "sheet": [
+      80,
+      5504,
+      322,
+      515
+     ],
+     "atlas": [
+      178,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_3",
+     "row": 9,
+     "col": 1,
+     "sheet": [
+      491,
+      5556,
+      332,
+      486
+     ],
+     "atlas": [
+      852,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_4",
+     "row": 9,
+     "col": 2,
+     "sheet": [
+      909,
+      5531,
+      324,
+      510
+     ],
+     "atlas": [
+      940,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_surprise_5",
+     "row": 9,
+     "col": 3,
+     "sheet": [
+      1332,
+      5536,
+      325,
+      505
+     ],
+     "atlas": [
+      1028,
+      3218,
+      86,
+      98
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_0",
+     "row": 9,
+     "col": 4,
+     "sheet": [
+      1729,
+      5537,
+      355,
+      513
+     ],
+     "atlas": [
+      1116,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_1",
+     "row": 9,
+     "col": 5,
+     "sheet": [
+      2156,
+      5521,
+      335,
+      512
+     ],
+     "atlas": [
+      1212,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_2",
+     "row": 9,
+     "col": 6,
+     "sheet": [
+      2566,
+      5549,
+      349,
+      497
+     ],
+     "atlas": [
+      1308,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_3",
+     "row": 9,
+     "col": 7,
+     "sheet": [
+      2994,
+      5569,
+      331,
+      473
+     ],
+     "atlas": [
+      1404,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_4",
+     "row": 10,
+     "col": 0,
+     "sheet": [
+      61,
+      6142,
+      355,
+      513
+     ],
+     "atlas": [
+      1500,
+      3218,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_5",
+     "row": 10,
+     "col": 1,
+     "sheet": [
+      488,
+      6126,
+      335,
+      512
+     ],
+     "atlas": [
+      266,
+      3278,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_6",
+     "row": 10,
+     "col": 2,
+     "sheet": [
+      898,
+      6154,
+      349,
+      497
+     ],
+     "atlas": [
+      362,
+      3278,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_sway_7",
+     "row": 10,
+     "col": 3,
+     "sheet": [
+      1326,
+      6174,
+      331,
+      473
+     ],
+     "atlas": [
+      458,
+      3278,
+      94,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_0",
+     "row": 10,
+     "col": 4,
+     "sheet": [
+      1730,
+      6149,
+      332,
+      497
+     ],
+     "atlas": [
+      554,
+      3278,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_1",
+     "row": 10,
+     "col": 5,
+     "sheet": [
+      2142,
+      6142,
+      342,
+      508
+     ],
+     "atlas": [
+      644,
+      3278,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_2",
+     "row": 10,
+     "col": 6,
+     "sheet": [
+      2540,
+      6149,
+      356,
+      497
+     ],
+     "atlas": [
+      734,
+      3278,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_3",
+     "row": 10,
+     "col": 7,
+     "sheet": [
+      2951,
+      6149,
+      369,
+      501
+     ],
+     "atlas": [
+      1596,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_4",
+     "row": 11,
+     "col": 0,
+     "sheet": [
+      62,
+      6754,
+      332,
+      497
+     ],
+     "atlas": [
+      1686,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_5",
+     "row": 11,
+     "col": 1,
+     "sheet": [
+      474,
+      6747,
+      342,
+      508
+     ],
+     "atlas": [
+      1776,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_6",
+     "row": 11,
+     "col": 2,
+     "sheet": [
+      872,
+      6754,
+      356,
+      497
+     ],
+     "atlas": [
+      1866,
+      3310,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "act_bigfish_wave_7",
+     "row": 11,
+     "col": 3,
+     "sheet": [
+      1283,
+      6754,
+      369,
+      501
+     ],
+     "atlas": [
+      1956,
+      3310,
+      88,
+      91
+     ]
+    }
+   ],
+   "formOf": "whale",
+   "charId": "bigfish",
+   "actions": {
+    "bow": [
+     "act_bigfish_bow_0",
+     "act_bigfish_bow_1",
+     "act_bigfish_bow_2",
+     "act_bigfish_bow_3",
+     "act_bigfish_bow_4",
+     "act_bigfish_bow_5",
+     "act_bigfish_bow_6",
+     "act_bigfish_bow_7"
+    ],
+    "eat": [
+     "act_bigfish_eat_0",
+     "act_bigfish_eat_1",
+     "act_bigfish_eat_2",
+     "act_bigfish_eat_3",
+     "act_bigfish_eat_4",
+     "act_bigfish_eat_5",
+     "act_bigfish_eat_6",
+     "act_bigfish_eat_7"
+    ],
+    "hop": [
+     "act_bigfish_hop_0",
+     "act_bigfish_hop_1",
+     "act_bigfish_hop_2",
+     "act_bigfish_hop_3",
+     "act_bigfish_hop_4",
+     "act_bigfish_hop_5",
+     "act_bigfish_hop_6",
+     "act_bigfish_hop_7"
+    ],
+    "idle": [
+     "act_bigfish_idle_0",
+     "act_bigfish_idle_1",
+     "act_bigfish_idle_2",
+     "act_bigfish_idle_3",
+     "act_bigfish_idle_4",
+     "act_bigfish_idle_5",
+     "act_bigfish_idle_6",
+     "act_bigfish_idle_7"
+    ],
+    "nod": [
+     "act_bigfish_nod_0",
+     "act_bigfish_nod_1",
+     "act_bigfish_nod_2",
+     "act_bigfish_nod_3",
+     "act_bigfish_nod_4",
+     "act_bigfish_nod_5"
+    ],
+    "point": [
+     "act_bigfish_point_0",
+     "act_bigfish_point_1",
+     "act_bigfish_point_2",
+     "act_bigfish_point_3",
+     "act_bigfish_point_4",
+     "act_bigfish_point_5"
+    ],
+    "sad": [
+     "act_bigfish_sad_0",
+     "act_bigfish_sad_1",
+     "act_bigfish_sad_2",
+     "act_bigfish_sad_3",
+     "act_bigfish_sad_4",
+     "act_bigfish_sad_5"
+    ],
+    "shake": [
+     "act_bigfish_shake_0",
+     "act_bigfish_shake_1",
+     "act_bigfish_shake_2",
+     "act_bigfish_shake_3",
+     "act_bigfish_shake_4",
+     "act_bigfish_shake_5",
+     "act_bigfish_shake_6",
+     "act_bigfish_shake_7"
+    ],
+    "shiver": [
+     "act_bigfish_shiver_0",
+     "act_bigfish_shiver_1",
+     "act_bigfish_shiver_2",
+     "act_bigfish_shiver_3"
+    ],
+    "spin": [
+     "act_bigfish_spin_0",
+     "act_bigfish_spin_1",
+     "act_bigfish_spin_2",
+     "act_bigfish_spin_3",
+     "act_bigfish_spin_4",
+     "act_bigfish_spin_5",
+     "act_bigfish_spin_6",
+     "act_bigfish_spin_7"
+    ],
+    "surprise": [
+     "act_bigfish_surprise_0",
+     "act_bigfish_surprise_1",
+     "act_bigfish_surprise_2",
+     "act_bigfish_surprise_3",
+     "act_bigfish_surprise_4",
+     "act_bigfish_surprise_5"
+    ],
+    "sway": [
+     "act_bigfish_sway_0",
+     "act_bigfish_sway_1",
+     "act_bigfish_sway_2",
+     "act_bigfish_sway_3",
+     "act_bigfish_sway_4",
+     "act_bigfish_sway_5",
+     "act_bigfish_sway_6",
+     "act_bigfish_sway_7"
+    ],
+    "wave": [
+     "act_bigfish_wave_0",
+     "act_bigfish_wave_1",
+     "act_bigfish_wave_2",
+     "act_bigfish_wave_3",
+     "act_bigfish_wave_4",
+     "act_bigfish_wave_5",
+     "act_bigfish_wave_6",
+     "act_bigfish_wave_7"
+    ]
+   }
+  },
+  "行走/walk.png": {
+   "cell": [
+    98,
+    96
+   ],
+   "cols": 8,
+   "rows": 5,
+   "pad": 2,
+   "margin": 2,
+   "frames": [
+    {
+     "name": "walk_whale_0",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      6,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      791,
+      330,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_whale_1",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      106,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      883,
+      330,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_whale_2",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      206,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      2,
+      422,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_whale_3",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      306,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      94,
+      422,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_whale_4",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      406,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      186,
+      422,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_whale_5",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      506,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      278,
+      422,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_whale_6",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      606,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      370,
+      422,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_whale_7",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      706,
+      10,
+      90,
+      88
+     ],
+     "atlas": [
+      462,
+      422,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_claude_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      5,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      707,
+      180,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_claude_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      105,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      801,
+      180,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_claude_2",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      205,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      895,
+      180,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_claude_3",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      305,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      2,
+      330,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_claude_4",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      405,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      96,
+      330,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_claude_5",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      505,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      190,
+      330,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_claude_6",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      605,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      284,
+      330,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_claude_7",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      705,
+      106,
+      92,
+      90
+     ],
+     "atlas": [
+      378,
+      330,
+      92,
+      90
+     ]
+    },
+    {
+     "name": "walk_gemini_0",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      8,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      442,
+      598,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_gemini_1",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      108,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      530,
+      598,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_gemini_2",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      208,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      618,
+      598,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_gemini_3",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      308,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      706,
+      598,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_gemini_4",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      408,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      794,
+      598,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_gemini_5",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      508,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      882,
+      598,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_gemini_6",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      608,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      2,
+      684,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_gemini_7",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      708,
+      210,
+      86,
+      84
+     ],
+     "atlas": [
+      90,
+      684,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_bigfish_0",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      6,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      918,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_bigfish_1",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      106,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      1010,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_bigfish_2",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      206,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      1102,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_bigfish_3",
+     "row": 3,
+     "col": 3,
+     "sheet": [
+      306,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      1194,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_bigfish_4",
+     "row": 3,
+     "col": 4,
+     "sheet": [
+      406,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      1286,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_bigfish_5",
+     "row": 3,
+     "col": 5,
+     "sheet": [
+      506,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      1378,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_bigfish_6",
+     "row": 3,
+     "col": 6,
+     "sheet": [
+      606,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      1470,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_bigfish_7",
+     "row": 3,
+     "col": 7,
+     "sheet": [
+      706,
+      304,
+      90,
+      88
+     ],
+     "atlas": [
+      1562,
+      3128,
+      90,
+      88
+     ]
+    },
+    {
+     "name": "walk_doubao_big_0",
+     "row": 4,
+     "col": 0,
+     "sheet": [
+      8,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      618,
+      770,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_doubao_big_1",
+     "row": 4,
+     "col": 1,
+     "sheet": [
+      108,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      706,
+      770,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_doubao_big_2",
+     "row": 4,
+     "col": 2,
+     "sheet": [
+      208,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      794,
+      770,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_doubao_big_3",
+     "row": 4,
+     "col": 3,
+     "sheet": [
+      308,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      882,
+      770,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_doubao_big_4",
+     "row": 4,
+     "col": 4,
+     "sheet": [
+      408,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      2,
+      856,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_doubao_big_5",
+     "row": 4,
+     "col": 5,
+     "sheet": [
+      508,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      90,
+      856,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_doubao_big_6",
+     "row": 4,
+     "col": 6,
+     "sheet": [
+      608,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      178,
+      856,
+      86,
+      84
+     ]
+    },
+    {
+     "name": "walk_doubao_big_7",
+     "row": 4,
+     "col": 7,
+     "sheet": [
+      708,
+      406,
+      86,
+      84
+     ],
+     "atlas": [
+      266,
+      856,
+      86,
+      84
+     ]
+    }
+   ]
+  },
+  "头像/portraits.png": {
+   "cell": [
+    70,
+    70
+   ],
+   "cols": 10,
+   "rows": 2,
+   "pad": 2,
+   "margin": 2,
+   "frames": [
+    {
+     "name": "p_bigfish",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      5,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      852,
+      3128,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_claude_dizzy",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      77,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      948,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_claude_neutral",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      149,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      882,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_claude_petri",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      221,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      2,
+      942,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_doubao_blink",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      293,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      618,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_doubao_neutral",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      365,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      552,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_gemini",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      437,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      134,
+      942,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_gpt_haughty",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      509,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      750,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_gpt_neutral",
+     "row": 0,
+     "col": 8,
+     "sheet": [
+      581,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      684,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_gpt_rage",
+     "row": 0,
+     "col": 9,
+     "sheet": [
+      653,
+      8,
+      64,
+      64
+     ],
+     "atlas": [
+      816,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_whale_neutral",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      5,
+      80,
+      64,
+      64
+     ],
+     "atlas": [
+      354,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_whale_shout",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      77,
+      80,
+      64,
+      64
+     ],
+     "atlas": [
+      420,
+      856,
+      64,
+      64
+     ]
+    },
+    {
+     "name": "p_whale_think",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      149,
+      80,
+      64,
+      64
+     ],
+     "atlas": [
+      486,
+      856,
+      64,
+      64
+     ]
+    }
+   ]
+  },
+  "变体/variants.png": {
+   "cell": [
+    143,
+    182
+   ],
+   "cols": 10,
+   "rows": 4,
+   "pad": 2,
+   "margin": 2,
+   "frames": [
+    {
+     "name": "bigfish_big_blink",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      8,
+      36,
+      131,
+      148
+     ],
+     "atlas": [
+      454,
+      3128,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_big_idle",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      153,
+      36,
+      131,
+      148
+     ],
+     "atlas": [
+      321,
+      3128,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_big_point",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      298,
+      36,
+      130,
+      148
+     ],
+     "atlas": [
+      720,
+      3128,
+      130,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_big_wave",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      443,
+      36,
+      131,
+      148
+     ],
+     "atlas": [
+      587,
+      3128,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "bigfish_blink",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      614,
+      96,
+      78,
+      88
+     ],
+     "atlas": [
+      82,
+      3128,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "bigfish_idle",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      759,
+      96,
+      78,
+      88
+     ],
+     "atlas": [
+      2,
+      3128,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "bigfish_point",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      905,
+      96,
+      77,
+      88
+     ],
+     "atlas": [
+      242,
+      3128,
+      77,
+      88
+     ]
+    },
+    {
+     "name": "bigfish_wave",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      1049,
+      96,
+      78,
+      88
+     ],
+     "atlas": [
+      162,
+      3128,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "claude_front_0",
+     "row": 0,
+     "col": 8,
+     "sheet": [
+      1191,
+      94,
+      85,
+      90
+     ],
+     "atlas": [
+      404,
+      180,
+      85,
+      90
+     ]
+    },
+    {
+     "name": "claude_front_1",
+     "row": 0,
+     "col": 9,
+     "sheet": [
+      1335,
+      94,
+      86,
+      90
+     ],
+     "atlas": [
+      491,
+      180,
+      86,
+      90
+     ]
+    },
+    {
+     "name": "claude_side_0",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      42,
+      278,
+      62,
+      90
+     ],
+     "atlas": [
+      579,
+      180,
+      62,
+      90
+     ]
+    },
+    {
+     "name": "claude_side_1",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      187,
+      278,
+      62,
+      90
+     ],
+     "atlas": [
+      643,
+      180,
+      62,
+      90
+     ]
+    },
+    {
+     "name": "doubao_cage_0",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      346,
+      284,
+      35,
+      84
+     ],
+     "atlas": [
+      554,
+      422,
+      35,
+      84
+     ]
+    },
+    {
+     "name": "doubao_cage_1",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      491,
+      284,
+      35,
+      84
+     ],
+     "atlas": [
+      591,
+      422,
+      35,
+      84
+     ]
+    },
+    {
+     "name": "gemini_front_0",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      609,
+      284,
+      88,
+      84
+     ],
+     "atlas": [
+      846,
+      422,
+      88,
+      84
+     ]
+    },
+    {
+     "name": "gemini_front_1",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      754,
+      284,
+      88,
+      84
+     ],
+     "atlas": [
+      2,
+      512,
+      88,
+      84
+     ]
+    },
+    {
+     "name": "gemini_side_0",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      913,
+      284,
+      61,
+      84
+     ],
+     "atlas": [
+      92,
+      512,
+      61,
+      84
+     ]
+    },
+    {
+     "name": "gemini_side_1",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      1060,
+      284,
+      56,
+      84
+     ],
+     "atlas": [
+      155,
+      512,
+      56,
+      84
+     ]
+    },
+    {
+     "name": "gpt_boss_blink",
+     "row": 1,
+     "col": 8,
+     "sheet": [
+      1167,
+      192,
+      132,
+      176
+     ],
+     "atlas": [
+      136,
+      2,
+      132,
+      176
+     ]
+    },
+    {
+     "name": "gpt_boss_cast0",
+     "row": 1,
+     "col": 9,
+     "sheet": [
+      1310,
+      192,
+      137,
+      176
+     ],
+     "atlas": [
+      404,
+      2,
+      137,
+      176
+     ]
+    },
+    {
+     "name": "gpt_boss_cast1",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      10,
+      376,
+      127,
+      176
+     ],
+     "atlas": [
+      543,
+      2,
+      127,
+      176
+     ]
+    },
+    {
+     "name": "gpt_boss_idle",
+     "row": 2,
+     "col": 1,
+     "sheet": [
+      152,
+      376,
+      132,
+      176
+     ],
+     "atlas": [
+      2,
+      2,
+      132,
+      176
+     ]
+    },
+    {
+     "name": "gpt_boss_rage",
+     "row": 2,
+     "col": 2,
+     "sheet": [
+      297,
+      376,
+      132,
+      176
+     ],
+     "atlas": [
+      270,
+      2,
+      132,
+      176
+     ]
+    },
+    {
+     "name": "gpt_fly_0",
+     "row": 2,
+     "col": 3,
+     "sheet": [
+      474,
+      456,
+      69,
+      96
+     ],
+     "atlas": [
+      267,
+      180,
+      69,
+      96
+     ]
+    },
+    {
+     "name": "gpt_fly_1",
+     "row": 2,
+     "col": 4,
+     "sheet": [
+      621,
+      456,
+      64,
+      96
+     ],
+     "atlas": [
+      338,
+      180,
+      64,
+      96
+     ]
+    },
+    {
+     "name": "whale_big_blink",
+     "row": 2,
+     "col": 5,
+     "sheet": [
+      733,
+      404,
+      131,
+      148
+     ],
+     "atlas": [
+      805,
+      2,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "whale_big_idle",
+     "row": 2,
+     "col": 6,
+     "sheet": [
+      878,
+      404,
+      131,
+      148
+     ],
+     "atlas": [
+      672,
+      2,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "whale_big_point",
+     "row": 2,
+     "col": 7,
+     "sheet": [
+      1023,
+      404,
+      130,
+      148
+     ],
+     "atlas": [
+      135,
+      180,
+      130,
+      148
+     ]
+    },
+    {
+     "name": "whale_big_wave",
+     "row": 2,
+     "col": 8,
+     "sheet": [
+      1168,
+      404,
+      131,
+      148
+     ],
+     "atlas": [
+      2,
+      180,
+      131,
+      148
+     ]
+    },
+    {
+     "name": "whale_blink",
+     "row": 2,
+     "col": 9,
+     "sheet": [
+      1339,
+      464,
+      78,
+      88
+     ],
+     "atlas": [
+      552,
+      330,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "whale_idle",
+     "row": 3,
+     "col": 0,
+     "sheet": [
+      34,
+      648,
+      78,
+      88
+     ],
+     "atlas": [
+      472,
+      330,
+      78,
+      88
+     ]
+    },
+    {
+     "name": "whale_point",
+     "row": 3,
+     "col": 1,
+     "sheet": [
+      180,
+      648,
+      77,
+      88
+     ],
+     "atlas": [
+      712,
+      330,
+      77,
+      88
+     ]
+    },
+    {
+     "name": "whale_wave",
+     "row": 3,
+     "col": 2,
+     "sheet": [
+      324,
+      648,
+      78,
+      88
+     ],
+     "atlas": [
+      632,
+      330,
+      78,
+      88
+     ]
+    }
+   ]
+  },
+  "道具/props.png": {
+   "cell": [
+    29,
+    26
+   ],
+   "cols": 10,
+   "rows": 2,
+   "pad": 2,
+   "margin": 2,
+   "frames": [
+    {
+     "name": "prop_abacus",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      5,
+      14,
+      22,
+      14
+     ],
+     "atlas": [
+      197,
+      3037,
+      22,
+      14
+     ]
+    },
+    {
+     "name": "prop_basket",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      37,
+      11,
+      20,
+      17
+     ],
+     "atlas": [
+      1105,
+      3036,
+      20,
+      17
+     ]
+    },
+    {
+     "name": "prop_book",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      69,
+      13,
+      18,
+      15
+     ],
+     "atlas": [
+      1254,
+      3036,
+      18,
+      15
+     ]
+    },
+    {
+     "name": "prop_bowl",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      98,
+      12,
+      22,
+      16
+     ],
+     "atlas": [
+      1142,
+      3036,
+      22,
+      16
+     ]
+    },
+    {
+     "name": "prop_brush",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      130,
+      16,
+      20,
+      12
+     ],
+     "atlas": [
+      356,
+      3037,
+      20,
+      12
+     ]
+    },
+    {
+     "name": "prop_card",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      162,
+      15,
+      18,
+      13
+     ],
+     "atlas": [
+      280,
+      3037,
+      18,
+      13
+     ]
+    },
+    {
+     "name": "prop_catclock",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      193,
+      9,
+      18,
+      19
+     ],
+     "atlas": [
+      2014,
+      3032,
+      18,
+      19
+     ]
+    },
+    {
+     "name": "prop_eyemask",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      222,
+      19,
+      22,
+      9
+     ],
+     "atlas": [
+      417,
+      3049,
+      22,
+      9
+     ]
+    },
+    {
+     "name": "prop_fan",
+     "row": 0,
+     "col": 8,
+     "sheet": [
+      253,
+      14,
+      23,
+      14
+     ],
+     "atlas": [
+      172,
+      3037,
+      23,
+      14
+     ]
+    },
+    {
+     "name": "prop_hourglass",
+     "row": 0,
+     "col": 9,
+     "sheet": [
+      288,
+      8,
+      15,
+      20
+     ],
+     "atlas": [
+      155,
+      3023,
+      15,
+      20
+     ]
+    },
+    {
+     "name": "prop_magnifier",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      7,
+      38,
+      18,
+      18
+     ],
+     "atlas": [
+      1085,
+      3036,
+      18,
+      18
+     ]
+    },
+    {
+     "name": "prop_phone",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      42,
+      38,
+      11,
+      18
+     ],
+     "atlas": [
+      2034,
+      3032,
+      11,
+      18
+     ]
+    },
+    {
+     "name": "prop_redshoes",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      67,
+      46,
+      22,
+      10
+     ],
+     "atlas": [
+      393,
+      3049,
+      22,
+      10
+     ]
+    },
+    {
+     "name": "prop_scroll",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      98,
+      41,
+      22,
+      15
+     ],
+     "atlas": [
+      1230,
+      3036,
+      22,
+      15
+     ]
+    },
+    {
+     "name": "prop_teacup",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      131,
+      42,
+      19,
+      14
+     ],
+     "atlas": [
+      243,
+      3037,
+      19,
+      14
+     ]
+    }
+   ]
+  },
+  "特效/fx.png": {
+   "cell": [
+    32,
+    26
+   ],
+   "cols": 10,
+   "rows": 3,
+   "pad": 2,
+   "margin": 2,
+   "frames": [
+    {
+     "name": "fx_anger",
+     "row": 0,
+     "col": 0,
+     "sheet": [
+      11,
+      14,
+      14,
+      14
+     ],
+     "atlas": [
+      264,
+      3037,
+      14,
+      14
+     ]
+    },
+    {
+     "name": "fx_bulb",
+     "row": 0,
+     "col": 1,
+     "sheet": [
+      45,
+      11,
+      13,
+      17
+     ],
+     "atlas": [
+      1127,
+      3036,
+      13,
+      17
+     ]
+    },
+    {
+     "name": "fx_dizzy_0",
+     "row": 0,
+     "col": 2,
+     "sheet": [
+      73,
+      18,
+      26,
+      10
+     ],
+     "atlas": [
+      393,
+      3037,
+      26,
+      10
+     ]
+    },
+    {
+     "name": "fx_dizzy_1",
+     "row": 0,
+     "col": 3,
+     "sheet": [
+      107,
+      18,
+      26,
+      10
+     ],
+     "atlas": [
+      421,
+      3037,
+      26,
+      10
+     ]
+    },
+    {
+     "name": "fx_dizzy_2",
+     "row": 0,
+     "col": 4,
+     "sheet": [
+      141,
+      18,
+      26,
+      10
+     ],
+     "atlas": [
+      449,
+      3037,
+      26,
+      10
+     ]
+    },
+    {
+     "name": "fx_dizzy_3",
+     "row": 0,
+     "col": 5,
+     "sheet": [
+      175,
+      18,
+      26,
+      10
+     ],
+     "atlas": [
+      477,
+      3037,
+      26,
+      10
+     ]
+    },
+    {
+     "name": "fx_exclaim",
+     "row": 0,
+     "col": 6,
+     "sheet": [
+      218,
+      12,
+      7,
+      16
+     ],
+     "atlas": [
+      1221,
+      3036,
+      7,
+      16
+     ]
+    },
+    {
+     "name": "fx_gloom",
+     "row": 0,
+     "col": 7,
+     "sheet": [
+      246,
+      14,
+      20,
+      14
+     ],
+     "atlas": [
+      221,
+      3037,
+      20,
+      14
+     ]
+    },
+    {
+     "name": "fx_heart",
+     "row": 0,
+     "col": 8,
+     "sheet": [
+      283,
+      16,
+      13,
+      12
+     ],
+     "atlas": [
+      378,
+      3037,
+      13,
+      12
+     ]
+    },
+    {
+     "name": "fx_question",
+     "row": 0,
+     "col": 9,
+     "sheet": [
+      318,
+      12,
+      11,
+      16
+     ],
+     "atlas": [
+      1208,
+      3036,
+      11,
+      16
+     ]
+    },
+    {
+     "name": "fx_shine",
+     "row": 1,
+     "col": 0,
+     "sheet": [
+      6,
+      46,
+      24,
+      10
+     ],
+     "atlas": [
+      505,
+      3037,
+      24,
+      10
+     ]
+    },
+    {
+     "name": "fx_sparkle_0",
+     "row": 1,
+     "col": 1,
+     "sheet": [
+      45,
+      43,
+      13,
+      13
+     ],
+     "atlas": [
+      300,
+      3037,
+      13,
+      13
+     ]
+    },
+    {
+     "name": "fx_sparkle_1",
+     "row": 1,
+     "col": 2,
+     "sheet": [
+      79,
+      43,
+      13,
+      13
+     ],
+     "atlas": [
+      315,
+      3037,
+      13,
+      13
+     ]
+    },
+    {
+     "name": "fx_sparkle_2",
+     "row": 1,
+     "col": 3,
+     "sheet": [
+      113,
+      43,
+      13,
+      13
+     ],
+     "atlas": [
+      330,
+      3037,
+      13,
+      13
+     ]
+    },
+    {
+     "name": "fx_steam_0",
+     "row": 1,
+     "col": 4,
+     "sheet": [
+      148,
+      40,
+      12,
+      16
+     ],
+     "atlas": [
+      1166,
+      3036,
+      12,
+      16
+     ]
+    },
+    {
+     "name": "fx_steam_1",
+     "row": 1,
+     "col": 5,
+     "sheet": [
+      182,
+      40,
+      12,
+      16
+     ],
+     "atlas": [
+      1180,
+      3036,
+      12,
+      16
+     ]
+    },
+    {
+     "name": "fx_steam_2",
+     "row": 1,
+     "col": 6,
+     "sheet": [
+      216,
+      40,
+      12,
+      16
+     ],
+     "atlas": [
+      1194,
+      3036,
+      12,
+      16
+     ]
+    },
+    {
+     "name": "fx_sweat",
+     "row": 1,
+     "col": 7,
+     "sheet": [
+      251,
+      43,
+      9,
+      13
+     ],
+     "atlas": [
+      345,
+      3037,
+      9,
+      13
+     ]
+    },
+    {
+     "name": "fx_zzz_0",
+     "row": 1,
+     "col": 8,
+     "sheet": [
+      279,
+      36,
+      22,
+      20
+     ],
+     "atlas": [
+      155,
+      2979,
+      22,
+      20
+     ]
+    },
+    {
+     "name": "fx_zzz_1",
+     "row": 1,
+     "col": 9,
+     "sheet": [
+      313,
+      36,
+      22,
+      20
+     ],
+     "atlas": [
+      155,
+      3001,
+      22,
+      20
+     ]
+    },
+    {
+     "name": "fx_zzz_2",
+     "row": 2,
+     "col": 0,
+     "sheet": [
+      7,
+      64,
+      22,
+      20
+     ],
+     "atlas": [
+      2014,
+      3010,
+      22,
+      20
+     ]
+    }
+   ]
+  }
+ }
+}

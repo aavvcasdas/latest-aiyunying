@@ -1,0 +1,26 @@
+{
+ "measured": false,
+ "method": "背走样板规划轴：本鲸 walkAway 走远、本鲸扮小克 backWalkBy 斜行走远、本鲸背向站立，无配音，只出无声样片。",
+ "beat": null,
+ "source": {
+  "script": "台词.txt",
+  "script_sha256": "a83473f50bc01c7659dca045b566eed41f0a142d55284f06021cf99c46e93847"
+ },
+ "lines": [
+  {
+   "text": "本鲸 · 背走（走远）",
+   "start": 0.0,
+   "end": 5.0
+  },
+  {
+   "text": "本鲸扮小克 · 背走（斜行走远）",
+   "start": 5.0,
+   "end": 10.0
+  },
+  {
+   "text": "本鲸 · 背向站立",
+   "start": 10.0,
+   "end": 13.0
+  }
+ ]
+}
