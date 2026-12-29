@@ -204,6 +204,7 @@ test('字体地址写进 CSS 时一律加引号并转义：仓库放在带空格
 test('仓库里每部作品现有的台词 / 歌词，模板字体里都有（新写的台词带了缺字，这里会先红）', () => {
   const works = [];
   for (const base of ['番外MV', '通用模板/样板']) {
+    if (!fs.existsSync(path.join(REPO, base))) continue; // 番外MV 是仓库根的历史作品快照，本包不包含
     for (const name of fs.readdirSync(path.join(REPO, base))) {
       const cues = path.join(REPO, base, name, 'cues.json');
       if (fs.existsSync(cues)) works.push([`${base}/${name}`, cues]);

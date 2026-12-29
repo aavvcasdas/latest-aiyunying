@@ -20,14 +20,8 @@ const SPEC = [
   { path: '通用模板/engine/assets/tachie_anchors.json', role: 'canonical-rig-anchors' },
   { path: '人物/atlas.png', role: 'atlas-mirror', source: MASTER },
   { path: '人物/index.json', role: 'derived-index' },
-  { path: '番外MV/譬如我/src/assets/atlas.png', role: 'atlas-mirror', source: MASTER },
-  { path: '番外MV/超级棒棒糖_童年治愈3D/源码/public/mv/atlas.png', role: 'atlas-mirror', source: MASTER },
-  { path: '番外MV/把回忆拼好_opus5.5max/源码/src/mv/assets/atlas.png', role: 'repacked-atlas-variant', note: '1024×1922 repack for the opus engine' },
   { path: '通用模板/engine/assets/fonts/ZCOOLKuaiLe-Regular.ttf', role: 'canonical-font' },
-  { path: '《勾指起誓》.mp3', role: 'canonical-audio' },
   { path: 'tools/render_defaults.json', role: 'render-quality-defaults' },
-  { path: 'requirements.txt', role: 'python-bootstrap' },
-  { path: '.github/workflows/ci.yml', role: 'ci-workflow' },
   // 立绘底图 2026-12-26 随 人物/立绘 站整体删除迁入引擎 assets（kimi/qwen/zai 已封存，不再登记）
   ...['whale', 'gpt', 'claude', 'doubao', 'gemini'].map((id) => (
     { path: `通用模板/engine/assets/tachie/${id}.png`, role: 'canonical-tachie' }

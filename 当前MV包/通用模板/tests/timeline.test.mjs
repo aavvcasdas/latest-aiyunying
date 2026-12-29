@@ -97,7 +97,7 @@ test('toSrt：时间格式与序号', () => {
   assert.equal(srt, '1\n00:00:01,500 --> 00:00:02,000\n甲\n\n2\n01:01:01,250 --> 01:01:02,000\n乙\n');
 });
 
-test('参考作品《童话镇》：按仓库里的 cues.json 排出来的切点一帧不差', async () => {
+test('参考作品《童话镇》：按仓库里的 cues.json 排出来的切点一帧不差', { skip: !fs.existsSync(path.join(REPO, '番外MV/童话镇')) && '番外MV/童话镇 不在本包内（仓库根历史快照）' }, async () => {
   const dir = path.join(REPO, '番外MV/童话镇');
   const cues = JSON.parse(fs.readFileSync(path.join(dir, 'cues.json'), 'utf8'));
   const { plan } = await import(path.join(dir, 'plan.ts'));

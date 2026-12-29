@@ -16,14 +16,14 @@ test('artwork versions are updateable; missing files and broken live mirrors sti
   }
   const run=(...args)=>spawnSync(process.execPath,['tools/check_asset_hashes.mjs',...args],{cwd:temp,encoding:'utf8'});
   assert.equal(run('--strict').status,0);
-  fs.appendFileSync(path.join(temp,'requirements.txt'),'\n# intentional version update\n');
+  fs.appendFileSync(path.join(temp,'tools/render_defaults.json'),'\n// intentional version update\n');
   const advisory=run();assert.equal(advisory.status,0);assert.match(advisory.stderr,/ASSET_VERSION_CHANGED/);
   assert.notEqual(run('--strict').status,0);
   assert.equal(run('--write').status,0);assert.equal(run('--strict').status,0);
   const mirror=path.join(temp,'人物/atlas.png');fs.appendFileSync(mirror,'changed mirror');
   assert.notEqual(run().status,0,'a damaged current mirror is not a valid art update');
   fs.copyFileSync(path.join(temp,'通用模板/engine/assets/cast_atlas.png'),mirror);
-  fs.unlinkSync(path.join(temp,'requirements.txt'));
+  fs.unlinkSync(path.join(temp,'tools/render_defaults.json'));
   assert.notEqual(run().status,0,'missing assets/dependencies must still fail');
  } finally {fs.rmSync(temp,{recursive:true,force:true});}
 });

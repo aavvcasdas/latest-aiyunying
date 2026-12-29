@@ -18,6 +18,7 @@ const exists = (...p) => fs.existsSync(path.join(REPO, ...p));
 function currentDocs() {
   const docs = ['README.md', 'AGENTS.md', '通用模板/README.md', '媒体说明.md', '素材许可与来源.md'];
   for (const base of ['番外MV', '通用模板/样板']) {
+    if (!exists(base)) continue; // 番外MV 是仓库根的历史作品快照，本包不包含
     for (const name of fs.readdirSync(path.join(REPO, base))) if (exists(base, name, 'README.md')) docs.push(`${base}/${name}/README.md`);
   }
   const skills = '.claude/skills';

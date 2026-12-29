@@ -43,13 +43,13 @@ export const SHOTS: ShotDef[] = CHARS.flatMap(({ id, name }) => {
   const A = cam([0, 1.8, 7], [0, 1.4, 0], 34);
   const byAction = Object.keys(ACTIONS[id]).map((aname) => ({
     id: `${id}_${aname}`,
-    look: 'day',
+    look: 'day' as const,
     title: `${name} · ${aname} ${ACTIONS[id][aname].label}`,
     note: `${name}的派生动作「${aname}」（${ACTIONS[id][aname].label}），经模板 Actor.act() 播放。`,
     cast: [id],
     build: (k: Kit) => {
       const actor = stage(k, id, `${name} ${aname}`);
-      return ({ t }) => {
+      return ({ t }: { t: number }) => {
         actor.act(aname, t).at(0, 0, 0).size(1.7).noShadow();
         return A;
       };

@@ -42,55 +42,16 @@
       "bytes": 134588
     },
     {
-      "path": "番外MV/譬如我/src/assets/atlas.png",
-      "role": "atlas-mirror",
-      "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "94d25e3eb8bc5961030c008521efa65467ef8e8e22a60c8e32722441ca38a540",
-      "bytes": 1365083
-    },
-    {
-      "path": "番外MV/超级棒棒糖_童年治愈3D/源码/public/mv/atlas.png",
-      "role": "atlas-mirror",
-      "source": "通用模板/engine/assets/cast_atlas.png",
-      "sha256": "94d25e3eb8bc5961030c008521efa65467ef8e8e22a60c8e32722441ca38a540",
-      "bytes": 1365083
-    },
-    {
-      "path": "番外MV/把回忆拼好_opus5.5max/源码/src/mv/assets/atlas.png",
-      "role": "repacked-atlas-variant",
-      "note": "1024×1922 repack for the opus engine",
-      "sha256": "94d25e3eb8bc5961030c008521efa65467ef8e8e22a60c8e32722441ca38a540",
-      "bytes": 1365083
-    },
-    {
       "path": "通用模板/engine/assets/fonts/ZCOOLKuaiLe-Regular.ttf",
       "role": "canonical-font",
       "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
       "bytes": 1514968
     },
     {
-      "path": "《勾指起誓》.mp3",
-      "role": "canonical-audio",
-      "sha256": "0a998fcd98ecebcc875a406b57b7e9beb9f5617c55e9704ca4bdb850b1a240ab",
-      "bytes": 2940552
-    },
-    {
       "path": "tools/render_defaults.json",
       "role": "render-quality-defaults",
       "sha256": "71dfd3703fefe8c0d3eb3805851f2e292b88de9177a851b6a1ae5eb0d70900dc",
       "bytes": 355
-    },
-    {
-      "path": "requirements.txt",
-      "role": "python-bootstrap",
-      "sha256": "dde651356aee93624d9cc643bd73ee14ff13a8e5f0c1577dc3ae0aed8098d651",
-      "bytes": 72
-    },
-    {
-      "path": ".github/workflows/ci.yml",
-      "role": "ci-workflow",
-      "sha256": "936cc36652c4cfabd63ea5c0bf10a8d7d1055c167e99349c52ae242f8d825617",
-      "bytes": 539
     },
     {
       "path": "通用模板/engine/assets/tachie/whale.png",
